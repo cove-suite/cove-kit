@@ -24,6 +24,47 @@ const Section = ({ title, children }: { title: string; children: ReactNode }) =>
   </section>
 )
 
+let toastFired = false
+const open = new URLSearchParams(location.search).get('open')
+
+/** One overlay in its open state on an otherwise empty page (used for the open-state screenshots). */
+function OpenStage() {
+  if (open === 'toast' && !toastFired) { toastFired = true; setTimeout(() => toast.success('Settings saved', { description: 'Your changes are live.' }), 100) }
+  return (
+    <TooltipProvider>
+      <div className="flex min-h-[420px] items-start justify-start gap-6 p-10">
+        {open === 'dialog' && (
+          <Dialog defaultOpen>
+            <DialogContent>
+              <DialogHeader><DialogTitle>Delete this chat?</DialogTitle><DialogDescription>Messages stay on other people's devices.</DialogDescription></DialogHeader>
+              <div className="flex justify-end gap-2"><Button variant="outline">Cancel</Button><Button variant="destructive">Delete</Button></div>
+            </DialogContent>
+          </Dialog>
+        )}
+        {open === 'dropdown' && (
+          <DropdownMenu defaultOpen modal={false}>
+            <DropdownMenuTrigger asChild><Button variant="outline">Menu</Button></DropdownMenuTrigger>
+            <DropdownMenuContent align="start"><DropdownMenuItem>Profile</DropdownMenuItem><DropdownMenuItem>Settings</DropdownMenuItem><DropdownMenuItem>Sign out</DropdownMenuItem></DropdownMenuContent>
+          </DropdownMenu>
+        )}
+        {open === 'select' && (
+          <Select defaultOpen defaultValue="two">
+            <SelectTrigger className="w-48"><SelectValue /></SelectTrigger>
+            <SelectContent><SelectItem value="one">One</SelectItem><SelectItem value="two">Two</SelectItem><SelectItem value="three">Three</SelectItem></SelectContent>
+          </Select>
+        )}
+        {open === 'tooltip' && (
+          <Tooltip defaultOpen>
+            <TooltipTrigger asChild><Button variant="outline">Hover target</Button></TooltipTrigger>
+            <TooltipContent>Helpful hint</TooltipContent>
+          </Tooltip>
+        )}
+      </div>
+      <Toaster theme={mode} />
+    </TooltipProvider>
+  )
+}
+
 function App() {
   const [q, setQ] = useState('')
   return (
@@ -47,7 +88,7 @@ function App() {
           <IconButton label="Settings"><IconSettings /></IconButton>
           <IconButton label="Delete" tone="destructive"><IconTrash /></IconButton>
           <IconButton label="Add" tone="filled" size="md"><IconPlus /></IconButton>
-          <IconButton label="Notifications" tone="overlay"><IconBell /></IconButton>
+          <span className="rounded-md bg-gradient-to-br from-slate-600 to-slate-800 p-2"><IconButton label="Notifications" tone="overlay"><IconBell /></IconButton></span>
         </Section>
 
         <Section title="Badge, CountBadge">
@@ -109,7 +150,7 @@ function App() {
           <div className="w-80">
             <GroupedSection title="People" footer="Two members">
               <ListRow leading={<Avatar><AvatarFallback>AB</AvatarFallback></Avatar>} title="Ada" subtitle="Admin" trailing={<CountBadge count={2} tone="brand" />} onClick={() => {}} />
-              <ListRow leading={<Avatar><AvatarFallback>LK</AvatarFallback></Avatar>} title="Linus" subtitle="Member" selected onClick={() => {}} />
+              <ListRow leading={<Avatar><AvatarFallback>LK</AvatarFallback></Avatar>} title="Linus" subtitle="Member" selected className="bg-selected-card" onClick={() => {}} />
             </GroupedSection>
           </div>
           <ScrollArea className="h-24 w-48 rounded-md border">
@@ -155,4 +196,4 @@ function App() {
   )
 }
 
-createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)
+createRoot(document.getElementById('root')!).render(<StrictMode>{open ? <OpenStage /> : <App />}</StrictMode>)
