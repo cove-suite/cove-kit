@@ -1,6 +1,6 @@
 {
   "name": "@cove-suite/tokens",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Cove design tokens: CSS variables (light and dark), per-product primary colours and a Tailwind 3 preset.",
   "license": "SEE LICENSE IN ../../LICENSE",
   "author": "mjn",
