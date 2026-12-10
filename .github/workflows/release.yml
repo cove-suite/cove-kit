@@ -31,10 +31,10 @@ jobs:
       # `publish`, which only publishes when the head commit is the merged Version packages PR (see the script).
       - uses: changesets/action@v2
         with:
-          version: pnpm version-packages
-          publish: node scripts/release-publish.mjs
-          title: 'chore: version packages'
-          commit: 'chore: version packages'
+          version-script: pnpm version-packages
+          publish-script: node scripts/release-publish.mjs
+          pr-title: 'chore: version packages'
+          commit-message: 'chore: version packages'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
