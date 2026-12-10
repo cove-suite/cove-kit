@@ -169,7 +169,7 @@ export const SHEET_ICONS = [
   ['strikethrough', 10, 0, 3],
   ['undo', 10, 1, 0, { dir: true }],
   ['redo', 10, 1, 0, { dir: true, flipX: true }],
-  ['heading', 10, 1, 2],
+  // heading: the sheet cell merged the 1 into the H; hand-drawn in hand.mjs instead
   ['type', 10, 1, 3],
   ['quote', 10, 3, 0],
   ['comment-plus', 10, 3, 2],

@@ -12,13 +12,12 @@ import { standardIcons, pathGroups } from './standard.mjs'
 
 const here = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'))
 const PKG = path.resolve(here, '..')
-const REPO = path.resolve(PKG, '../..')
 const OUT_SVG = path.join(PKG, 'svg')
 const OUT_SRC = path.join(PKG, 'src')
-const OUT_DRAWABLE = path.join(REPO, 'client-android/app/src/main/res/drawable')
-const KOTLIN_DIR = path.join(REPO, 'client-android/app/src/main/java/com/cove/chat/ui/icons')
+const OUT_DRAWABLE = path.join(PKG, 'android/drawable')
+const KOTLIN_DIR = path.join(PKG, 'android/kotlin')
 const OUT_KOTLIN = path.join(KOTLIN_DIR, 'CoveIcons.kt')
-const OUT_PREVIEW = path.join(REPO, 'branding/icons/preview.html')
+const OUT_PREVIEW = path.join(PKG, 'preview.html')
 const check = process.argv.includes('--check')
 
 const pascal = (n) => n.split('-').map((s) => s[0].toUpperCase() + s.slice(1)).join('')

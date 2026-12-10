@@ -1,8 +1,7 @@
 {
-  "name": "@cove/icons",
+  "name": "@cove-suite/icons",
   "version": "0.1.0",
   "description": "Cove icon pack: hand-drawn filled-outline icons as SVG, React components, Android VectorDrawables and Compose ImageVectors.",
-  "private": true,
   "type": "module",
   "sideEffects": false,
   "main": "./src/index.js",
@@ -23,12 +22,14 @@
     },
     "./svg/*": "./svg/*",
     "./mapping.json": "./mapping.json",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./svg/standard/*": "./svg/standard/*"
   },
   "files": [
     "src",
     "svg",
     "mapping.json",
+    "NOTICE",
     "README.md"
   ],
   "scripts": {
@@ -54,5 +55,16 @@
     "svgo": "^4.1.0",
     "svgpath": "^2.7.0",
     "typescript": "^7.0.2"
-  }
+  },
+  "license": "SEE LICENSE IN ../../LICENSE",
+  "author": "mjn",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cove-suite/cove-kit.git",
+    "directory": "packages/icons"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependenciesMeta": {}
 }

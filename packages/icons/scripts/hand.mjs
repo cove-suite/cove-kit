@@ -15,6 +15,8 @@ export const HAND = [
   ['align-right', () => S('M3.5 5.5h17M9.5 10h11M3.5 14.5h17M8.5 19h12')],
   ['align-justify', () => S('M3.5 5.5h17M3.5 10h17M3.5 14.5h17M3.5 19h17')],
   ['table', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M3.5 9.5h17M3.5 14.5h17M9.2 4.5v15M14.8 4.5v15')],
+  // H with a small 1 (the sheet's heading cell read as a malformed H)
+  ['heading', () => S('M3.8 5v14M12.2 5v14M3.8 12h8.4M16.6 11.2l3-2v9.6')],
   ['filter', () => S('M3.5 6h17M7 12h10M10.5 18h3')],
   ['panel-right', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15')],
   ['panel-right-close', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15M7.5 9.5l2.5 2.5-2.5 2.5')],

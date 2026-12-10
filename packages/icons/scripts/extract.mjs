@@ -7,7 +7,7 @@ import paper from 'paper'
 
 const here = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'))
 export const ROOT = path.resolve(here, '..')
-const SRC = path.resolve(ROOT, '../../branding/icons/source')
+const SRC = path.resolve(ROOT, 'source')
 
 paper.setup(new paper.Size(10, 10))
 

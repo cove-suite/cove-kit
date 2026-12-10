@@ -1,4 +1,4 @@
-# @cove/icons
+# @cove-suite/icons
 
 The Cove icon pack: two styles, one source of truth, four outputs.
 
@@ -11,10 +11,10 @@ Every output exists for both styles. Standard files are `svg/standard/<id>.svg`,
 | --- | --- | --- |
 | SVG | `svg/<id>.svg` | 24x24, `fill="currentColor"`, one filled path each |
 | React | `src/` (`IconSend`, ...) | tree-shakeable ESM, typed, `sideEffects: false` |
-| Android drawables | `client-android/app/src/main/res/drawable/ic_cove_<id_snake>.xml` | VectorDrawable, tinted by `?attr/colorControlNormal` |
-| Compose | `client-android/app/src/main/java/com/cove/chat/ui/icons/CoveIcons.kt` | `CoveIcons.Send` (`ImageVector`, built once, cached) |
+| Android drawables | `android/drawable/ic_cove_<id_snake>.xml` | VectorDrawable, tinted by `?attr/colorControlNormal` |
+| Compose | `android/kotlin/CoveIcons.kt` (package `com.cove.chat.ui.icons` for now) | `CoveIcons.Send` (`ImageVector`, built once, cached) |
 
-Review everything at `branding/icons/preview.html` (every icon at 16/20/24/32 px, light/dark, RTL toggle).
+Review everything at `preview.html` (every icon at 16/20/24/32 px, light/dark, RTL toggle).
 
 ## Build
 
@@ -22,8 +22,10 @@ Review everything at `branding/icons/preview.html` (every icon at 16/20/24/32 px
 pnpm install
 pnpm build      # regenerate every output (node scripts/build.mjs)
 pnpm test       # outputs are up to date + tsc + render checks
-node scripts/coverage.mjs   # every lucide-react / Material icon the apps use is mapped
 ```
+
+The Android outputs are plain generated files for now; an AAR (published to Maven) with a neutral package name comes later.
+`sync-web.mjs`, `codemod-lucide.mjs` and `coverage.mjs` are Cove Chat app tooling (they rewrite and audit Chat's own sources), so they stay in the Cove Chat repo and are not part of the kit.
 
 Set `npm_config_manage_package_manager_versions=false` if pnpm complains about the packageManager field.
 
@@ -31,7 +33,7 @@ The build is deterministic: `pnpm check` fails when anything generated is stale,
 
 ## How the art is made
 
-- `branding/icons/source/sheet-*.svg` are the Recraft vector sheets (4x4 grids, see `NOTES.md` there). `scripts/extract.mjs`
+- `source/sheet-*.svg` are the Recraft vector sheets (4x4 grids, see `NOTES.md` there). `scripts/extract.mjs`
   splits them into cells; each cell is composed (ink united, white holes subtracted), scaled to a 20 px box
   (2 px padding), and thickened/thinned to a consistent ~1.75 px visual stroke (a few busy icons use 1.2-1.6, see `TW`
   in `scripts/icons.mjs`). Rotated/mirrored variants (arrows, chevrons, forward, login, end-call, more-vertical...) come from the same cells.
@@ -42,14 +44,14 @@ The build is deterministic: `pnpm check` fails when anything generated is stale,
 ## React
 
 ```tsx
-import { IconSend, IconBell } from '@cove/icons'
+import { IconSend, IconBell } from '@cove-suite/icons'
 <IconSend size={18} className="text-muted" />            // decorative: aria-hidden
 <IconBell aria-label="Notifications" />                   // exposed to screen readers
 <IconBell title="Notifications" />                        // renders <title>
 ```
 
 Props match how lucide-react is used in client-web: `size` (default 24), `className`, `color` (fill, default `currentColor`), any SVG prop, `ref`.
-`strokeWidth` / `absoluteStrokeWidth` are accepted and ignored. Per-icon modules are also importable: `@cove/icons/icons/send`.
+`strokeWidth` / `absoluteStrokeWidth` are accepted and ignored. Per-icon modules are also importable: `@cove-suite/icons/icons/send`.
 
 Directional icons (arrows, chevrons, send, reply, list, login...) mirror in RTL via one CSS variable. Add once to the app CSS:
 
@@ -62,7 +64,7 @@ Directional icons (arrows, chevrons, send, reply, list, login...) mirror in RTL 
 React: every `IconX` renders the active style; both paths live in each icon's module, so tree-shaking still drops unused icons.
 
 ```ts
-import { setCoveIconStyle } from '@cove/icons'
+import { setCoveIconStyle } from '@cove-suite/icons'
 setCoveIconStyle('doodle') // or 'standard' (default); mounted icons update
 ```
 
