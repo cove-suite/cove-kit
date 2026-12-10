@@ -1,0 +1,23 @@
+{
+  "name": "cove-kit",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Shared tokens, icons and UI components for the Cove apps",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "mjn",
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "typecheck": "pnpm -r run typecheck",
+    "icons:check": "pnpm --filter @cove-suite/icons run check",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "pnpm build && pnpm publish -r --access public --provenance --no-git-checks"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.1.0"
+  }
+}

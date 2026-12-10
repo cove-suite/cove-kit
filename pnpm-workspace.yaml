@@ -1,0 +1,7 @@
+packages:
+  - 'packages/*'
+  - 'packages/ui/preview'
+
+# pnpm blocks dependency lifecycle scripts by default; allowlist only what needs one.
+allowBuilds:
+  esbuild: true

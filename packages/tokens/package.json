@@ -1,0 +1,30 @@
+{
+  "name": "@cove-suite/tokens",
+  "version": "0.1.0",
+  "description": "Cove design tokens: CSS variables (light and dark), per-product primary colours and a Tailwind 3 preset.",
+  "license": "SEE LICENSE IN ../../LICENSE",
+  "author": "mjn",
+  "repository": { "type": "git", "url": "git+https://github.com/cove-suite/cove-kit.git", "directory": "packages/tokens" },
+  "sideEffects": ["*.css"],
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./chat.css": "./chat.css",
+    "./docs.css": "./docs.css",
+    "./sheets.css": "./sheets.css",
+    "./slides.css": "./slides.css",
+    "./preset": { "types": "./preset.d.cts", "default": "./preset.cjs" },
+    "./package.json": "./package.json"
+  },
+  "files": ["*.css", "preset.cjs", "preset.d.cts", "README.md"],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "peerDependenciesMeta": { "tailwindcss": { "optional": true } },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "publishConfig": { "access": "public" }
+}

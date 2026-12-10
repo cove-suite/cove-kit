@@ -1,0 +1,15 @@
+/* @cove-suite/tokens slides theme: Cove Slides coral. #D2603A is for graphics (ring); text-sized buttons and links use the darker #A8452A. Load after tokens.css. Overrides only the primary / ring / link family. */
+:root,
+.dark {
+  --primary: 15 62% 46%; /* white text 4.8:1 */
+  --primary-foreground: 0 0% 100%;
+  --ring: 15 80% 72%;
+  --link: 15 80% 72%;
+}
+
+.light {
+  --primary: 15 58% 41%; /* #A8452A */
+  --primary-foreground: 34 47% 97%;
+  --ring: 15 62% 52%; /* #D2603A */
+  --link: 15 58% 41%;
+}

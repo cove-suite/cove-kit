@@ -1,0 +1,15 @@
+/* @cove-suite/tokens sheets theme: Cove Sheets green. Load after tokens.css. Overrides only the primary / ring / link family. */
+:root,
+.dark {
+  --primary: 152 45% 36%; /* white text 4.5:1 */
+  --primary-foreground: 0 0% 100%;
+  --ring: 152 50% 66%;
+  --link: 152 50% 66%;
+}
+
+.light {
+  --primary: 152 57% 32%; /* #23805A */
+  --primary-foreground: 34 47% 97%;
+  --ring: 152 57% 32%;
+  --link: 152 57% 32%;
+}

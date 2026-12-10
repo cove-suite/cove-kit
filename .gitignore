@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+# Local secrets (never commit)
+secret.txt
+*.secret.txt
+secrets/
+.env
+.env.*
+!.env.example
+.npmrc

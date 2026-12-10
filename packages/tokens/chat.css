@@ -1,0 +1,15 @@
+/* @cove-suite/tokens chat theme: Cove Chat blue. Load after tokens.css. Overrides only the primary / ring / link family. */
+:root,
+.dark {
+  --primary: 211 48% 44%; /* #3A6EA5 */
+  --primary-foreground: 210 20% 96%;
+  --ring: 211 48% 70%;
+  --link: 211 48% 70%;
+}
+
+.light {
+  --primary: 209 51% 36%; /* #2E5E8C */
+  --primary-foreground: 34 47% 97%;
+  --ring: 209 51% 36%;
+  --link: 209 51% 36%;
+}

@@ -1,0 +1,15 @@
+/* @cove-suite/tokens docs theme: Cove Docs Ink Blue. Load after tokens.css. Overrides only the primary / ring / link family. */
+:root,
+.dark {
+  --primary: 230 47% 56%; /* #5A6CC4 white text 4.8:1 */
+  --primary-foreground: 0 0% 100%;
+  --ring: 231 69% 77%; /* #9AA6EC */
+  --link: 231 69% 77%;
+}
+
+.light {
+  --primary: 230 45% 45%; /* #3F51A8 Ink Blue */
+  --primary-foreground: 34 47% 97%;
+  --ring: 230 45% 45%;
+  --link: 230 45% 45%;
+}
