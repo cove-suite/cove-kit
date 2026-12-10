@@ -15,7 +15,7 @@
     "icons:check": "pnpm --filter @cove-suite/icons run check",
     "changeset": "changeset",
     "version-packages": "changeset version",
-    "release": "pnpm build && pnpm publish -r --access public --provenance --no-git-checks"
+    "release": "node scripts/release-publish.mjs"
   },
   "devDependencies": {
     "@changesets/cli": "^3.1.0"

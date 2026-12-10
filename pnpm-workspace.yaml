@@ -5,3 +5,6 @@ packages:
 # pnpm blocks dependency lifecycle scripts by default; allowlist only what needs one.
 allowBuilds:
   esbuild: true
+
+minimumReleaseAgeExclude:
+  - playwright-core@1.66.0
