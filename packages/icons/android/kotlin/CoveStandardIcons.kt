@@ -1666,6 +1666,24 @@ object CoveStandardIcons {
         }
     }
 
+    val Highlighter: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("Highlighter") {
+            stdPath(filled = false) {
+                moveTo(9f, 11f)
+                lineTo(3f, 17f)
+                verticalLineTo(20f)
+                horizontalLineTo(12f)
+                lineTo(15f, 17f)
+                moveTo(22f, 12f)
+                lineTo(17.4f, 16.6f)
+                curveTo(16.622f, 17.362f, 15.378f, 17.362f, 14.6f, 16.6f)
+                lineTo(9.4f, 11.4f)
+                curveTo(8.638f, 10.622f, 8.638f, 9.378f, 9.4f, 8.6f)
+                lineTo(14f, 4f)
+            }
+        }
+    }
+
     val Home: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("Home") {
             stdPath(filled = false) {
@@ -2948,6 +2966,25 @@ object CoveStandardIcons {
         }
     }
 
+    val RemoveFormatting: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("RemoveFormatting") {
+            stdPath(filled = false) {
+                moveTo(4f, 7f)
+                verticalLineTo(4f)
+                horizontalLineTo(20f)
+                verticalLineTo(7f)
+                moveTo(5f, 20f)
+                horizontalLineTo(11f)
+                moveTo(13f, 4f)
+                lineTo(8f, 20f)
+                moveTo(15f, 15f)
+                lineTo(20f, 20f)
+                moveTo(20f, 15f)
+                lineTo(15f, 20f)
+            }
+        }
+    }
+
     val Repeat: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("Repeat", autoMirror = true) {
             stdPath(filled = false) {
@@ -3815,6 +3852,22 @@ object CoveStandardIcons {
         }
     }
 
+    val TextColor: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("TextColor") {
+            stdPath(filled = false) {
+                moveTo(6f, 16f)
+                lineTo(12f, 4f)
+                lineTo(18f, 16f)
+                moveTo(8f, 12f)
+                horizontalLineTo(16f)
+            }
+            stdPath(filled = false, name = "swatch") {
+                moveTo(4f, 20f)
+                horizontalLineTo(20f)
+            }
+        }
+    }
+
     val Theater: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("Theater") {
             stdPath(filled = false) {
@@ -4439,8 +4492,9 @@ private inline fun coveStdIcon(
     ).apply(body).build()
 
 /** One stroked path; `filled` also fills it (the small dots of palette, key and tag are separate filled paths). */
-private fun ImageVector.Builder.stdPath(filled: Boolean, pathBuilder: PathBuilder.() -> Unit) {
+private fun ImageVector.Builder.stdPath(filled: Boolean, name: String = "", pathBuilder: PathBuilder.() -> Unit) {
     path(
+        name = name,
         fill = if (filled) SolidColor(Color.Black) else null,
         stroke = SolidColor(Color.Black),
         strokeLineWidth = 2f,
