@@ -132,3 +132,28 @@ On Android the same path is named `swatch` in the VectorDrawable (`android:name`
 
 Component name = `Icon` + PascalCase(id); drawable = `ic_cove_` + snake_case(id); Kotlin = PascalCase(id).
 A few lucide/Material names share one Cove icon (for example `Send` and `SendHorizontal`, `Globe` and `Public`).
+
+## Large icons (32 px ribbon set)
+
+A separate, hand-drawn set for big ribbon buttons (not the 24 px icons scaled up). 32x32 grid, 1.5 px outline in `currentColor`, a soft fill (`data-part="fill"`, currentColor at 0.12) and at most one accent detail (`data-part="accent"`, a stroke, a 0.24 tint or a solid; default the Tidewater accent). No gradients or shadows. Icons: paste, page-break, link, word-count, zoom, zoom-100, page-width, formatting-marks, table, picture, comment, new-comment, header, footer, page-number, margins, orientation, size, columns, blank-page, spelling, track-changes, find, replace, text-box, shapes, symbol, equation. Only `comment` and `new-comment` mirror in RTL (`--cove-dir`); documents and symmetric arrows do not.
+
+| Output | Name |
+| --- | --- |
+| SVG | `svg/large/<id>.svg` (accent: `style` var, hex attribute fallback) |
+| React | `IconLargePaste`, ... (`size` default 32, `color` = ink, `accent` = any CSS colour) |
+| Drawable | `ic_cove_lg_<id_snake>` (ink = `colorControlNormal`, accent = `@color/cove_large_icon_accent`, no `android:tint`) |
+| Compose | `CoveLargeIcons.Paste(ink, accent)` returns a cached two-tone `ImageVector` |
+
+The accent resolves to `--cove-accent`, else `hsl(var(--doodle-accent))`, else `#E28168`:
+
+```css
+.ribbon { --cove-accent: hsl(var(--doodle-accent)); }   /* or any colour */
+[data-part='accent'] { /* tint or restyle the accent only */ }
+```
+
+```kotlin
+Icon(CoveLargeIcons.Paste(ink = LocalContentColor.current, accent = LocalCoveLargeIconAccent.current),
+    contentDescription = null, tint = Color.Unspecified)  // Unspecified keeps the two tones
+```
+
+QA sheets: `qa/large-icons-{light,dark}.png` (and `@2x`), made by `node scripts/qa-large-icons.mjs`.

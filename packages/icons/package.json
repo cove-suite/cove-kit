@@ -23,7 +23,8 @@
     "./svg/*": "./svg/*",
     "./mapping.json": "./mapping.json",
     "./package.json": "./package.json",
-    "./svg/standard/*": "./svg/standard/*"
+    "./svg/standard/*": "./svg/standard/*",
+    "./svg/large/*": "./svg/large/*"
   },
   "files": [
     "src",
