@@ -80,7 +80,7 @@ XML users pick `ic_cove_std_send` or `ic_cove_send` themselves. `CoveIcons` (doo
 
 ## Android
 
-Published through [JitPack](https://jitpack.io) as an AAR (minSdk 26, Compose via `compose-ui-graphics`). The repo has one Android module, `icons`, so the coordinate is `com.github.cove-suite.cove-kit:icons:<tag>`. The tag is `icons-v<version>` (the release also pushes it; the `@cove-suite/icons@x.y.z` Changesets tags are not valid JitPack versions).
+Published through [JitPack](https://jitpack.io) as an AAR (minSdk 26, Compose via `compose-ui-graphics`). The repo has one published Android module, so JitPack serves it under the repo-level coordinate `com.github.cove-suite:cove-kit:<tag>`. If a second Android module is added, the coordinate switches to the multi-module form `com.github.cove-suite.cove-kit:<module>:<tag>`; plan future modules (and consumers) accordingly. The tag is `icons-v<version>` (the release also pushes it; the `@cove-suite/icons@x.y.z` Changesets tags are not valid JitPack versions).
 
 ```kotlin
 // settings.gradle.kts
@@ -94,7 +94,7 @@ dependencyResolutionManagement {
 
 // app/build.gradle.kts
 dependencies {
-    implementation("com.github.cove-suite.cove-kit:icons:icons-v0.3.0")
+    implementation("com.github.cove-suite:cove-kit:icons-v0.3.0")
 }
 ```
 

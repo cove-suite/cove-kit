@@ -21,7 +21,7 @@ run('pnpm changeset tag')
 run('git push origin --tags')
 
 // JitPack resolves a git tag as the version, and Changesets tags like "@cove-suite/icons@0.3.0" are not usable
-// there, so also push a plain `icons-v<version>` tag (consumed as com.github.cove-suite.cove-kit:icons:icons-v<version>).
+// there, so also push a plain `icons-v<version>` tag (consumed as com.github.cove-suite:cove-kit:icons-v<version>).
 const iconsVersion = JSON.parse(readFileSync('packages/icons/package.json', 'utf8')).version
 const jitpackTag = `icons-v${iconsVersion}`
 const exists = execSync(`git ls-remote --tags origin refs/tags/${jitpackTag}`, { encoding: 'utf8' }).trim()

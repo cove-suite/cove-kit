@@ -10,7 +10,7 @@ plugins {
 // Single source of truth for the version is the npm package, so one Changesets release versions both.
 val iconsVersion: String = (JsonSlurper().parse(rootDir.resolve("../packages/icons/package.json")) as Map<*, *>)["version"] as String
 
-group = "com.github.cove-suite.cove-kit"
+group = "com.github.cove-suite"
 version = iconsVersion
 
 android {

@@ -32,8 +32,10 @@ The icon pack is also an Android library (VectorDrawables and Compose ImageVecto
 
 ```kotlin
 // repositories: google(), mavenCentral(), maven("https://jitpack.io")
-implementation("com.github.cove-suite.cove-kit:icons:icons-v0.3.0")
+implementation("com.github.cove-suite:cove-kit:icons-v0.3.0")
 ```
+
+The coordinate is repo-level because there is one published module; with a second Android module it becomes `com.github.cove-suite.cove-kit:<module>:<tag>`.
 
 The version is the `icons-v<version>` git tag created by each release. Details in [`packages/icons`](packages/icons/README.md#android).
 
