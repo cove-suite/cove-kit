@@ -76,7 +76,6 @@ export const LARGE_ICONS = [
     stroke: [[4, 9, 14, 19, 24].map((x) => `M${x + 1} 16h2`).join('') + 'M26 16h2'],
   }),
   def('link', false, {
-    fill: [linkFrame(rr(0, -4.5, 12, 9, 3.5)), linkFrame(rr(-11, -3, 15, 6, 2))],
     line: [linkFrame(linkA)],
     stroke: [linkFrame(linkB)],
   }),
@@ -201,9 +200,8 @@ export const LARGE_ICONS = [
     stroke: [circ(22, 8.5, 5.5)],
   }),
   def('symbol', false, {
-    fill: ['M12 26C8.5 24 7 20.5 7 15.5A9 9 0 0 1 25 15.5C25 20.5 23.5 24 20 26Z'],
-    line: ['M12 26C8.5 24 7 20.5 7 15.5A9 9 0 0 1 25 15.5C25 20.5 23.5 24 20 26'],
-    stroke: ['M5.5 26H12M20 26H26.5'],
+    line: ['M12.5 25.6C9.5 24.8 7 21.5 7 15.5A9 9 0 0 1 25 15.5C25 21.5 22.5 24.8 19.5 25.6'],
+    stroke: ['M5.5 26H13M19 26H26.5'],
   }),
   def('equation', false, {
     line: ['M11.5 9.5C11.3 16 10.5 21 8.3 25.5', 'M20.5 9.5C20.3 15 20 20 20.5 22.5C20.8 24.4 22.2 25.5 24 25.5'],

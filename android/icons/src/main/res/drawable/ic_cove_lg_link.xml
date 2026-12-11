@@ -7,11 +7,6 @@
     android:viewportWidth="32"
     android:viewportHeight="32">
     <path
-        android:name="fill"
-        android:fillColor="?android:attr/colorControlNormal"
-        android:fillAlpha="0.12"
-        android:pathData="M14.94 10.7L18.47 7.16A3.5 3.5 0 0 1 23.42 7.16L24.84 8.58A3.5 3.5 0 0 1 24.84 13.53L21.3 17.06A3.5 3.5 0 0 1 16.35 17.06L14.94 15.65A3.5 3.5 0 0 1 14.94 10.7ZM7.16 20.6L14.94 12.82A2 2 0 0 1 17.77 12.82L19.18 14.23A2 2 0 0 1 19.18 17.06L11.4 24.84A2 2 0 0 1 8.58 24.84L7.16 23.42A2 2 0 0 1 7.16 20.6Z" />
-    <path
         android:name="line"
         android:strokeColor="?android:attr/colorControlNormal"
         android:strokeWidth="1.5"

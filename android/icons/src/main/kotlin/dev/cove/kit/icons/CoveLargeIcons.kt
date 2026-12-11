@@ -174,34 +174,6 @@ object CoveLargeIcons {
 
     fun Link(ink: Color = CoveLargeIconDefaults.Ink, accent: Color = CoveLargeIconDefaults.Accent): ImageVector =
         coveLargeIcon("Link", ink, accent) {
-            fill {
-                moveTo(14.94f, 10.7f)
-                lineTo(18.47f, 7.16f)
-                curveTo(19.126f, 6.504f, 20.017f, 6.135f, 20.945f, 6.135f)
-                curveTo(21.873f, 6.135f, 22.764f, 6.504f, 23.42f, 7.16f)
-                lineTo(24.84f, 8.58f)
-                curveTo(25.496f, 9.236f, 25.865f, 10.127f, 25.865f, 11.055f)
-                curveTo(25.865f, 11.983f, 25.496f, 12.874f, 24.84f, 13.53f)
-                lineTo(21.3f, 17.06f)
-                curveTo(20.644f, 17.716f, 19.753f, 18.085f, 18.825f, 18.085f)
-                curveTo(17.897f, 18.085f, 17.006f, 17.716f, 16.35f, 17.06f)
-                lineTo(14.94f, 15.65f)
-                curveTo(14.284f, 14.994f, 13.915f, 14.103f, 13.915f, 13.175f)
-                curveTo(13.915f, 12.247f, 14.284f, 11.356f, 14.94f, 10.7f)
-                close()
-                moveTo(7.16f, 20.6f)
-                lineTo(14.94f, 12.82f)
-                curveTo(15.315f, 12.444f, 15.824f, 12.233f, 16.355f, 12.233f)
-                curveTo(16.886f, 12.233f, 17.395f, 12.444f, 17.77f, 12.82f)
-                lineTo(19.18f, 14.23f)
-                curveTo(19.556f, 14.605f, 19.767f, 15.114f, 19.767f, 15.645f)
-                curveTo(19.767f, 16.176f, 19.556f, 16.685f, 19.18f, 17.06f)
-                lineTo(11.4f, 24.84f)
-                curveTo(10.62f, 25.615f, 9.36f, 25.615f, 8.58f, 24.84f)
-                lineTo(7.16f, 23.42f)
-                curveTo(6.385f, 22.64f, 6.385f, 21.38f, 7.16f, 20.6f)
-                close()
-            }
             line {
                 moveTo(13.97f, 12.56f)
                 curveTo(14.096f, 11.855f, 14.434f, 11.206f, 14.94f, 10.7f)
@@ -1387,25 +1359,17 @@ object CoveLargeIcons {
 
     fun Symbol(ink: Color = CoveLargeIconDefaults.Ink, accent: Color = CoveLargeIconDefaults.Accent): ImageVector =
         coveLargeIcon("Symbol", ink, accent) {
-            fill {
-                moveTo(12f, 26f)
-                curveTo(8.5f, 24f, 7f, 20.5f, 7f, 15.5f)
-                curveTo(7f, 10.529f, 11.029f, 6.5f, 16f, 6.5f)
-                curveTo(20.971f, 6.5f, 25f, 10.529f, 25f, 15.5f)
-                curveTo(25f, 20.5f, 23.5f, 24f, 20f, 26f)
-                close()
-            }
             line {
-                moveTo(12f, 26f)
-                curveTo(8.5f, 24f, 7f, 20.5f, 7f, 15.5f)
+                moveTo(12.5f, 25.6f)
+                curveTo(9.5f, 24.8f, 7f, 21.5f, 7f, 15.5f)
                 curveTo(7f, 10.529f, 11.029f, 6.5f, 16f, 6.5f)
                 curveTo(20.971f, 6.5f, 25f, 10.529f, 25f, 15.5f)
-                curveTo(25f, 20.5f, 23.5f, 24f, 20f, 26f)
+                curveTo(25f, 21.5f, 22.5f, 24.8f, 19.5f, 25.6f)
             }
             accentStroke {
                 moveTo(5.5f, 26f)
-                horizontalLineTo(12f)
-                moveTo(20f, 26f)
+                horizontalLineTo(13f)
+                moveTo(19f, 26f)
                 horizontalLineTo(26.5f)
             }
         }
