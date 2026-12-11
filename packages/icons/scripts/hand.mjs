@@ -9,6 +9,9 @@ const spark = (cx, cy, r, k = 0.28) =>
 const rrect = (x, y, w, h, r) =>
   `M${x + r} ${y}h${w - 2 * r}a${r} ${r} 0 0 1 ${r} ${r}v${h - 2 * r}a${r} ${r} 0 0 1 ${-r} ${r}h${-(w - 2 * r)}a${r} ${r} 0 0 1 ${-r} ${-r}v${-(h - 2 * r)}a${r} ${r} 0 0 1 ${r} ${-r}z`
 
+// a small digit 2 whose top-left is at (x, y), about 6 wide x 6.5 tall
+const TWO = (x, y) => `M${x} ${y + 1.8}c.2-1.1 1-1.8 2.1-1.8 1.2 0 2 .7 2 1.8 0 .9-.5 1.5-1.3 2.2L${x} ${y + 6.5}h4.3`
+
 export const HAND = [
   ['align-left', () => S('M3.5 5.5h17M3.5 10h11M3.5 14.5h17M3.5 19h12')],
   ['align-center', () => S('M3.5 5.5h17M7 10h10M3.5 14.5h17M6.5 19h11')],
@@ -19,17 +22,57 @@ export const HAND = [
   ['heading', () => S('M3.8 5v14M12.2 5v14M3.8 12h8.4M16.6 11.2l3-2v9.6')],
   // text colour: a capital A over a thick bar; the bar is a separate part (data-part="swatch", see HAND_PARTS) that apps tint
   ['text-color', () => S('M5.8 15.2L12 3.8l6.2 11.4M8.2 11h7.6')],
-  // highlighter: a chisel marker drawn upright, turned 45 degrees, with a short stroke under its tip
-  [
-    'highlighter',
-    () =>
-      U(
-        xf(U(S(rrect(9.2, 2.5, 5.6, 8.5, 1.4)), S('M9.8 11l1.4 4.5h1.6l1.4-4.5')), { rot: 45, around: [12, 9], dy: 2 }),
-        S('M4.5 20.4h10.5'),
-      ),
-  ],
+  // highlighter: a chisel marker drawn upright, turned 45 degrees; the stroke under its tip is a separate part (data-part="swatch")
+  ['highlighter', () => xf(U(S(rrect(9.2, 2.5, 5.6, 8.5, 1.4)), S('M9.8 11l1.4 4.5h1.6l1.4-4.5')), { rot: 45, around: [12, 9], dy: 2 })],
   // clear formatting: an italic-leaning T (no foot) with a separate x at the lower right
   ['remove-formatting', () => U(S('M3.5 4.5h13M10.3 4.5L6.6 19.5'), S('M13.2 12.8l8 8M21.2 12.8l-8 8'))],
+  // ---- Word ribbon icons ----
+  // paste: clipboard with its clip and two lines of text
+  ['paste', () => U(S('M8.5 5H7a2.5 2.5 0 0 0-2.5 2.5v11A2.5 2.5 0 0 0 7 21h10a2.5 2.5 0 0 0 2.5-2.5v-11A2.5 2.5 0 0 0 17 5h-1.5'), S(rrect(8.5, 3, 7, 4, 1.2)), S('M8.5 12h7M8.5 16h4.5'))],
+  // format painter: a flat brush, handle up-right, bristles down-left
+  [
+    'format-painter',
+    () => xf(U(S('M12 2.8v5.2'), S(rrect(8.6, 8, 6.8, 3.4, 0.9)), S('M9.2 11.4L8.6 16c0 2.4 1.4 3.9 3.4 4.8 2-.9 3.4-2.4 3.4-4.8l-.6-4.6')), { rot: 45, around: [12, 12] }),
+  ],
+  // subscript / superscript: an x with a small 2 low-right / high-right
+  ['subscript', () => U(S('M3.8 4.5l8.2 10.5M12 4.5L3.8 15'), S(TWO(15.6, 14.6)))],
+  ['superscript', () => U(S('M3.8 9l8.2 10.5M12 9L3.8 19.5'), S(TWO(15.6, 3.2)))],
+  // grow / shrink font: a capital A with an up / down arrow
+  ['grow-font', () => U(S('M3.5 19.5L9 6l5.5 13.5M5.4 15h7.2'), S('M18.6 12.5v-8M15.8 7.3l2.8-2.8 2.8 2.8'))],
+  ['shrink-font', () => U(S('M3.5 19.5L9 6l5.5 13.5M5.4 15h7.2'), S('M18.6 4.5v8M15.8 9.7l2.8 2.8 2.8-2.8'))],
+  // line spacing: lines with an up/down arrow beside them
+  ['line-spacing', () => U(S('M5.5 4.5v15M2.9 7.1l2.6-2.6 2.6 2.6M2.9 16.9l2.6 2.6 2.6-2.6'), S('M12 6.5h9M12 12h9M12 17.5h9'))],
+  // replace: two boxes with an arrow each way between them
+  [
+    'replace',
+    () => {
+      const arrow = S('M10 6.8h4.7A2.3 2.3 0 0 1 17 9.1v2.4M14.8 9.3L17 11.5l2.2-2.2')
+      return U(S(rrect(3.5, 3.5, 6.5, 6.5, 1.4)), S(rrect(14, 14, 6.5, 6.5, 1.4)), arrow, xf(arrow, { rot: 180, around: [12, 12] }))
+    },
+  ],
+  // select all: a dashed square with lines of text inside
+  [
+    'select-all',
+    () =>
+      U(
+        S('M3.5 8V6A2.5 2.5 0 0 1 6 3.5h2M16 3.5h2A2.5 2.5 0 0 1 20.5 6v2M20.5 16v2a2.5 2.5 0 0 1-2.5 2.5h-2M8 20.5H6A2.5 2.5 0 0 1 3.5 18v-2'),
+        S('M11 3.5h2M11 20.5h2M3.5 11v2M20.5 11v2'),
+        S('M8 9.5h8M8 14.5h5.5'),
+      ),
+  ],
+  // page break: two half pages with a dashed line between them
+  ['page-break', () => U(S('M5.5 9.5v-4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v4M5.5 14.5v4a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4'), S('M2.8 12h3M9.4 12h2M12.6 12h2M18.2 12h3'))],
+  // pilcrow: the paragraph mark
+  ['pilcrow', () => S('M16 4.2v15.6M12 4.2v15.6M12 4.2H8.6a4.2 4.2 0 0 0 0 8.4H12M12 4.2h4')],
+  // word count: "a" and "b" over a bracket
+  [
+    'word-count',
+    () => U(S(circ(7.2, 11, 3)), S('M10.2 8v6'), S(circ(16.8, 11, 3)), S('M13.8 6v8'), S('M21.3 16.8v.9c0 .6-.5 1.1-1.1 1.1H3.8c-.6 0-1.1-.5-1.1-1.1v-.9')),
+  ],
+  // change case: a capital A beside a small a
+  ['change-case', () => U(S('M3 18.5L8 5.5l5 13M4.9 14h6.2'), S(circ(17.2, 15.3, 2.8)), S('M20 12.5v6.1'))],
+  // dialog launcher: the small corner arrow on a ribbon group
+  ['dialog-launcher', () => U(S(rrect(3.5, 3.5, 17, 17, 2.5)), S('M8.5 8.5l7 7M15.5 10.5v5h-5'))],
   ['filter', () => S('M3.5 6h17M7 12h10M10.5 18h3')],
   ['panel-right', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15')],
   ['panel-right-close', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15M7.5 9.5l2.5 2.5-2.5 2.5')],
@@ -161,6 +204,7 @@ export const HAND = [
 /** Parts of a hand icon that stay separate paths so apps can tint them (rendered with data-part=<name>, after the body). */
 export const HAND_PARTS = {
   'text-color': { swatch: () => S('M4.5 20.2h15', 3) },
+  highlighter: { swatch: () => S('M4.5 20.6h10.5', 3) },
 }
 
 export const HAND_SEED = (name) => [...name].reduce((a, c) => a + c.charCodeAt(0), 0) % 17
