@@ -1,6 +1,6 @@
 {
   "name": "@cove-suite/icons",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Cove icon pack: hand-drawn filled-outline icons as SVG, React components, Android VectorDrawables and Compose ImageVectors.",
   "type": "module",
   "sideEffects": false,
