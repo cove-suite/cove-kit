@@ -19,6 +19,10 @@ export const EXTRA = {
   redo: { lucide: 'redo-2' },
   heading: { lucide: 'heading-1' },
   type: { lucide: 'type' },
+  // parts: node index -> data-part name (the A's underline bar; apps tint it with [data-part=swatch])
+  'text-color': { lucide: 'baseline', parts: { swatch: 0 } },
+  highlighter: { lucide: 'highlighter' },
+  'remove-formatting': { lucide: 'remove-formatting' },
   'align-left': { lucide: 'text-align-start' },
   'align-center': { lucide: 'text-align-center' },
   'align-right': { lucide: 'text-align-end' },
@@ -85,6 +89,7 @@ export function standardIcons(ids) {
     if (!lucide) throw new Error(`standard style: no lucide icon for ${id}`)
     let nodes = readNode(lucide)
     if (extra?.fill) nodes = nodes.map(([t, a]) => [t, { ...a, fill: 'currentColor' }])
+    if (extra?.parts) for (const [part, i] of Object.entries(extra.parts)) nodes[i] = [nodes[i][0], { ...nodes[i][1], 'data-part': part }]
     if (extra?.scale) nodes = [['circle', { cx: '12', cy: '12', r: '3', fill: 'currentColor' }]]
     out.set(id, { lucide, nodes })
   }
@@ -148,7 +153,13 @@ export const isFilled = (nodes) => nodes.some(([, a]) => a.fill === 'currentColo
  * mixed icon (an outline plus small filled dots: palette, key, tag) is a stroke path followed by a filled path. Filling the
  * outline too would turn the whole glyph into a solid blob with the dots lost inside it.
  */
-export function pathGroups(nodes) {
+export function pathGroups(all) {
+  // nodes tagged data-part stay their own named path so apps can tint them
+  const nodes = all.filter(([, a]) => !a['data-part'])
+  const parts = all.filter(([, a]) => a['data-part']).map((n) => ({ filled: n[1].fill === 'currentColor', d: nodeToPath(n), part: n[1]['data-part'] }))
+  return [...mainGroups(nodes), ...parts]
+}
+function mainGroups(nodes) {
   const filled = nodes.filter(([, a]) => a.fill === 'currentColor')
   if (filled.length === 0) return [{ filled: false, d: iconPathData(nodes) }]
   if (filled.length === nodes.length) return [{ filled: true, d: iconPathData(filled) }]

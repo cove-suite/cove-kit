@@ -17,6 +17,19 @@ export const HAND = [
   ['table', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M3.5 9.5h17M3.5 14.5h17M9.2 4.5v15M14.8 4.5v15')],
   // H with a small 1 (the sheet's heading cell read as a malformed H)
   ['heading', () => S('M3.8 5v14M12.2 5v14M3.8 12h8.4M16.6 11.2l3-2v9.6')],
+  // text colour: a capital A over a thick bar; the bar is a separate part (data-part="swatch", see HAND_PARTS) that apps tint
+  ['text-color', () => S('M5.8 15.2L12 3.8l6.2 11.4M8.2 11h7.6')],
+  // highlighter: a chisel marker drawn upright, turned 45 degrees, with a short stroke under its tip
+  [
+    'highlighter',
+    () =>
+      U(
+        xf(U(S(rrect(9.2, 2.5, 5.6, 8.5, 1.4)), S('M9.8 11l1.4 4.5h1.6l1.4-4.5')), { rot: 45, around: [12, 9], dy: 2 }),
+        S('M4.5 20.4h10.5'),
+      ),
+  ],
+  // clear formatting: an italic-leaning T (no foot) with a separate x at the lower right
+  ['remove-formatting', () => U(S('M3.5 4.5h13M10.3 4.5L6.6 19.5'), S('M13.2 12.8l8 8M21.2 12.8l-8 8'))],
   ['filter', () => S('M3.5 6h17M7 12h10M10.5 18h3')],
   ['panel-right', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15')],
   ['panel-right-close', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15M7.5 9.5l2.5 2.5-2.5 2.5')],
@@ -144,5 +157,10 @@ export const HAND = [
   ['play-filled', () => U(S('M8 5.6v12.8l10.4-6.4z'), F('M8 5.6v12.8l10.4-6.4z'))],
   ['bookmark-filled', () => U(S('M6.8 4.6h10.4v15.8L12 16l-5.2 4.4z'), F('M6.8 4.6h10.4v15.8L12 16l-5.2 4.4z'))],
 ]
+
+/** Parts of a hand icon that stay separate paths so apps can tint them (rendered with data-part=<name>, after the body). */
+export const HAND_PARTS = {
+  'text-color': { swatch: () => S('M4.5 20.2h15', 3) },
+}
 
 export const HAND_SEED = (name) => [...name].reduce((a, c) => a + c.charCodeAt(0), 0) % 17

@@ -492,6 +492,12 @@
   "directional": false
  },
  {
+  "id": "highlighter",
+  "origin": "hand",
+  "bytes": 631,
+  "directional": false
+ },
+ {
   "id": "home",
   "origin": "sheet-2:0,0",
   "bytes": 1041,
@@ -834,6 +840,12 @@
   "directional": false
  },
  {
+  "id": "remove-formatting",
+  "origin": "hand",
+  "bytes": 675,
+  "directional": false
+ },
+ {
   "id": "repeat",
   "origin": "hand",
   "bytes": 921,
@@ -1059,6 +1071,12 @@
   "id": "terminal",
   "origin": "sheet-8:3,2",
   "bytes": 1246,
+  "directional": false
+ },
+ {
+  "id": "text-color",
+  "origin": "hand",
+  "bytes": 560,
   "directional": false
  },
  {

@@ -85,6 +85,7 @@ export declare const IconHeading: CoveIcon
 export declare const IconHeadphoneOff: CoveIcon
 export declare const IconHeadphones: CoveIcon
 export declare const IconHelp: CoveIcon
+export declare const IconHighlighter: CoveIcon
 export declare const IconHome: CoveIcon
 export declare const IconImage: CoveIcon
 export declare const IconImageOff: CoveIcon
@@ -142,6 +143,7 @@ export declare const IconQuote: CoveIcon
 export declare const IconRatio: CoveIcon
 export declare const IconRedo: CoveIcon
 export declare const IconRefresh: CoveIcon
+export declare const IconRemoveFormatting: CoveIcon
 export declare const IconRepeat: CoveIcon
 export declare const IconRepeat1: CoveIcon
 export declare const IconReply: CoveIcon
@@ -180,6 +182,7 @@ export declare const IconSystemUpdate: CoveIcon
 export declare const IconTable: CoveIcon
 export declare const IconTag: CoveIcon
 export declare const IconTerminal: CoveIcon
+export declare const IconTextColor: CoveIcon
 export declare const IconTheater: CoveIcon
 export declare const IconTimer: CoveIcon
 export declare const IconTrash: CoveIcon

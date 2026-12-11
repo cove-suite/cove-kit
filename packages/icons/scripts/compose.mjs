@@ -4,7 +4,7 @@ import { compose, strokeWidth, offset, simplify, paper } from './geom.mjs'
 import { offsetClip } from './kit.mjs'
 import { W, xf, wobble } from './kit.mjs'
 import { SHEET_ICONS, SHEET_MERGE, HAND_DIR, TW } from './icons.mjs'
-import { HAND, HAND_SEED } from './hand.mjs'
+import { HAND, HAND_PARTS, HAND_SEED } from './hand.mjs'
 
 const cellCache = new Map()
 function cell(sheet, r, c) {
@@ -92,9 +92,12 @@ export function buildAll({ only } = {}) {
       throw new Error(`${name}: ${e.message}`)
     }
     wobble(item, 0.13, HAND_SEED(name))
-    out.set(name, { item, meta: { src: 'hand', weight: W, dir: HAND_DIR.has(name) } })
+    const parts = {}
+    for (const [pn, pf] of Object.entries(HAND_PARTS[name] ?? {})) parts[pn] = wobble(pf(), 0.13, HAND_SEED(name))
+    out.set(name, { item, meta: { src: 'hand', weight: W, dir: HAND_DIR.has(name) }, parts })
   }
   for (const v of out.values()) {
+    for (const p of Object.values(v.parts ?? {})) p.reorient?.(true, true)
     v.item.reorient?.(true, true)
   }
   return out

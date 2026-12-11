@@ -87,6 +87,18 @@ Icon(painterResource(R.drawable.ic_cove_send), contentDescription = null)
 
 Directional icons are `autoMirrored` in both forms. XML icons tint via `?attr/colorControlNormal`.
 
+## Tinting a part (text-color)
+
+`text-color` (`IconTextColor`) is an "A" over a bar. The bar is its own path with `data-part="swatch"`, in both styles, so an app can show the chosen colour on it and leave the A alone:
+
+```css
+/* doodle: the bar is filled; standard: the bar is a stroke */
+[data-part='swatch'] { fill: var(--picked, currentColor); stroke: var(--picked, currentColor); }
+```
+
+Or inline: `<IconTextColor style={{ '--picked': '#d33' } as CSSProperties} />`. The standard style has `fill="none"` on the root, so only set `stroke` there; the doodle style only needs `fill`. Setting both is harmless because `fill` on a stroke-only path would fill nothing visible (a straight line has no area).
+On Android the same path is named `swatch` in the VectorDrawable (`android:name`) and in the ImageVector; the generated icons are single-tint, so draw your own bar there if you need a colour.
+
 ## Name mapping
 
 `mapping.json` is the table for the later swap, applied mechanically:

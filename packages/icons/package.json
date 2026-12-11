@@ -28,6 +28,7 @@
   "files": [
     "src",
     "svg",
+    "android",
     "mapping.json",
     "NOTICE",
     "README.md"

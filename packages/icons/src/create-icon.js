@@ -11,8 +11,9 @@ const MIRROR = { transform: 'scaleX(var(--cove-dir, 1))' }
  * ignored by doodle), extra SVG props. Decorative by default (aria-hidden); pass `aria-label`, `aria-labelledby` or
  * `title` to expose it. Direction-sensitive icons mirror when an ancestor sets `--cove-dir: -1`
  * (e.g. `[dir='rtl'] { --cove-dir: -1 }`).
+ * Icons with a tintable part (text-color) draw it as its own element with `data-part="<name>"`.
  */
-export function createCoveIcon(displayName, d, nodes, directional = false) {
+export function createCoveIcon(displayName, d, nodes, directional = false, parts = null) {
   const Icon = forwardRef(function CoveIcon(
     { size = 24, color, title, style, strokeWidth, absoluteStrokeWidth, iconStyle, children, ...rest },
     ref,
@@ -33,7 +34,10 @@ export function createCoveIcon(displayName, d, nodes, directional = false) {
     }
     const titleEl = title != null ? createElement('title', null, title) : null
     if (mode === 'doodle') {
-      return createElement('svg', { ...common, fill: color ?? 'currentColor', ...rest }, titleEl, createElement('path', { d }), children)
+      return createElement('svg', { ...common, fill: color ?? 'currentColor', ...rest }, titleEl, createElement('path', { d }),
+        parts && Object.entries(parts).map(([name, pd]) => createElement('path', { key: name, 'data-part': name, d: pd })),
+        children,
+      )
     }
     const sw = strokeWidth ?? 2
     return createElement(
