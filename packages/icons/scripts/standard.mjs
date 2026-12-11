@@ -21,7 +21,38 @@ export const EXTRA = {
   type: { lucide: 'type' },
   // parts: node index -> data-part name (the A's underline bar; apps tint it with [data-part=swatch])
   'text-color': { lucide: 'baseline', parts: { swatch: 0 } },
-  highlighter: { lucide: 'highlighter' },
+  // the marker is nudged up 1.5 to make room for a swatch bar (node 2) under its tip
+  highlighter: {
+    lucide: 'highlighter',
+    edit: (nodes) => [
+      ['path', { ...nodes[0][1], d: 'm9 9.5-6 6v3h9l3-3' }],
+      ['path', { ...nodes[1][1], d: 'm22 10.5-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 2.5' }],
+      ['path', { d: 'M3 22h9' }],
+    ],
+    parts: { swatch: 2 },
+  },
+  paste: { lucide: 'clipboard-paste' },
+  'format-painter': { lucide: 'paintbrush' },
+  subscript: { lucide: 'subscript' },
+  superscript: { lucide: 'superscript' },
+  'grow-font': { lucide: 'a-arrow-up' },
+  'shrink-font': { lucide: 'a-arrow-down' },
+  'line-spacing': { lucide: 'list-chevrons-up-down' },
+  replace: { lucide: 'replace' },
+  'select-all': { lucide: 'text-select' },
+  // custom glyph on the lucide stroke grid: the bottom of one page, a dashed line, the top of the next
+  'page-break': {
+    lucide: 'separator-horizontal',
+    edit: () => [
+      ['path', { d: 'M6 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4' }],
+      ['path', { d: 'M6 15v4a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-4' }],
+      ['path', { d: 'M2 12h2M9 12h2M13 12h2M20 12h2' }],
+    ],
+  },
+  pilcrow: { lucide: 'pilcrow' },
+  'word-count': { lucide: 'whole-word' },
+  'change-case': { lucide: 'case-sensitive' },
+  'dialog-launcher': { lucide: 'square-arrow-down-right' },
   'remove-formatting': { lucide: 'remove-formatting' },
   'align-left': { lucide: 'text-align-start' },
   'align-center': { lucide: 'text-align-center' },
@@ -88,6 +119,7 @@ export function standardIcons(ids) {
     const lucide = extra?.lucide ?? byId.get(id)
     if (!lucide) throw new Error(`standard style: no lucide icon for ${id}`)
     let nodes = readNode(lucide)
+    if (extra?.edit) nodes = extra.edit(nodes)
     if (extra?.fill) nodes = nodes.map(([t, a]) => [t, { ...a, fill: 'currentColor' }])
     if (extra?.parts) for (const [part, i] of Object.entries(extra.parts)) nodes[i] = [nodes[i][0], { ...nodes[i][1], 'data-part': part }]
     if (extra?.scale) nodes = [['circle', { cx: '12', cy: '12', r: '3', fill: 'currentColor' }]]

@@ -196,4 +196,5 @@ export const HAND_DIR = new Set([
   'corner-up-right',
   'repeat',
   'repeat-1',
+  'dialog-launcher',
 ])
