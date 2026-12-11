@@ -29,10 +29,19 @@ export const HAND = [
   // ---- Word ribbon icons ----
   // paste: clipboard with its clip and two lines of text
   ['paste', () => U(S('M8.5 5H7a2.5 2.5 0 0 0-2.5 2.5v11A2.5 2.5 0 0 0 7 21h10a2.5 2.5 0 0 0 2.5-2.5v-11A2.5 2.5 0 0 0 17 5h-1.5'), S(rrect(8.5, 3, 7, 4, 1.2)), S('M8.5 12h7M8.5 16h4.5'))],
-  // format painter: a flat brush, handle up-right, bristles down-left
+  // format painter: a paintbrush (handle, ferrule band, bristle head with two bristle lines), turned 45 degrees
   [
     'format-painter',
-    () => xf(U(S('M12 2.8v5.2'), S(rrect(8.6, 8, 6.8, 3.4, 0.9)), S('M9.2 11.4L8.6 16c0 2.4 1.4 3.9 3.4 4.8 2-.9 3.4-2.4 3.4-4.8l-.6-4.6')), { rot: 45, around: [12, 12] }),
+    () =>
+      xf(
+        U(
+          S(rrect(10.4, 2.8, 3.2, 5.7, 1.2)),
+          S(rrect(8.4, 8.5, 7.2, 3.2, 0.8)),
+          S('M8.8 11.7L7.6 16Q7.8 19.5 12 21.5Q16.2 19.5 16.4 16L15.2 11.7'),
+          S('M10.3 14.4v3.6M13.7 14.4v3.6'),
+        ),
+        { rot: 45, around: [12, 12] },
+      ),
   ],
   // subscript / superscript: an x with a small 2 low-right / high-right
   ['subscript', () => U(S('M3.8 4.5l8.2 10.5M12 4.5L3.8 15'), S(TWO(15.6, 14.6)))],

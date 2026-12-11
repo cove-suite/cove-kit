@@ -40,7 +40,15 @@ export const EXTRA = {
   'line-spacing': { lucide: 'list-chevrons-up-down' },
   replace: { lucide: 'replace' },
   'select-all': { lucide: 'text-select' },
-  'page-break': { lucide: 'separator-horizontal' },
+  // custom glyph on the lucide stroke grid: the bottom of one page, a dashed line, the top of the next
+  'page-break': {
+    lucide: 'separator-horizontal',
+    edit: () => [
+      ['path', { d: 'M6 9V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4' }],
+      ['path', { d: 'M6 15v4a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-4' }],
+      ['path', { d: 'M2 12h2M9 12h2M13 12h2M20 12h2' }],
+    ],
+  },
   pilcrow: { lucide: 'pilcrow' },
   'word-count': { lucide: 'whole-word' },
   'change-case': { lucide: 'case-sensitive' },

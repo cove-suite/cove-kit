@@ -2639,14 +2639,26 @@ object CoveStandardIcons {
     val PageBreak: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("PageBreak") {
             stdPath(filled = false) {
-                moveTo(16f, 16f)
-                lineTo(12f, 20f)
-                lineTo(8f, 16f)
-                moveTo(3f, 12f)
-                horizontalLineTo(21f)
-                moveTo(8f, 8f)
-                lineTo(12f, 4f)
-                lineTo(16f, 8f)
+                moveTo(6f, 9f)
+                verticalLineTo(5f)
+                curveTo(6f, 3.895f, 6.895f, 3f, 8f, 3f)
+                horizontalLineTo(16f)
+                curveTo(17.105f, 3f, 18f, 3.895f, 18f, 5f)
+                verticalLineTo(9f)
+                moveTo(6f, 15f)
+                verticalLineTo(19f)
+                curveTo(6f, 20.105f, 6.895f, 21f, 8f, 21f)
+                horizontalLineTo(16f)
+                curveTo(17.105f, 21f, 18f, 20.105f, 18f, 19f)
+                verticalLineTo(15f)
+                moveTo(2f, 12f)
+                horizontalLineTo(4f)
+                moveTo(9f, 12f)
+                horizontalLineTo(11f)
+                moveTo(13f, 12f)
+                horizontalLineTo(15f)
+                moveTo(20f, 12f)
+                horizontalLineTo(22f)
             }
         }
     }
