@@ -28,8 +28,8 @@ export const HAND = [
         S('M4.5 20.4h10.5'),
       ),
   ],
-  // clear formatting: a T struck through by a diagonal slash
-  ['remove-formatting', () => slash(S('M4.5 5h15M12 5v14.5M9.4 19.5h5.2'), 4.2, 3.8, 19.8, 20.2)],
+  // clear formatting: an italic-leaning T (no foot) with a separate x at the lower right
+  ['remove-formatting', () => U(S('M3.5 4.5h13M10.3 4.5L6.6 19.5'), S('M13.2 12.8l8 8M21.2 12.8l-8 8'))],
   ['filter', () => S('M3.5 6h17M7 12h10M10.5 18h3')],
   ['panel-right', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15')],
   ['panel-right-close', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15M7.5 9.5l2.5 2.5-2.5 2.5')],
