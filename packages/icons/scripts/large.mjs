@@ -45,12 +45,13 @@ const move = (d, tx, ty) => SvgPath(d).translate(tx, ty).toString()
 const handle = (cx, cy, r, len) => turn(`M${r} -2.25H${r + len - 2.25}A2.25 2.25 0 0 1 ${r + len - 2.25} 2.25H${r}Z`, 45, cx, cy)
 const handleBand = (cx, cy, r) => turn(`M${r + 3} -2.25V2.25`, 45, cx, cy)
 
-// ---- link: two stadium links at 45 degrees; each passes under the other once ----------------------
-const stad = (cx0, cx1) => `M${cx0} -4H${cx1}A4 4 0 0 1 ${cx1} 4H${cx0}A4 4 0 0 1 ${cx0} -4Z`
+// ---- link: two rounded-rectangle links at 45 degrees. B's right end sits inside A and A's left end inside B;
+// B passes over A at the top crossing and under it at the bottom one (a gap is cut in A's / B's outline) ----
 const linkA =
-  arc(3, 0, 4, 160.6, 270) + 'L10.5 -4A4 4 0 0 1 10.5 4L3 4' + arc(3, 0, 4, 90, 116.6, false)
+  arc(3.5, -1, 3.5, 235, 270) + 'H8.5' + arc(8.5, -1, 3.5, 270, 360, false) + 'V1' + arc(8.5, 1, 3.5, 0, 90, false) + 'H3.5' + arc(3.5, 1, 3.5, 90, 180, false) + 'V-1' + arc(3.5, -1, 3.5, 180, 195, false)
 const linkB =
-  arc(-3, 0, 4, -19.4, 90) + 'L-10.5 4A4 4 0 0 1 -10.5 -4L-3 -4' + arc(-3, 0, 4, 270, 296.6, false)
+  'M-1 3H-9' + arc(-9, 1, 2, 90, 180, false) + 'V-1' + arc(-9, -1, 2, 180, 270, false) + 'H2' + arc(2, -1, 2, 270, 360, false) + 'V1' + arc(2, 1, 2, 0, 75, false)
+const linkFrame = (d) => turn(move(d, -0.5, 0), -45, 16, 16)
 
 const DOC_LINES = lines([10.5, 21.5, 15], [10.5, 21.5, 18.5], [10.5, 16.5, 22])
 
@@ -70,14 +71,14 @@ export const LARGE_ICONS = [
     stroke: [rr(9, 3.5, 8, 5, 1.5)],
   }),
   def('page-break', false, {
-    fill: ['M7 3V10A2 2 0 0 0 9 12H23A2 2 0 0 0 25 10V3Z', 'M7 29V22A2 2 0 0 1 9 20H21L25 24V29Z'],
-    line: ['M7 3V10A2 2 0 0 0 9 12H23A2 2 0 0 0 25 10V3', lines([10.5, 21.5, 6.5], [10.5, 17, 9.5]), 'M7 29V22A2 2 0 0 1 9 20H21L25 24V29', 'M21 20V22.5A1.5 1.5 0 0 0 22.5 24H25', lines([10.5, 21.5, 26])],
-    stroke: [[5, 10, 15, 20, 25].map((x) => `M${x} 16h2`).join('')],
+    fill: ['M7 2V11A2 2 0 0 0 9 13H23A2 2 0 0 0 25 11V2Z', 'M7 30V21A2 2 0 0 1 9 19H21L25 23V30Z'],
+    line: ['M7 2V11A2 2 0 0 0 9 13H23A2 2 0 0 0 25 11V2', lines([10.5, 21.5, 6], [10.5, 17, 9.5]), 'M7 30V21A2 2 0 0 1 9 19H21L25 23V30', 'M21 19V21.5A1.5 1.5 0 0 0 22.5 23H25', lines([10.5, 17.5, 25], [10.5, 21.5, 28.5])],
+    stroke: [[4, 9, 14, 19, 24].map((x) => `M${x + 1} 16h2`).join('') + 'M26 16h2'],
   }),
   def('link', false, {
-    fill: [turn(stad(3, 10.5), -45, 16, 16), turn(stad(-10.5, -3), -45, 16, 16)],
-    line: [turn(linkA, -45, 16, 16)],
-    stroke: [turn(linkB, -45, 16, 16)],
+    fill: [linkFrame(rr(0, -4.5, 12, 9, 3.5)), linkFrame(rr(-11, -3, 15, 6, 2))],
+    line: [linkFrame(linkA)],
+    stroke: [linkFrame(linkB)],
   }),
   def('word-count', false, {
     fill: [page(3, 3, 18, 23, 2, 5)],
@@ -101,7 +102,6 @@ export const LARGE_ICONS = [
     stroke: ['M6 16H26M9 13L6 16L9 19M23 13L26 16L23 19'],
   }),
   def('formatting-marks', false, {
-    fill: ['M19 5H24V27H19Z'],
     tint: ['M13 5A5.5 5.5 0 0 0 13 16H19V5Z'],
     line: ['M24 5H13A5.5 5.5 0 0 0 13 16H19M19 5V27M24 5V27'],
   }),
@@ -167,13 +167,12 @@ export const LARGE_ICONS = [
     line: [page(7, 4, 18, 24, 2, 5), fold(7, 4, 18, 5)],
   }),
   def('spelling', false, {
-    fill: [rr(2.5, 3, 27, 12, 2.5)],
     line: [
-      move('M4.5 12.5L7.5 5.5L10.5 12.5M5.7 10.2H9.3', 1.75, 0),
-      move('M12.8 5.5V12.5H15.2A1.8 1.8 0 0 0 15.2 8.9H12.8M12.8 5.5H14.9A1.7 1.7 0 0 1 14.9 8.9', 1.75, 0),
-      move('M24.03 7.25A3.5 3.5 0 1 0 24.03 10.75', 1.75, 0),
+      'M3 14L7 3.5L11 14M4.6 10H9.4',
+      'M13.5 3.5V14H16.3A2.6 2.6 0 0 0 16.3 8.8H13.5M13.5 3.5H16A2.65 2.65 0 0 1 16 8.8',
+      'M27.62 5.37A4.2 5.25 0 1 0 27.62 12.13',
     ],
-    stroke: ['M6 23L11.5 28L26 19'],
+    stroke: ['M9.5 21L14.5 26L28 15.5'],
   }),
   def('track-changes', false, {
     fill: [page(3, 3, 17, 24, 2, 5)],
@@ -202,14 +201,13 @@ export const LARGE_ICONS = [
     stroke: [circ(22, 8.5, 5.5)],
   }),
   def('symbol', false, {
-    fill: [rr(3, 3, 26, 26, 3)],
-    line: ['M12.5 24.5C9.5 22.5 8 19.5 8 15A8 8 0 0 1 24 15C24 19.5 22.5 22.5 19.5 24.5'],
-    stroke: ['M7.5 24.5H12.5M19.5 24.5H24.5'],
+    fill: ['M12 26C8.5 24 7 20.5 7 15.5A9 9 0 0 1 25 15.5C25 20.5 23.5 24 20 26Z'],
+    line: ['M12 26C8.5 24 7 20.5 7 15.5A9 9 0 0 1 25 15.5C25 20.5 23.5 24 20 26'],
+    stroke: ['M5.5 26H12M20 26H26.5'],
   }),
   def('equation', false, {
-    fill: [rr(3, 3, 26, 26, 3)],
-    line: ['M12 10.5C11.8 16 11 20.5 8.8 24.5', 'M20 10.5C19.8 15 19.5 20 20 22.5C20.3 24.2 21.6 25 23.5 25'],
-    stroke: ['M6.5 10.5H25.5'],
+    line: ['M11.5 9.5C11.3 16 10.5 21 8.3 25.5', 'M20.5 9.5C20.3 15 20 20 20.5 22.5C20.8 24.4 22.2 25.5 24 25.5'],
+    stroke: ['M5 11.5V9.5H27'],
   }),
 ]
 

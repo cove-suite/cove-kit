@@ -10,19 +10,19 @@
         android:name="fill"
         android:fillColor="?android:attr/colorControlNormal"
         android:fillAlpha="0.12"
-        android:pathData="M7 3V10A2 2 0 0 0 9 12H23A2 2 0 0 0 25 10V3ZM7 29V22A2 2 0 0 1 9 20H21L25 24V29Z" />
+        android:pathData="M7 2V11A2 2 0 0 0 9 13H23A2 2 0 0 0 25 11V2ZM7 30V21A2 2 0 0 1 9 19H21L25 23V30Z" />
     <path
         android:name="line"
         android:strokeColor="?android:attr/colorControlNormal"
         android:strokeWidth="1.5"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M7 3V10A2 2 0 0 0 9 12H23A2 2 0 0 0 25 10V3M10.5 6.5H21.5M10.5 9.5H17M7 29V22A2 2 0 0 1 9 20H21L25 24V29M21 20V22.5A1.5 1.5 0 0 0 22.5 24H25M10.5 26H21.5" />
+        android:pathData="M7 2V11A2 2 0 0 0 9 13H23A2 2 0 0 0 25 11V2M10.5 6H21.5M10.5 9.5H17M7 30V21A2 2 0 0 1 9 19H21L25 23V30M21 19V21.5A1.5 1.5 0 0 0 22.5 23H25M10.5 25H17.5M10.5 28.5H21.5" />
     <path
         android:name="accent"
         android:strokeColor="@color/cove_large_icon_accent"
         android:strokeWidth="1.5"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M5 16H7M10 16H12M15 16H17M20 16H22M25 16H27" />
+        android:pathData="M5 16H7M10 16H12M15 16H17M20 16H22M25 16H27M26 16H28" />
 </vector>

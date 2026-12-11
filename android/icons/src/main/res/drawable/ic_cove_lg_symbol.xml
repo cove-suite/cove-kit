@@ -10,19 +10,19 @@
         android:name="fill"
         android:fillColor="?android:attr/colorControlNormal"
         android:fillAlpha="0.12"
-        android:pathData="M6 3H26A3 3 0 0 1 29 6V26A3 3 0 0 1 26 29H6A3 3 0 0 1 3 26V6A3 3 0 0 1 6 3Z" />
+        android:pathData="M12 26C8.5 24 7 20.5 7 15.5A9 9 0 0 1 25 15.5C25 20.5 23.5 24 20 26Z" />
     <path
         android:name="line"
         android:strokeColor="?android:attr/colorControlNormal"
         android:strokeWidth="1.5"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M12.5 24.5C9.5 22.5 8 19.5 8 15A8 8 0 0 1 24 15C24 19.5 22.5 22.5 19.5 24.5" />
+        android:pathData="M12 26C8.5 24 7 20.5 7 15.5A9 9 0 0 1 25 15.5C25 20.5 23.5 24 20 26" />
     <path
         android:name="accent"
         android:strokeColor="@color/cove_large_icon_accent"
         android:strokeWidth="1.5"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M7.5 24.5H12.5M19.5 24.5H24.5" />
+        android:pathData="M5.5 26H12M20 26H26.5" />
 </vector>
