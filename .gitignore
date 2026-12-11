@@ -11,3 +11,10 @@ secrets/
 .env.*
 !.env.example
 .npmrc
+
+# Android
+android/.gradle/
+android/build/
+android/icons/build/
+android/local.properties
+android/.kotlin/
