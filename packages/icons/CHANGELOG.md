@@ -1,5 +1,11 @@
 # @cove-suite/icons
 
+## 0.3.0
+
+### Minor Changes
+
+- ff1b239: Add Word ribbon icons; tintable highlighter
+
 ## 0.2.0
 
 ### Minor Changes
