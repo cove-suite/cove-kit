@@ -49,6 +49,23 @@ export const EXTRA = {
       ['path', { d: 'M2 12h2M9 12h2M13 12h2M20 12h2' }],
     ],
   },
+  // proofing status (spelling check in the status bar): an open book, with a check when nothing is wrong and a cross when something is
+  'proofing-ok': {
+    lucide: 'book-open',
+    edit: () => [
+      ['path', { d: 'M12 7v14' }],
+      ['path', { d: 'M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z' }],
+      ['path', { d: 'm14.6 10.4 1.9 1.9 3.4-3.8' }],
+    ],
+  },
+  'proofing-errors': {
+    lucide: 'book-open',
+    edit: () => [
+      ['path', { d: 'M12 7v14' }],
+      ['path', { d: 'M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z' }],
+      ['path', { d: 'm15 8.6 4 4M19 8.6l-4 4' }],
+    ],
+  },
   pilcrow: { lucide: 'pilcrow' },
   'word-count': { lucide: 'whole-word' },
   'change-case': { lucide: 'case-sensitive' },

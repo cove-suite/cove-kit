@@ -159,6 +159,8 @@ object CoveStyledIcons {
     val Plus: ImageVector @Composable get() = pick({ CoveStandardIcons.Plus }, { CoveIcons.Plus })
     val PlusCircle: ImageVector @Composable get() = pick({ CoveStandardIcons.PlusCircle }, { CoveIcons.PlusCircle })
     val Poll: ImageVector @Composable get() = pick({ CoveStandardIcons.Poll }, { CoveIcons.Poll })
+    val ProofingErrors: ImageVector @Composable get() = pick({ CoveStandardIcons.ProofingErrors }, { CoveIcons.ProofingErrors })
+    val ProofingOk: ImageVector @Composable get() = pick({ CoveStandardIcons.ProofingOk }, { CoveIcons.ProofingOk })
     val QueueMusic: ImageVector @Composable get() = pick({ CoveStandardIcons.QueueMusic }, { CoveIcons.QueueMusic })
     val Quote: ImageVector @Composable get() = pick({ CoveStandardIcons.Quote }, { CoveIcons.Quote })
     val Ratio: ImageVector @Composable get() = pick({ CoveStandardIcons.Ratio }, { CoveIcons.Ratio })
