@@ -11,8 +11,8 @@ Every output exists for both styles. Standard files are `svg/standard/<id>.svg`,
 | --- | --- | --- |
 | SVG | `svg/<id>.svg` | 24x24, `fill="currentColor"`, one filled path each |
 | React | `src/` (`IconSend`, ...) | tree-shakeable ESM, typed, `sideEffects: false` |
-| Android drawables | `android/drawable/ic_cove_<id_snake>.xml` | VectorDrawable, tinted by `?attr/colorControlNormal` |
-| Compose | `android/kotlin/CoveIcons.kt` (package `com.cove.chat.ui.icons` for now) | `CoveIcons.Send` (`ImageVector`, built once, cached) |
+| Android drawables | `android/icons/src/main/res/drawable/ic_cove_<id_snake>.xml` (repo root) | VectorDrawable, tinted by `?android:attr/colorControlNormal` |
+| Compose | `android/icons/src/main/kotlin/dev/cove/kit/icons/CoveIcons.kt` (package `dev.cove.kit.icons`) | `CoveIcons.Send` (`ImageVector`, built once, cached) |
 
 Review everything at `preview.html` (every icon at 16/20/24/32 px, light/dark, RTL toggle).
 
@@ -24,7 +24,7 @@ pnpm build      # regenerate every output (node scripts/build.mjs)
 pnpm test       # outputs are up to date + tsc + render checks
 ```
 
-The Android outputs are plain generated files for now; an AAR (published to Maven) with a neutral package name comes later.
+The Android outputs are generated into the Gradle library at `android/` in the repo root (committed; `pnpm test` checks they are up to date) and published as an AAR through JitPack.
 `sync-web.mjs`, `codemod-lucide.mjs` and `coverage.mjs` are Cove Chat app tooling (they rewrite and audit Chat's own sources), so they stay in the Cove Chat repo and are not part of the kit.
 
 Set `npm_config_manage_package_manager_versions=false` if pnpm complains about the packageManager field.
@@ -80,12 +80,35 @@ XML users pick `ic_cove_std_send` or `ic_cove_send` themselves. `CoveIcons` (doo
 
 ## Android
 
+Published through [JitPack](https://jitpack.io) as an AAR (minSdk 26, Compose via `compose-ui-graphics`). The repo has one Android module, `icons`, so the coordinate is `com.github.cove-suite.cove-kit:icons:<tag>`. The tag is `icons-v<version>` (the release also pushes it; the `@cove-suite/icons@x.y.z` Changesets tags are not valid JitPack versions).
+
 ```kotlin
+// settings.gradle.kts
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven("https://jitpack.io")
+    }
+}
+
+// app/build.gradle.kts
+dependencies {
+    implementation("com.github.cove-suite.cove-kit:icons:icons-v0.3.0")
+}
+```
+
+```kotlin
+import dev.cove.kit.icons.CoveIcons
+import dev.cove.kit.icons.R
+
 Icon(CoveIcons.Send, contentDescription = null)              // preferred: no XML inflation
 Icon(painterResource(R.drawable.ic_cove_send), contentDescription = null)
 ```
 
-Directional icons are `autoMirrored` in both forms. XML icons tint via `?attr/colorControlNormal`.
+Resource ids live in the library's own `R` class (`dev.cove.kit.icons.R`; apps with `android.nonTransitiveRClass=true` must import it). Every drawable is prefixed `ic_cove_` / `ic_cove_std_`, so none clash with app resources. Build locally with `cd android && ./gradlew :icons:assembleRelease`.
+
+Directional icons are `autoMirrored` in both forms. XML icons tint via `?android:attr/colorControlNormal`.
 
 ## Tinting a part (text-color)
 

@@ -1,0 +1,6 @@
+# JitPack build for the Android library. The Gradle project lives in android/, so build it there.
+# Consume with: implementation("com.github.cove-suite.cove-kit:icons:icons-v<version>")  (see packages/icons/README.md)
+jdk:
+  - openjdk21
+install:
+  - cd android && ./gradlew --no-daemon :icons:assembleRelease :icons:publishToMavenLocal
