@@ -17,3 +17,16 @@ export interface CoveIconProps extends Omit<SVGProps<SVGSVGElement>, 'ref'> {
 }
 
 export type CoveIcon = ForwardRefExoticComponent<CoveIconProps & RefAttributes<SVGSVGElement>>
+
+export interface CoveLargeIconProps extends Omit<SVGProps<SVGSVGElement>, 'ref'> {
+  /** Width and height in px (default 32: the large set is drawn for 32). */
+  size?: number | string
+  /** The ink (outline and soft fill); default currentColor. */
+  color?: string
+  /** The accent detail (data-part="accent"); default the Tidewater accent via --cove-accent / --doodle-accent. */
+  accent?: string
+  /** Accessible name rendered as <title>; also makes the icon non-decorative. */
+  title?: string
+}
+
+export type CoveLargeIcon = ForwardRefExoticComponent<CoveLargeIconProps & RefAttributes<SVGSVGElement>>
