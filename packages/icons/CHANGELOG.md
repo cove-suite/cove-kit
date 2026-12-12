@@ -1,5 +1,11 @@
 # @cove-suite/icons
 
+## 0.5.1
+
+### Patch Changes
+
+- 0c0b708: proofing status icons
+
 ## 0.5.0
 
 ### Minor Changes
