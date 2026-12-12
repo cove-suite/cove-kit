@@ -66,6 +66,8 @@ const EYE = 'M17 23.5C19.2 19.7 21.2 18.3 23.5 18.3S27.8 19.7 30 23.5C27.8 27.3 
 // back square (3,6,13,13) of bring-forward / send-backward: its outline stops at the front square (9,12), and the soft fill skips the covered corner
 const BACK_OUT = 'M9 19H5A2 2 0 0 1 3 17V8A2 2 0 0 1 5 6H14A2 2 0 0 1 16 8V12'
 const BACK_L = 'M5 6H14A2 2 0 0 1 16 8V12H9V19H5A2 2 0 0 1 3 17V8A2 2 0 0 1 5 6Z'
+// a tiny mountain inside a 9 x 7 figure box at (x, y)
+const peak = (x, y) => `M${x + 2} ${y + 5.2}L${x + 4.5} ${y + 2.5}L${x + 7} ${y + 5.2}`
 // the 24 px anchor shape grown to the 32 px grid
 const scaleUp = (d) => SvgPath(d).scale(1.2).translate(1.6, 1.5).toString()
 
@@ -254,8 +256,9 @@ export const LARGE_ICONS = [
     stroke: ['M10.5 18H21.5', digit1(10.5, 20.4)],
   }),
   def('next-footnote', false, {
-    line: ['M5.5 9.5L10 6V19', lines([5, 15, 24], [5, 11, 27.5])],
-    stroke: ['M23 5V22M18.2 17.2L23 22L27.8 17.2', 'M19 27H27'],
+    fill: [page(5, 4, 16, 24, 2, 5)],
+    line: [page(5, 4, 16, 24, 2, 5), fold(5, 4, 16, 5), lines([8.5, 13, 16], [8.5, 17.5, 20], [8.5, 14, 24])],
+    stroke: [digit1(15.2, 10.6), 'M26 8V24M22.8 20.8L26 24L29.2 20.8'],
   }),
   def('show-notes', false, {
     fill: [page(7, 4, 18, 24, 2, 5)],
@@ -309,7 +312,8 @@ export const LARGE_ICONS = [
   }),
   def('insert-caption', false, {
     fill: [rr(4, 4, 24, 16, 2.5)],
-    line: [rr(4, 4, 24, 16, 2.5), 'M8 17L13 11.5L18 17'],
+    line: [rr(4, 4, 24, 16, 2.5), 'M4 17.5L11.5 11L16.5 16L19.5 13L28 20'],
+    solid: [circ(22, 9.5, 2)],
     stroke: [lines([8, 24, 24.5], [11, 21, 28])],
   }),
   def('cross-reference', false, {
@@ -324,12 +328,11 @@ export const LARGE_ICONS = [
     stroke: ['M15.5 4V15.5L19 12.5L22.5 15.5V4'],
   }),
   def('insert-table-of-figures', false, {
-    fill: [rr(3.5, 3.5, 8, 6, 1.5), rr(3.5, 13, 8, 6, 1.5), rr(3.5, 22.5, 8, 6, 1.5)],
-    line: [rr(3.5, 3.5, 8, 6, 1.5), rr(3.5, 13, 8, 6, 1.5), rr(3.5, 22.5, 8, 6, 1.5), lines([26.5, 28, 6.5], [26.5, 28, 16], [26.5, 28, 25.5])],
+    fill: [rr(3.5, 3, 9, 7, 1.5), rr(3.5, 12.5, 9, 7, 1.5), rr(3.5, 22, 9, 7, 1.5)],
+    line: [rr(3.5, 3, 9, 7, 1.5), peak(3.5, 3), rr(3.5, 12.5, 9, 7, 1.5), peak(3.5, 12.5), rr(3.5, 22, 9, 7, 1.5), peak(3.5, 22), lines([26.5, 28, 6.5], [26.5, 28, 16], [26.5, 28, 25.5])],
     stroke: [[6.5, 16, 25.5].map((y) => [14.5, 17.5, 20.5, 23.5].map((x) => `M${x} ${y}h.01`).join('')).join('')],
   }),
 ]
-
 const norm = (ds = []) => ds.map((d) => SvgPath(d).abs().round(2).toString()).join('')
 
 /** Normalised layers: { id, rtl, fill, tint, line, stroke, solid } with one path-data string per layer ('' = none). */

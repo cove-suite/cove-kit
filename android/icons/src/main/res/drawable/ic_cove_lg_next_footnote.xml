@@ -7,17 +7,22 @@
     android:viewportWidth="32"
     android:viewportHeight="32">
     <path
+        android:name="fill"
+        android:fillColor="?android:attr/colorControlNormal"
+        android:fillAlpha="0.12"
+        android:pathData="M7 4H16L21 9V26A2 2 0 0 1 19 28H7A2 2 0 0 1 5 26V6A2 2 0 0 1 7 4Z" />
+    <path
         android:name="line"
         android:strokeColor="?android:attr/colorControlNormal"
         android:strokeWidth="1.5"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M5.5 9.5L10 6V19M5 24H15M5 27.5H11" />
+        android:pathData="M7 4H16L21 9V26A2 2 0 0 1 19 28H7A2 2 0 0 1 5 26V6A2 2 0 0 1 7 4ZM16 4V7.5A1.5 1.5 0 0 0 17.5 9H21M8.5 16H13M8.5 20H17.5M8.5 24H14" />
     <path
         android:name="accent"
         android:strokeColor="@color/cove_large_icon_accent"
         android:strokeWidth="1.5"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M23 5V22M18.2 17.2L23 22 27.8 17.2M19 27H27" />
+        android:pathData="M15.4 12L17 10.6V16.2M26 8V24M22.8 20.8L26 24 29.2 20.8" />
 </vector>

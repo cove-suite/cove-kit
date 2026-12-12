@@ -602,7 +602,7 @@
  {
   "id": "insert-caption",
   "origin": "hand",
-  "bytes": 959,
+  "bytes": 1035,
   "directional": false
  },
  {
@@ -614,13 +614,13 @@
  {
   "id": "insert-footnote",
   "origin": "hand",
-  "bytes": 1360,
+  "bytes": 1370,
   "directional": false
  },
  {
   "id": "insert-table-of-figures",
   "origin": "hand",
-  "bytes": 1723,
+  "bytes": 1725,
   "directional": false
  },
  {
@@ -818,7 +818,7 @@
  {
   "id": "next-footnote",
   "origin": "hand",
-  "bytes": 580,
+  "bytes": 1390,
   "directional": false
  },
  {
