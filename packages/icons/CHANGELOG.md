@@ -1,5 +1,11 @@
 # @cove-suite/icons
 
+## 0.6.0
+
+### Minor Changes
+
+- 5442256: ribbon icons for review, footnotes, arrange and references
+
 ## 0.5.1
 
 ### Patch Changes
