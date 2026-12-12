@@ -59,6 +59,16 @@ const digit1 = (x, y) => `M${x + 0.2} ${y + 1.4}L${x + 1.8} ${y}V${y + 5.6}`
 const digit2 = (x, y) => `M${x} ${y + 1.5}C${x + 0.2} ${y + 0.5} ${x + 0.9} ${y} ${x + 1.8} ${y}C${x + 2.8} ${y} ${x + 3.5} ${y + 0.6} ${x + 3.5} ${y + 1.5}C${x + 3.5} ${y + 3} ${x + 0.5} ${y + 3.8} ${x} ${y + 5.6}H${x + 3.6}`
 const digit3 = (x, y) => `M${x} ${y + 0.9}Q${x + 0.6} ${y} ${x + 1.8} ${y}Q${x + 3.4} ${y} ${x + 3.4} ${y + 1.4}Q${x + 3.4} ${y + 2.6} ${x + 1.6} ${y + 2.7}Q${x + 3.6} ${y + 2.9} ${x + 3.6} ${y + 4.2}Q${x + 3.6} ${y + 5.6} ${x + 1.8} ${y + 5.6}Q${x + 0.5} ${y + 5.6} ${x} ${y + 4.6}`
 
+// shared parts of the review / arrange icons
+const PAGE_OPEN = 'M10.5 26H5A2 2 0 0 1 3 24V5A2 2 0 0 1 5 3H16L21 8V16'
+const DOC_LINES_OPEN = lines([7, 17, 9.5], [7, 17, 13], [7, 12, 16.5])
+const EYE = 'M17 23.5C19.2 19.7 21.2 18.3 23.5 18.3S27.8 19.7 30 23.5C27.8 27.3 25.8 28.7 23.5 28.7S19.2 27.3 17 23.5Z'
+// back square (3,6,13,13) of bring-forward / send-backward: its outline stops at the front square (9,12), and the soft fill skips the covered corner
+const BACK_OUT = 'M9 19H5A2 2 0 0 1 3 17V8A2 2 0 0 1 5 6H14A2 2 0 0 1 16 8V12'
+const BACK_L = 'M5 6H14A2 2 0 0 1 16 8V12H9V19H5A2 2 0 0 1 3 17V8A2 2 0 0 1 5 6Z'
+// the 24 px anchor shape grown to the 32 px grid
+const scaleUp = (d) => SvgPath(d).scale(1.2).translate(1.6, 1.5).toString()
+
 // ---- the icons ------------------------------------------------------------------------------------
 // layers: fill (path[]), tint (accent at 0.24), line, stroke (accent outline), solid (accent filled)
 const def = (id, rtl, l) => ({ id, rtl, ...l })
@@ -206,6 +216,117 @@ export const LARGE_ICONS = [
   def('equation', false, {
     line: ['M11.5 9.5C11.3 16 10.5 21 8.3 25.5', 'M20.5 9.5C20.3 15 20 20 20.5 22.5C20.8 24.4 22.2 25.5 24 25.5'],
     stroke: ['M5 11.5V9.5H27'],
+  }),
+  // ---- Review, Footnotes, Arrange, References (ribbon icons 2) ----
+  def('accept-change', false, {
+    fill: [page(3, 3, 18, 23, 2, 5)],
+    tint: [circ(23.5, 23.5, 6)],
+    line: [PAGE_OPEN, fold(3, 3, 18, 5), DOC_LINES_OPEN],
+    stroke: [circ(23.5, 23.5, 6), 'M20.5 23.7L22.7 25.9L26.8 21.2'],
+  }),
+  def('reject-change', false, {
+    fill: [page(3, 3, 18, 23, 2, 5)],
+    tint: [circ(23.5, 23.5, 6)],
+    line: [PAGE_OPEN, fold(3, 3, 18, 5), DOC_LINES_OPEN],
+    stroke: [circ(23.5, 23.5, 6), 'M21 21L26 26M26 21L21 26'],
+  }),
+  def('display-for-review', false, {
+    fill: [page(3, 3, 18, 23, 2, 5)],
+    tint: [EYE],
+    line: [PAGE_OPEN, fold(3, 3, 18, 5), DOC_LINES_OPEN],
+    stroke: [EYE],
+    solid: [circ(23.5, 23.5, 1.9)],
+  }),
+  def('reviewing-pane', false, {
+    fill: [rr(3, 5, 26, 22, 2.5)],
+    tint: ['M3 7.5A2.5 2.5 0 0 1 5.5 5H12V27H5.5A2.5 2.5 0 0 1 3 24.5Z'],
+    line: [rr(3, 5, 26, 22, 2.5), lines([5.5, 9.5, 10], [5.5, 9.5, 14], [5.5, 9.5, 18], [5.5, 9.5, 22]), lines([15.5, 26.5, 10], [15.5, 26.5, 13.5], [15.5, 22, 17], [15.5, 26.5, 20.5], [15.5, 24, 24])],
+    stroke: ['M12 5V27'],
+  }),
+  def('insert-footnote', false, {
+    fill: [page(7, 4, 18, 24, 2, 5)],
+    line: [page(7, 4, 18, 24, 2, 5), fold(7, 4, 18, 5), lines([10.5, 21.5, 10.5], [10.5, 21.5, 14]), lines([14.5, 21.5, 23.2])],
+    stroke: ['M10.5 18H16', digit1(10.5, 20.4)],
+  }),
+  def('insert-endnote', false, {
+    fill: [page(7, 4, 18, 24, 2, 5)],
+    line: [page(7, 4, 18, 24, 2, 5), fold(7, 4, 18, 5), lines([10.5, 21.5, 10.5], [10.5, 16.5, 14]), lines([14.5, 21.5, 23.2])],
+    stroke: ['M10.5 18H21.5', digit1(10.5, 20.4)],
+  }),
+  def('next-footnote', false, {
+    line: ['M5.5 9.5L10 6V19', lines([5, 15, 24], [5, 11, 27.5])],
+    stroke: ['M23 5V22M18.2 17.2L23 22L27.8 17.2', 'M19 27H27'],
+  }),
+  def('show-notes', false, {
+    fill: [page(7, 4, 18, 24, 2, 5)],
+    tint: [rr(10, 17, 12, 8, 1.5)],
+    line: [page(7, 4, 18, 24, 2, 5), fold(7, 4, 18, 5), lines([10.5, 21.5, 10.5], [10.5, 17, 14]), lines([13, 19, 21])],
+    stroke: [rr(10, 17, 12, 8, 1.5)],
+  }),
+  def('position', false, {
+    fill: [page(7, 4, 18, 24, 2)],
+    tint: [rr(15.5, 8, 6.5, 7, 1)],
+    line: [page(7, 4, 18, 24, 2), lines([10.5, 13, 9.5], [10.5, 13, 13]), lines([10.5, 21.5, 18.5], [10.5, 21.5, 22], [10.5, 16.5, 25.5])],
+    stroke: [rr(15.5, 8, 6.5, 7, 1)],
+  }),
+  def('wrap-text', false, {
+    tint: [rr(12, 9, 8, 10.5, 1.5)],
+    line: [lines([4, 28, 5], [4, 9.5, 10.5], [22.5, 28, 10.5], [4, 9.5, 14], [22.5, 28, 14], [4, 9.5, 17.5], [22.5, 28, 17.5], [4, 28, 23], [4, 22, 26.5])],
+    stroke: [rr(12, 9, 8, 10.5, 1.5)],
+  }),
+  def('bring-forward', false, {
+    fill: [BACK_L],
+    tint: [rr(9, 12, 13, 13, 2)],
+    line: [BACK_OUT, 'M27.5 13V4M24.3 7.2L27.5 4L30.7 7.2'],
+    stroke: [rr(9, 12, 13, 13, 2)],
+  }),
+  def('send-backward', false, {
+    fill: [rr(9, 12, 13, 13, 2)],
+    tint: [BACK_L],
+    line: [rr(9, 12, 13, 13, 2), 'M27.5 19V28M24.3 24.8L27.5 28L30.7 24.8'],
+    stroke: [BACK_OUT],
+  }),
+  def('align-objects', false, {
+    fill: [rr(9, 5, 18, 6, 1.5), rr(9, 13, 11, 6, 1.5), rr(9, 21, 14, 6, 1.5)],
+    line: [rr(9, 5, 18, 6, 1.5), rr(9, 13, 11, 6, 1.5), rr(9, 21, 14, 6, 1.5)],
+    stroke: ['M5 3V29'],
+  }),
+  def('anchor', false, {
+    tint: [scaleUp(circ(12, 4, 2))],
+    line: [scaleUp('M12 6V22M9 11H15'), scaleUp('M19 13L21 12A9 9 0 0 1 3 12L5 13')],
+    stroke: [scaleUp(circ(12, 4, 2))],
+  }),
+  def('table-of-contents', false, {
+    fill: [page(7, 4, 18, 24, 2, 5)],
+    line: [page(7, 4, 18, 24, 2, 5), fold(7, 4, 18, 5), lines([10.5, 14, 10.5], [13, 16, 15], [10.5, 14, 19.5], [13, 15.5, 24]), lines([20.5, 21.5, 10.5], [20.5, 21.5, 15], [20.5, 21.5, 19.5], [20.5, 21.5, 24])],
+    stroke: ['M16.2 10.5h.01M18.4 10.5h.01M18.4 15h.01M16.2 19.5h.01M18.4 19.5h.01M17.6 24h.01M19.2 24h.01'],
+  }),
+  def('update-table', false, {
+    fill: [page(3, 3, 18, 23, 2, 5)],
+    tint: [circ(23.5, 23.5, 6)],
+    line: [PAGE_OPEN, fold(3, 3, 18, 5), lines([7, 10.5, 10.5], [9, 12.5, 14], [7, 10.5, 17.5], [9, 12, 21]), 'M13 10.5h.01M15.2 10.5h.01M15 14h.01M13 17.5h.01M15.2 17.5h.01'],
+    stroke: [circ(23.5, 23.5, 6), 'M27.3 23.5A3.8 3.8 0 1 1 23.5 19.7', 'M22.2 18.2L24.2 19.7L22.2 21.3'],
+  }),
+  def('insert-caption', false, {
+    fill: [rr(4, 4, 24, 16, 2.5)],
+    line: [rr(4, 4, 24, 16, 2.5), 'M8 17L13 11.5L18 17'],
+    stroke: [lines([8, 24, 24.5], [11, 21, 28])],
+  }),
+  def('cross-reference', false, {
+    fill: [rr(3, 3, 13, 16.5, 2), rr(18, 13, 11, 16, 2)],
+    line: [rr(3, 3, 13, 16.5, 2), lines([6.5, 12.5, 8], [6.5, 12.5, 11.5], [6.5, 10, 15]), rr(18, 13, 11, 16, 2), lines([21, 26, 18], [21, 26, 21.5], [21, 24, 25])],
+    stroke: ['M9.5 19.5V23.5A2 2 0 0 0 11.5 25.5H15', 'M13 23.3L15.2 25.5L13 27.7'],
+  }),
+  def('insert-bookmark', false, {
+    fill: [rr(7, 4, 18, 24, 2)],
+    tint: ['M15.5 4V15.5L19 12.5L22.5 15.5V4Z'],
+    line: [rr(7, 4, 18, 24, 2), lines([10.5, 12.5, 9], [10.5, 12.5, 12.5]), lines([10.5, 21.5, 20], [10.5, 17, 23.5])],
+    stroke: ['M15.5 4V15.5L19 12.5L22.5 15.5V4'],
+  }),
+  def('insert-table-of-figures', false, {
+    fill: [rr(3.5, 3.5, 8, 6, 1.5), rr(3.5, 13, 8, 6, 1.5), rr(3.5, 22.5, 8, 6, 1.5)],
+    line: [rr(3.5, 3.5, 8, 6, 1.5), rr(3.5, 13, 8, 6, 1.5), rr(3.5, 22.5, 8, 6, 1.5), lines([26.5, 28, 6.5], [26.5, 28, 16], [26.5, 28, 25.5])],
+    stroke: [[6.5, 16, 25.5].map((y) => [14.5, 17.5, 20.5, 23.5].map((x) => `M${x} ${y}h.01`).join('')).join('')],
   }),
 ]
 

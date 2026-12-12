@@ -1,6 +1,7 @@
 // Hand-authored icons: the ones the sheets got wrong or lacked. Drawn as centre-lines on the 24 grid
 // (2px padding, stroke 1.75), outlined with round caps/joins, then given the same low-frequency wobble as the sheets.
 import { S, F, U, sub, xf, slash, W } from './kit.mjs'
+import { GLYPHS } from './ribbon-glyphs.mjs'
 
 const circ = (cx, cy, r) => `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0z`
 // four-point sparkle, concave sides
@@ -85,6 +86,8 @@ export const HAND = [
   ['change-case', () => U(S('M3 18.5L8 5.5l5 13M4.9 14h6.2'), S(circ(17.2, 15.3, 2.8)), S('M20 12.5v6.1'))],
   // dialog launcher: the small corner arrow on a ribbon group
   ['dialog-launcher', () => U(S(rrect(3.5, 3.5, 17, 17, 2.5)), S('M8.5 8.5l7 7M15.5 10.5v5h-5'))],
+  // Review, Footnotes, Arrange and References ribbon icons: shared centre-lines in ribbon-glyphs.mjs
+  ...Object.entries(GLYPHS).map(([id, g]) => [id, () => U(...g.d.map((d) => S(d)), ...(g.fill ?? []).map((d) => F(d)))]),
   ['filter', () => S('M3.5 6h17M7 12h10M10.5 18h3')],
   ['panel-right', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15')],
   ['panel-right-close', () => S(rrect(3.5, 4.5, 17, 15, 2.5) + 'M14.5 4.5v15M7.5 9.5l2.5 2.5-2.5 2.5')],

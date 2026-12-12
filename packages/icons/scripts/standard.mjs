@@ -4,6 +4,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { createRequire } from 'node:module'
 import { LUCIDE } from './mapping.mjs'
+import { GLYPHS } from './ribbon-glyphs.mjs'
 
 const here = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'))
 const req = createRequire(path.resolve(here, '../package.json'))
@@ -66,6 +67,10 @@ export const EXTRA = {
       ['path', { d: 'm15 8.6 4 4M19 8.6l-4 4' }],
     ],
   },
+  // Review, Footnotes, Arrange and References ribbon icons: custom glyphs (ribbon-glyphs.mjs), the same centre-lines the doodle style outlines
+  ...Object.fromEntries(
+    Object.entries(GLYPHS).map(([id, g]) => [id, { lucide: 'file', edit: () => [...g.d.map((d) => ['path', { d }]), ...(g.fill ?? []).map((d) => ['path', { d, fill: 'currentColor' }])] }]),
+  ),
   pilcrow: { lucide: 'pilcrow' },
   'word-count': { lucide: 'whole-word' },
   'change-case': { lucide: 'case-sensitive' },
