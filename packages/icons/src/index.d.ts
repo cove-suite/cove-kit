@@ -146,6 +146,8 @@ export declare const IconPlayFilled: CoveIcon
 export declare const IconPlus: CoveIcon
 export declare const IconPlusCircle: CoveIcon
 export declare const IconPoll: CoveIcon
+export declare const IconProofingErrors: CoveIcon
+export declare const IconProofingOk: CoveIcon
 export declare const IconQueueMusic: CoveIcon
 export declare const IconQuote: CoveIcon
 export declare const IconRatio: CoveIcon

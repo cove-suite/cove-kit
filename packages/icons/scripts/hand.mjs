@@ -71,6 +71,9 @@ export const HAND = [
   ],
   // page break: two half pages with a dashed line between them
   ['page-break', () => U(S('M5.5 9.5v-4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v4M5.5 14.5v4a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4'), S('M2.8 12h3M9.4 12h2M12.6 12h2M18.2 12h3'))],
+  // proofing status: an open book with a check (nothing wrong) or a cross (something is misspelled)
+  ['proofing-ok', () => U(S('M12 7.2v13.3M3.5 18.2a1 1 0 0 1-1-1V4.2a1 1 0 0 1 1-1h4.8a3.8 3.8 0 0 1 3.7 3.7 3.8 3.8 0 0 1 3.7-3.7h4.8a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-5.7a2.9 2.9 0 0 0-2.8 2.8 2.9 2.9 0 0 0-2.8-2.8z'), S('M14.6 10.4l1.9 1.9 3.4-3.8'))],
+  ['proofing-errors', () => U(S('M12 7.2v13.3M3.5 18.2a1 1 0 0 1-1-1V4.2a1 1 0 0 1 1-1h4.8a3.8 3.8 0 0 1 3.7 3.7 3.8 3.8 0 0 1 3.7-3.7h4.8a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-5.7a2.9 2.9 0 0 0-2.8 2.8 2.9 2.9 0 0 0-2.8-2.8z'), S('M15 8.6l4 4M19 8.6l-4 4'))],
   // pilcrow: the paragraph mark
   ['pilcrow', () => S('M16 4.2v15.6M12 4.2v15.6M12 4.2H8.6a4.2 4.2 0 0 0 0 8.4H12M12 4.2h4')],
   // word count: "a" and "b" over a bracket

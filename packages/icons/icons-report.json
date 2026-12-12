@@ -858,6 +858,18 @@
   "directional": false
  },
  {
+  "id": "proofing-errors",
+  "origin": "hand",
+  "bytes": 1150,
+  "directional": false
+ },
+ {
+  "id": "proofing-ok",
+  "origin": "hand",
+  "bytes": 985,
+  "directional": false
+ },
+ {
   "id": "queue-music",
   "origin": "hand",
   "bytes": 936,

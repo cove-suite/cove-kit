@@ -3043,6 +3043,61 @@ object CoveStandardIcons {
         }
     }
 
+    val ProofingErrors: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("ProofingErrors") {
+            stdPath(filled = false) {
+                moveTo(12f, 7f)
+                verticalLineTo(21f)
+                moveTo(3f, 18f)
+                curveTo(2.448f, 18f, 2f, 17.552f, 2f, 17f)
+                verticalLineTo(4f)
+                curveTo(2f, 3.448f, 2.448f, 3f, 3f, 3f)
+                horizontalLineTo(8f)
+                curveTo(10.209f, 3f, 12f, 4.791f, 12f, 7f)
+                curveTo(12f, 4.791f, 13.791f, 3f, 16f, 3f)
+                horizontalLineTo(21f)
+                curveTo(21.552f, 3f, 22f, 3.448f, 22f, 4f)
+                verticalLineTo(17f)
+                curveTo(22f, 17.552f, 21.552f, 18f, 21f, 18f)
+                horizontalLineTo(15f)
+                curveTo(13.343f, 18f, 12f, 19.343f, 12f, 21f)
+                curveTo(12f, 19.343f, 10.657f, 18f, 9f, 18f)
+                close()
+                moveTo(15f, 8.6f)
+                lineTo(19f, 12.6f)
+                moveTo(19f, 8.6f)
+                lineTo(15f, 12.6f)
+            }
+        }
+    }
+
+    val ProofingOk: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("ProofingOk") {
+            stdPath(filled = false) {
+                moveTo(12f, 7f)
+                verticalLineTo(21f)
+                moveTo(3f, 18f)
+                curveTo(2.448f, 18f, 2f, 17.552f, 2f, 17f)
+                verticalLineTo(4f)
+                curveTo(2f, 3.448f, 2.448f, 3f, 3f, 3f)
+                horizontalLineTo(8f)
+                curveTo(10.209f, 3f, 12f, 4.791f, 12f, 7f)
+                curveTo(12f, 4.791f, 13.791f, 3f, 16f, 3f)
+                horizontalLineTo(21f)
+                curveTo(21.552f, 3f, 22f, 3.448f, 22f, 4f)
+                verticalLineTo(17f)
+                curveTo(22f, 17.552f, 21.552f, 18f, 21f, 18f)
+                horizontalLineTo(15f)
+                curveTo(13.343f, 18f, 12f, 19.343f, 12f, 21f)
+                curveTo(12f, 19.343f, 10.657f, 18f, 9f, 18f)
+                close()
+                moveTo(14.6f, 10.4f)
+                lineTo(16.5f, 12.3f)
+                lineTo(19.9f, 8.5f)
+            }
+        }
+    }
+
     val QueueMusic: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("QueueMusic") {
             stdPath(filled = false) {

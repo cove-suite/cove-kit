@@ -2497,6 +2497,34 @@
       },
       "directional": false
     },
+    "proofing-errors": {
+      "react": "IconProofingErrors",
+      "svg": "svg/proofing-errors.svg",
+      "drawable": "ic_cove_proofing_errors",
+      "kotlin": "CoveIcons.ProofingErrors",
+      "lucide": "book-open",
+      "standard": {
+        "svg": "svg/standard/proofing-errors.svg",
+        "drawable": "ic_cove_std_proofing_errors",
+        "kotlin": "CoveStandardIcons.ProofingErrors",
+        "styled": "CoveStyledIcons.ProofingErrors"
+      },
+      "directional": false
+    },
+    "proofing-ok": {
+      "react": "IconProofingOk",
+      "svg": "svg/proofing-ok.svg",
+      "drawable": "ic_cove_proofing_ok",
+      "kotlin": "CoveIcons.ProofingOk",
+      "lucide": "book-open",
+      "standard": {
+        "svg": "svg/standard/proofing-ok.svg",
+        "drawable": "ic_cove_std_proofing_ok",
+        "kotlin": "CoveStandardIcons.ProofingOk",
+        "styled": "CoveStyledIcons.ProofingOk"
+      },
+      "directional": false
+    },
     "queue-music": {
       "react": "IconQueueMusic",
       "svg": "svg/queue-music.svg",
