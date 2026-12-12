@@ -3,12 +3,15 @@ export type { CoveIcon, CoveIconProps, CoveLargeIcon, CoveLargeIconProps } from 
 export type { CoveIconStyle } from './style.js'
 export { getCoveIconStyle, setCoveIconStyle } from './style.js'
 import type { CoveIcon, CoveLargeIcon } from './types.js'
+export declare const IconAcceptChange: CoveIcon
 export declare const IconAdmin: CoveIcon
 export declare const IconAlertCircle: CoveIcon
 export declare const IconAlignCenter: CoveIcon
 export declare const IconAlignJustify: CoveIcon
 export declare const IconAlignLeft: CoveIcon
+export declare const IconAlignObjects: CoveIcon
 export declare const IconAlignRight: CoveIcon
+export declare const IconAnchor: CoveIcon
 export declare const IconArchive: CoveIcon
 export declare const IconArrowDown: CoveIcon
 export declare const IconArrowLeft: CoveIcon
@@ -25,6 +28,7 @@ export declare const IconBold: CoveIcon
 export declare const IconBookmark: CoveIcon
 export declare const IconBookmarkFilled: CoveIcon
 export declare const IconBot: CoveIcon
+export declare const IconBringForward: CoveIcon
 export declare const IconCalendar: CoveIcon
 export declare const IconCalendarClock: CoveIcon
 export declare const IconCamera: CoveIcon
@@ -50,8 +54,10 @@ export declare const IconCopy: CoveIcon
 export declare const IconCornerDownLeft: CoveIcon
 export declare const IconCornerUpLeft: CoveIcon
 export declare const IconCornerUpRight: CoveIcon
+export declare const IconCrossReference: CoveIcon
 export declare const IconDevices: CoveIcon
 export declare const IconDialogLauncher: CoveIcon
+export declare const IconDisplayForReview: CoveIcon
 export declare const IconDot: CoveIcon
 export declare const IconDownload: CoveIcon
 export declare const IconDumbbell: CoveIcon
@@ -96,6 +102,11 @@ export declare const IconImageOff: CoveIcon
 export declare const IconImagePlus: CoveIcon
 export declare const IconIndent: CoveIcon
 export declare const IconInfo: CoveIcon
+export declare const IconInsertBookmark: CoveIcon
+export declare const IconInsertCaption: CoveIcon
+export declare const IconInsertEndnote: CoveIcon
+export declare const IconInsertFootnote: CoveIcon
+export declare const IconInsertTableOfFigures: CoveIcon
 export declare const IconItalic: CoveIcon
 export declare const IconKey: CoveIcon
 export declare const IconKeyboard: CoveIcon
@@ -128,6 +139,7 @@ export declare const IconMore: CoveIcon
 export declare const IconMoreVertical: CoveIcon
 export declare const IconMusic: CoveIcon
 export declare const IconMusicFile: CoveIcon
+export declare const IconNextFootnote: CoveIcon
 export declare const IconOutdent: CoveIcon
 export declare const IconPageBreak: CoveIcon
 export declare const IconPalette: CoveIcon
@@ -146,6 +158,7 @@ export declare const IconPlayFilled: CoveIcon
 export declare const IconPlus: CoveIcon
 export declare const IconPlusCircle: CoveIcon
 export declare const IconPoll: CoveIcon
+export declare const IconPosition: CoveIcon
 export declare const IconProofingErrors: CoveIcon
 export declare const IconProofingOk: CoveIcon
 export declare const IconQueueMusic: CoveIcon
@@ -153,11 +166,13 @@ export declare const IconQuote: CoveIcon
 export declare const IconRatio: CoveIcon
 export declare const IconRedo: CoveIcon
 export declare const IconRefresh: CoveIcon
+export declare const IconRejectChange: CoveIcon
 export declare const IconRemoveFormatting: CoveIcon
 export declare const IconRepeat: CoveIcon
 export declare const IconRepeat1: CoveIcon
 export declare const IconReplace: CoveIcon
 export declare const IconReply: CoveIcon
+export declare const IconReviewingPane: CoveIcon
 export declare const IconRotateCcw: CoveIcon
 export declare const IconRotateCw: CoveIcon
 export declare const IconSave: CoveIcon
@@ -166,6 +181,7 @@ export declare const IconScreenShare: CoveIcon
 export declare const IconSearch: CoveIcon
 export declare const IconSelectAll: CoveIcon
 export declare const IconSend: CoveIcon
+export declare const IconSendBackward: CoveIcon
 export declare const IconServerCog: CoveIcon
 export declare const IconSettings: CoveIcon
 export declare const IconShapes: CoveIcon
@@ -173,6 +189,7 @@ export declare const IconShare: CoveIcon
 export declare const IconShield: CoveIcon
 export declare const IconShieldAlert: CoveIcon
 export declare const IconShieldCheck: CoveIcon
+export declare const IconShowNotes: CoveIcon
 export declare const IconShrinkFont: CoveIcon
 export declare const IconSignal: CoveIcon
 export declare const IconSignalHigh: CoveIcon
@@ -195,6 +212,7 @@ export declare const IconSun: CoveIcon
 export declare const IconSuperscript: CoveIcon
 export declare const IconSystemUpdate: CoveIcon
 export declare const IconTable: CoveIcon
+export declare const IconTableOfContents: CoveIcon
 export declare const IconTag: CoveIcon
 export declare const IconTerminal: CoveIcon
 export declare const IconTextColor: CoveIcon
@@ -206,6 +224,7 @@ export declare const IconType: CoveIcon
 export declare const IconUnarchive: CoveIcon
 export declare const IconUnderline: CoveIcon
 export declare const IconUndo: CoveIcon
+export declare const IconUpdateTable: CoveIcon
 export declare const IconUpload: CoveIcon
 export declare const IconUser: CoveIcon
 export declare const IconUserCheck: CoveIcon
@@ -223,6 +242,7 @@ export declare const IconWand: CoveIcon
 export declare const IconWarning: CoveIcon
 export declare const IconWifiOff: CoveIcon
 export declare const IconWordCount: CoveIcon
+export declare const IconWrapText: CoveIcon
 export declare const IconZap: CoveIcon
 export declare const IconZoomIn: CoveIcon
 export declare const IconZoomOut: CoveIcon
@@ -254,3 +274,23 @@ export declare const IconLargeTextBox: CoveLargeIcon
 export declare const IconLargeShapes: CoveLargeIcon
 export declare const IconLargeSymbol: CoveLargeIcon
 export declare const IconLargeEquation: CoveLargeIcon
+export declare const IconLargeAcceptChange: CoveLargeIcon
+export declare const IconLargeRejectChange: CoveLargeIcon
+export declare const IconLargeDisplayForReview: CoveLargeIcon
+export declare const IconLargeReviewingPane: CoveLargeIcon
+export declare const IconLargeInsertFootnote: CoveLargeIcon
+export declare const IconLargeInsertEndnote: CoveLargeIcon
+export declare const IconLargeNextFootnote: CoveLargeIcon
+export declare const IconLargeShowNotes: CoveLargeIcon
+export declare const IconLargePosition: CoveLargeIcon
+export declare const IconLargeWrapText: CoveLargeIcon
+export declare const IconLargeBringForward: CoveLargeIcon
+export declare const IconLargeSendBackward: CoveLargeIcon
+export declare const IconLargeAlignObjects: CoveLargeIcon
+export declare const IconLargeAnchor: CoveLargeIcon
+export declare const IconLargeTableOfContents: CoveLargeIcon
+export declare const IconLargeUpdateTable: CoveLargeIcon
+export declare const IconLargeInsertCaption: CoveLargeIcon
+export declare const IconLargeCrossReference: CoveLargeIcon
+export declare const IconLargeInsertBookmark: CoveLargeIcon
+export declare const IconLargeInsertTableOfFigures: CoveLargeIcon
