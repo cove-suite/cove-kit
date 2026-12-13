@@ -1,15 +1,17 @@
-/* @cove-suite/tokens docs theme: Cove Docs Ink Blue. Load after tokens.css. Overrides only the primary / ring / link family. */
+/* @cove-suite/tokens docs theme: Cove Docs Slate Navy (Tidewater). Load after tokens.css. Overrides only the primary / ring / link family.
+   Contrast (WCAG 2.x): light primary #34477F on white 8.9:1, on sand #F4EFE6 7.8:1, light foreground #FBF8F4 on it 8.4:1;
+   dark primary #586FBB with white text 4.8:1; dark ring/link #8EA4EB on dark background #0C1520 7.6:1 (7.1:1 on dark card #131C28). */
 :root,
 .dark {
-  --primary: 230 47% 56%; /* #5A6CC4 white text 4.8:1 */
+  --primary: 226 42% 54%; /* #586FBB buttons, white text 4.8:1 */
   --primary-foreground: 0 0% 100%;
-  --ring: 231 69% 77%; /* #9AA6EC */
-  --link: 231 69% 77%;
+  --ring: 226 70% 74%; /* #8EA4EB, 7.6:1 on the dark background */
+  --link: 226 70% 74%;
 }
 
 .light {
-  --primary: 230 45% 45%; /* #3F51A8 Ink Blue */
-  --primary-foreground: 34 47% 97%;
-  --ring: 230 45% 45%;
-  --link: 230 45% 45%;
+  --primary: 225 42% 35%; /* #34477F Slate Navy */
+  --primary-foreground: 34 47% 97%; /* #FBF8F4 */
+  --ring: 225 42% 35%;
+  --link: 225 42% 35%;
 }

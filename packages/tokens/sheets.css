@@ -1,15 +1,16 @@
-/* @cove-suite/tokens sheets theme: Cove Sheets green. Load after tokens.css. Overrides only the primary / ring / link family. */
+/* @cove-suite/tokens sheets theme: Cove Sheets Sea Green #4C9A6B (144 34% 45%), a graphic colour (white 3.4:1, sand 3.0:1).
+   Text-sized buttons and links use #2B7A4F (147 48% 32%; white 5.3:1, sand 4.6:1). Load after tokens.css. Overrides only the primary / ring / link family. */
 :root,
 .dark {
-  --primary: 152 45% 36%; /* white text 4.5:1 */
+  --primary: 147 48% 32%; /* #2B7A4F, white text 5.3:1 */
   --primary-foreground: 0 0% 100%;
-  --ring: 152 50% 66%;
-  --link: 152 50% 66%;
+  --ring: 144 34% 45%; /* #4C9A6B */
+  --link: 144 34% 45%;
 }
 
 .light {
-  --primary: 152 57% 32%; /* #23805A */
+  --primary: 147 48% 32%; /* #2B7A4F */
   --primary-foreground: 34 47% 97%;
-  --ring: 152 57% 32%;
-  --link: 152 57% 32%;
+  --ring: 144 34% 45%; /* #4C9A6B, graphic use */
+  --link: 147 48% 32%;
 }
