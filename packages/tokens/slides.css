@@ -1,5 +1,7 @@
 /* @cove-suite/tokens slides theme: Cove Slides Chat Coral #EC8266 (13 78% 66%), shared with Cove Chat; a graphic colour (white 2.6:1, sand 2.3:1).
-   Text-sized buttons and links use #B8472A (12 63% 44%; white 5.3:1, sand 4.6:1). Load after tokens.css. Overrides only the primary / ring / link family. */
+   Text-sized buttons and links use #B8472A (12 63% 44%; white 5.3:1, sand 4.6:1).
+   Focus ring (WCAG 1.4.11, 3:1): light uses #B8472A (white 5.3:1, sand 4.6:1, card 4.9:1); dark keeps #EC8266
+   (on #0D131B 7.1:1, on card #151E2B 6.4:1; on #0C1520 7.0:1, on #131C28 6.5:1). Load after tokens.css. Overrides only the primary / ring / link family. */
 :root,
 .dark {
   --primary: 12 63% 44%; /* #B8472A, white text 5.3:1 */
@@ -11,6 +13,6 @@
 .light {
   --primary: 12 63% 44%; /* #B8472A */
   --primary-foreground: 34 47% 97%;
-  --ring: 13 78% 66%; /* #EC8266, graphic use */
+  --ring: 12 63% 44%; /* #B8472A, 4.6:1 on sand */
   --link: 12 63% 44%;
 }
