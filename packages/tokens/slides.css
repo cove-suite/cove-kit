@@ -1,15 +1,16 @@
-/* @cove-suite/tokens slides theme: Cove Slides coral. #D2603A is for graphics (ring); text-sized buttons and links use the darker #A8452A. Load after tokens.css. Overrides only the primary / ring / link family. */
+/* @cove-suite/tokens slides theme: Cove Slides Chat Coral #EC8266 (13 78% 66%), shared with Cove Chat; a graphic colour (white 2.6:1, sand 2.3:1).
+   Text-sized buttons and links use #B8472A (12 63% 44%; white 5.3:1, sand 4.6:1). Load after tokens.css. Overrides only the primary / ring / link family. */
 :root,
 .dark {
-  --primary: 15 62% 46%; /* white text 4.8:1 */
+  --primary: 12 63% 44%; /* #B8472A, white text 5.3:1 */
   --primary-foreground: 0 0% 100%;
-  --ring: 15 80% 72%;
-  --link: 15 80% 72%;
+  --ring: 13 78% 66%; /* #EC8266 */
+  --link: 13 78% 66%;
 }
 
 .light {
-  --primary: 15 58% 41%; /* #A8452A */
+  --primary: 12 63% 44%; /* #B8472A */
   --primary-foreground: 34 47% 97%;
-  --ring: 15 62% 52%; /* #D2603A */
-  --link: 15 58% 41%;
+  --ring: 13 78% 66%; /* #EC8266, graphic use */
+  --link: 12 63% 44%;
 }
