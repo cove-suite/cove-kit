@@ -332,6 +332,17 @@ export const LARGE_ICONS = [
     line: [rr(3.5, 3, 9, 7, 1.5), peak(3.5, 3), rr(3.5, 12.5, 9, 7, 1.5), peak(3.5, 12.5), rr(3.5, 22, 9, 7, 1.5), peak(3.5, 22), lines([26.5, 28, 6.5], [26.5, 28, 16], [26.5, 28, 25.5])],
     stroke: [[6.5, 16, 25.5].map((y) => [14.5, 17.5, 20.5, 23.5].map((x) => `M${x} ${y}h.01`).join('')).join('')],
   }),
+  def('delete-table', false, {
+    fill: [rr(3, 3, 15, 15, 2)],
+    tint: [circ(23.5, 23.5, 6)],
+    line: [rr(3, 3, 15, 15, 2), 'M3 8h15M3 13h15M8 3v15M13 3v15'],
+    stroke: [circ(23.5, 23.5, 6), 'M21 21l5 5M26 21l-5 5'],
+  }),
+  def('autofit', false, {
+    fill: [rr(3, 4, 26, 17, 2.5)],
+    line: [rr(3, 4, 26, 17, 2.5), 'M3 10h26M12 4v17M20.5 4v17'],
+    stroke: ['M3.5 26h25', 'M6.5 23.3L3.5 26l3 2.7', 'M25.5 23.3l3 2.7-3 2.7'],
+  }),
 ]
 const norm = (ds = []) => ds.map((d) => SvgPath(d).abs().round(2).toString()).join('')
 
