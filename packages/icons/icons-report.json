@@ -122,7 +122,7 @@
  {
   "id": "autofit-contents",
   "origin": "hand",
-  "bytes": 1440,
+  "bytes": 1444,
   "directional": false
  },
  {
@@ -362,25 +362,25 @@
  {
   "id": "delete-cells",
   "origin": "hand",
-  "bytes": 1460,
+  "bytes": 994,
   "directional": false
  },
  {
   "id": "delete-columns",
   "origin": "hand",
-  "bytes": 1392,
+  "bytes": 927,
   "directional": false
  },
  {
   "id": "delete-rows",
   "origin": "hand",
-  "bytes": 1403,
+  "bytes": 936,
   "directional": false
  },
  {
   "id": "delete-table",
   "origin": "hand",
-  "bytes": 1351,
+  "bytes": 1025,
   "directional": false
  },
  {
@@ -404,13 +404,13 @@
  {
   "id": "distribute-columns",
   "origin": "hand",
-  "bytes": 1022,
+  "bytes": 966,
   "directional": false
  },
  {
   "id": "distribute-rows",
   "origin": "hand",
-  "bytes": 1020,
+  "bytes": 1003,
   "directional": false
  },
  {
@@ -992,13 +992,13 @@
  {
   "id": "page-number-bottom",
   "origin": "hand",
-  "bytes": 1110,
+  "bytes": 1094,
   "directional": false
  },
  {
   "id": "page-number-current",
   "origin": "hand",
-  "bytes": 1146,
+  "bytes": 1311,
   "directional": false
  },
  {
@@ -1010,7 +1010,7 @@
  {
   "id": "page-number-top",
   "origin": "hand",
-  "bytes": 1075,
+  "bytes": 1101,
   "directional": false
  },
  {
