@@ -677,6 +677,20 @@
       },
       "directional": false
     },
+    "add-to-dictionary": {
+      "react": "IconAddToDictionary",
+      "svg": "svg/add-to-dictionary.svg",
+      "drawable": "ic_cove_add_to_dictionary",
+      "kotlin": "CoveIcons.AddToDictionary",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/add-to-dictionary.svg",
+        "drawable": "ic_cove_std_add_to_dictionary",
+        "kotlin": "CoveStandardIcons.AddToDictionary",
+        "styled": "CoveStyledIcons.AddToDictionary"
+      },
+      "directional": false
+    },
     "admin": {
       "react": "IconAdmin",
       "svg": "svg/admin.svg",
@@ -1349,6 +1363,20 @@
       },
       "directional": false
     },
+    "close-header-footer": {
+      "react": "IconCloseHeaderFooter",
+      "svg": "svg/close-header-footer.svg",
+      "drawable": "ic_cove_close_header_footer",
+      "kotlin": "CoveIcons.CloseHeaderFooter",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/close-header-footer.svg",
+        "drawable": "ic_cove_std_close_header_footer",
+        "kotlin": "CoveStandardIcons.CloseHeaderFooter",
+        "styled": "CoveStyledIcons.CloseHeaderFooter"
+      },
+      "directional": false
+    },
     "cloud-upload": {
       "react": "IconCloudUpload",
       "svg": "svg/cloud-upload.svg",
@@ -1685,6 +1713,20 @@
       },
       "directional": false
     },
+    "edit-field": {
+      "react": "IconEditField",
+      "svg": "svg/edit-field.svg",
+      "drawable": "ic_cove_edit_field",
+      "kotlin": "CoveIcons.EditField",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/edit-field.svg",
+        "drawable": "ic_cove_std_edit_field",
+        "kotlin": "CoveStandardIcons.EditField",
+        "styled": "CoveStyledIcons.EditField"
+      },
+      "directional": false
+    },
     "edit-footer": {
       "react": "IconEditFooter",
       "svg": "svg/edit-footer.svg",
@@ -1780,6 +1822,20 @@
         "drawable": "ic_cove_std_eye_off",
         "kotlin": "CoveStandardIcons.EyeOff",
         "styled": "CoveStyledIcons.EyeOff"
+      },
+      "directional": false
+    },
+    "field-codes": {
+      "react": "IconFieldCodes",
+      "svg": "svg/field-codes.svg",
+      "drawable": "ic_cove_field_codes",
+      "kotlin": "CoveIcons.FieldCodes",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/field-codes.svg",
+        "drawable": "ic_cove_std_field_codes",
+        "kotlin": "CoveStandardIcons.FieldCodes",
+        "styled": "CoveStyledIcons.FieldCodes"
       },
       "directional": false
     },
@@ -2049,6 +2105,20 @@
       },
       "directional": false
     },
+    "font": {
+      "react": "IconFont",
+      "svg": "svg/font.svg",
+      "drawable": "ic_cove_font",
+      "kotlin": "CoveIcons.Font",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/font.svg",
+        "drawable": "ic_cove_std_font",
+        "kotlin": "CoveStandardIcons.Font",
+        "styled": "CoveStyledIcons.Font"
+      },
+      "directional": false
+    },
     "format-painter": {
       "react": "IconFormatPainter",
       "svg": "svg/format-painter.svg",
@@ -2228,6 +2298,20 @@
         "drawable": "ic_cove_std_home",
         "kotlin": "CoveStandardIcons.Home",
         "styled": "CoveStyledIcons.Home"
+      },
+      "directional": false
+    },
+    "ignore-all": {
+      "react": "IconIgnoreAll",
+      "svg": "svg/ignore-all.svg",
+      "drawable": "ic_cove_ignore_all",
+      "kotlin": "CoveIcons.IgnoreAll",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/ignore-all.svg",
+        "drawable": "ic_cove_std_ignore_all",
+        "kotlin": "CoveStandardIcons.IgnoreAll",
+        "styled": "CoveStyledIcons.IgnoreAll"
       },
       "directional": false
     },
@@ -3071,6 +3155,48 @@
       },
       "directional": false
     },
+    "paste-keep-source": {
+      "react": "IconPasteKeepSource",
+      "svg": "svg/paste-keep-source.svg",
+      "drawable": "ic_cove_paste_keep_source",
+      "kotlin": "CoveIcons.PasteKeepSource",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/paste-keep-source.svg",
+        "drawable": "ic_cove_std_paste_keep_source",
+        "kotlin": "CoveStandardIcons.PasteKeepSource",
+        "styled": "CoveStyledIcons.PasteKeepSource"
+      },
+      "directional": false
+    },
+    "paste-merge": {
+      "react": "IconPasteMerge",
+      "svg": "svg/paste-merge.svg",
+      "drawable": "ic_cove_paste_merge",
+      "kotlin": "CoveIcons.PasteMerge",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/paste-merge.svg",
+        "drawable": "ic_cove_std_paste_merge",
+        "kotlin": "CoveStandardIcons.PasteMerge",
+        "styled": "CoveStyledIcons.PasteMerge"
+      },
+      "directional": false
+    },
+    "paste-text-only": {
+      "react": "IconPasteTextOnly",
+      "svg": "svg/paste-text-only.svg",
+      "drawable": "ic_cove_paste_text_only",
+      "kotlin": "CoveIcons.PasteTextOnly",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/paste-text-only.svg",
+        "drawable": "ic_cove_std_paste_text_only",
+        "kotlin": "CoveStandardIcons.PasteTextOnly",
+        "styled": "CoveStyledIcons.PasteTextOnly"
+      },
+      "directional": false
+    },
     "pause": {
       "react": "IconPause",
       "svg": "svg/pause.svg",
@@ -3295,6 +3421,20 @@
       },
       "directional": false
     },
+    "quick-access-toolbar": {
+      "react": "IconQuickAccessToolbar",
+      "svg": "svg/quick-access-toolbar.svg",
+      "drawable": "ic_cove_quick_access_toolbar",
+      "kotlin": "CoveIcons.QuickAccessToolbar",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/quick-access-toolbar.svg",
+        "drawable": "ic_cove_std_quick_access_toolbar",
+        "kotlin": "CoveStandardIcons.QuickAccessToolbar",
+        "styled": "CoveStyledIcons.QuickAccessToolbar"
+      },
+      "directional": false
+    },
     "quote": {
       "react": "IconQuote",
       "svg": "svg/quote.svg",
@@ -3435,6 +3575,20 @@
       },
       "directional": false
     },
+    "remove-link": {
+      "react": "IconRemoveLink",
+      "svg": "svg/remove-link.svg",
+      "drawable": "ic_cove_remove_link",
+      "kotlin": "CoveIcons.RemoveLink",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/remove-link.svg",
+        "drawable": "ic_cove_std_remove_link",
+        "kotlin": "CoveStandardIcons.RemoveLink",
+        "styled": "CoveStyledIcons.RemoveLink"
+      },
+      "directional": false
+    },
     "remove-page-numbers": {
       "react": "IconRemovePageNumbers",
       "svg": "svg/remove-page-numbers.svg",
@@ -3572,6 +3726,48 @@
         "drawable": "ic_cove_std_reviewing_pane",
         "kotlin": "CoveStandardIcons.ReviewingPane",
         "styled": "CoveStyledIcons.ReviewingPane"
+      },
+      "directional": false
+    },
+    "ribbon-auto-hide": {
+      "react": "IconRibbonAutoHide",
+      "svg": "svg/ribbon-auto-hide.svg",
+      "drawable": "ic_cove_ribbon_auto_hide",
+      "kotlin": "CoveIcons.RibbonAutoHide",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/ribbon-auto-hide.svg",
+        "drawable": "ic_cove_std_ribbon_auto_hide",
+        "kotlin": "CoveStandardIcons.RibbonAutoHide",
+        "styled": "CoveStyledIcons.RibbonAutoHide"
+      },
+      "directional": false
+    },
+    "ribbon-show-all": {
+      "react": "IconRibbonShowAll",
+      "svg": "svg/ribbon-show-all.svg",
+      "drawable": "ic_cove_ribbon_show_all",
+      "kotlin": "CoveIcons.RibbonShowAll",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/ribbon-show-all.svg",
+        "drawable": "ic_cove_std_ribbon_show_all",
+        "kotlin": "CoveStandardIcons.RibbonShowAll",
+        "styled": "CoveStyledIcons.RibbonShowAll"
+      },
+      "directional": false
+    },
+    "ribbon-tabs-only": {
+      "react": "IconRibbonTabsOnly",
+      "svg": "svg/ribbon-tabs-only.svg",
+      "drawable": "ic_cove_ribbon_tabs_only",
+      "kotlin": "CoveIcons.RibbonTabsOnly",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/ribbon-tabs-only.svg",
+        "drawable": "ic_cove_std_ribbon_tabs_only",
+        "kotlin": "CoveStandardIcons.RibbonTabsOnly",
+        "styled": "CoveStyledIcons.RibbonTabsOnly"
       },
       "directional": false
     },

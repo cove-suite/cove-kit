@@ -12,6 +12,12 @@
   "directional": false
  },
  {
+  "id": "add-to-dictionary",
+  "origin": "hand",
+  "bytes": 806,
+  "directional": false
+ },
+ {
   "id": "admin",
   "origin": "sheet-9:2,0",
   "bytes": 1084,
@@ -300,6 +306,12 @@
   "directional": false
  },
  {
+  "id": "close-header-footer",
+  "origin": "hand",
+  "bytes": 1197,
+  "directional": false
+ },
+ {
   "id": "cloud-upload",
   "origin": "sheet-3:3,2",
   "bytes": 1046,
@@ -444,6 +456,12 @@
   "directional": false
  },
  {
+  "id": "edit-field",
+  "origin": "hand",
+  "bytes": 1012,
+  "directional": false
+ },
+ {
   "id": "edit-footer",
   "origin": "hand",
   "bytes": 1222,
@@ -483,6 +501,12 @@
   "id": "eye-off",
   "origin": "sheet-4:0,2",
   "bytes": 1315,
+  "directional": false
+ },
+ {
+  "id": "field-codes",
+  "origin": "hand",
+  "bytes": 1301,
   "directional": false
  },
  {
@@ -600,6 +624,12 @@
   "directional": false
  },
  {
+  "id": "font",
+  "origin": "hand",
+  "bytes": 867,
+  "directional": false
+ },
+ {
   "id": "format-painter",
   "origin": "hand",
   "bytes": 1107,
@@ -675,6 +705,12 @@
   "id": "home",
   "origin": "sheet-2:0,0",
   "bytes": 1041,
+  "directional": false
+ },
+ {
+  "id": "ignore-all",
+  "origin": "hand",
+  "bytes": 807,
   "directional": false
  },
  {
@@ -1038,6 +1074,24 @@
   "directional": false
  },
  {
+  "id": "paste-keep-source",
+  "origin": "hand",
+  "bytes": 1335,
+  "directional": false
+ },
+ {
+  "id": "paste-merge",
+  "origin": "hand",
+  "bytes": 1447,
+  "directional": false
+ },
+ {
+  "id": "paste-text-only",
+  "origin": "hand",
+  "bytes": 1417,
+  "directional": false
+ },
+ {
   "id": "pause",
   "origin": "sheet-6:1,0",
   "bytes": 355,
@@ -1134,6 +1188,12 @@
   "directional": false
  },
  {
+  "id": "quick-access-toolbar",
+  "origin": "hand",
+  "bytes": 1305,
+  "directional": false
+ },
+ {
   "id": "quote",
   "origin": "sheet-10:3,0",
   "bytes": 929,
@@ -1194,6 +1254,12 @@
   "directional": false
  },
  {
+  "id": "remove-link",
+  "origin": "hand",
+  "bytes": 1227,
+  "directional": false
+ },
+ {
   "id": "remove-page-numbers",
   "origin": "hand",
   "bytes": 1165,
@@ -1251,6 +1317,24 @@
   "id": "reviewing-pane",
   "origin": "hand",
   "bytes": 1369,
+  "directional": false
+ },
+ {
+  "id": "ribbon-auto-hide",
+  "origin": "hand",
+  "bytes": 737,
+  "directional": false
+ },
+ {
+  "id": "ribbon-show-all",
+  "origin": "hand",
+  "bytes": 1444,
+  "directional": false
+ },
+ {
+  "id": "ribbon-tabs-only",
+  "origin": "hand",
+  "bytes": 977,
   "directional": false
  },
  {

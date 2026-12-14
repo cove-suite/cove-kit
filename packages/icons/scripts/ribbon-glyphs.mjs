@@ -133,11 +133,29 @@ export const GLYPHS = {
   'review-simple': { d: [PAGE, FOLD, 'M7.5 9h9M7.5 12.5h9M7.5 16h5', 'M2.5 9.5v4'] },
   'review-none': { d: [PAGE, FOLD, 'M7.5 9h9M7.5 12.5h9M7.5 16h5'] },
   'review-original': { d: [PAGE_OPEN, FOLD_OPEN, ROWS_OPEN, 'M21.7 17.5A4.2 4.2 0 1 0 17.5 21.7', 'M13.3 17.5V14.2H16.6'] },
+  // ---- right-click menu, paste options, ribbon display options ----
+  font: { d: ['M3.5 19.5L8.5 5l5 14.5M5.4 14.5h6.2', circ(17.5, 16.5, 2.8), 'M20.3 13.7v5.8'] },
+  'paste-keep-source': { d: [rr(3.5, 4.5, 12, 16, 2), 'M7.5 4.5V3h4v1.5', 'M6.5 10h6M6.5 13.5h4', circ(17.5, 17.5, 4.5), 'M15.7 19.3l3.6-3.6'] },
+  'paste-merge': { d: [rr(3.5, 4.5, 12, 16, 2), 'M7.5 4.5V3h4v1.5', 'M6.5 10h6M6.5 13.5h4', circ(17.5, 17.5, 4.5), 'M15.2 15.8h1.6l1.4 1.7M15.2 19.2h1.6l1.4-1.7M18.2 17.5h1.4'] },
+  'paste-text-only': { d: [rr(3.5, 4.5, 12, 16, 2), 'M7.5 4.5V3h4v1.5', 'M6.5 10h6M6.5 13.5h4', circ(17.5, 17.5, 4.5), 'M15.9 19.8l1.6-4.2 1.6 4.2M16.4 18.4h2.2'] },
+  'remove-link': { d: ['M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1', 'M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1', 'M3.5 3.5l17 17'] },
+  'edit-field': { d: [rr(3.5, 4.5, 13, 10, 2), 'M7 8.5h6M7 11.5h3', 'M12 20l.8-3L18.5 11.3a1.4 1.4 0 0 1 2 2L14.8 19.2Z'] },
+  'field-codes': { d: ['M9 4.5c-2 0-3 1-3 3v2c0 1.5-.8 2.5-2.5 2.5 1.7 0 2.5 1 2.5 2.5v2c0 2 1 3 3 3', 'M15 4.5c2 0 3 1 3 3v2c0 1.5.8 2.5 2.5 2.5-1.7 0-2.5 1-2.5 2.5v2c0 2-1 3-3 3'] },
+  'ignore-all': { d: ['M3.5 17.5L7.5 6l4 11.5M5 13.5h5', circ(17, 15.5, 4.5), 'M13.8 18.7l6.4-6.4'] },
+  'add-to-dictionary': { d: [rr(3.5, 3.5, 12, 17, 2), 'M7.5 3.5v17', 'M18.5 9.5v6M15.5 12.5h6'] },
+  'close-header-footer': { d: [PAGE, FOLD, 'M10 12l4 4M14 12l-4 4'], fill: [rr(7.5, 5.5, 5, 2, 0.5), rr(7.5, 18, 9, 1.8, 0.5)] },
+  'ribbon-auto-hide': { d: [rr(3, 4, 18, 16, 2), 'M3 8.5h18', 'M9 16l3-3 3 3'] },
+  'ribbon-tabs-only': { d: [rr(3, 4, 18, 16, 2), 'M3 8.5h18', 'M6.5 6.3h2M10.5 6.3h2M14.5 6.3h2'] },
+  'ribbon-show-all': { d: [rr(3, 4, 18, 16, 2), 'M3 8.5h18', 'M6.5 6.3h2M10.5 6.3h2M14.5 6.3h2', 'M3 14h18', 'M6 11.3h2.5M11 11.3h2.5M16 11.3h2'] },
+  'quick-access-toolbar': { d: [rr(3, 5, 18, 7, 2), 'M6.5 8.5h.01M10 8.5h.01M13.5 8.5h.01', 'M16.5 7.8l1.5 1.7 1.5-1.7', 'M3 16h18M3 19.5h11'] },
 }
 
 export const RIBBON_IDS = Object.keys(GLYPHS)
 
 /** The glyphs added for the menu options of the Docs ribbon (table commands, header and footer, page numbers, breaks, spacing, review menus). */
-export const OPTION_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('insert-table-of-figures') + 1)
+export const OPTION_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('insert-table-of-figures') + 1, RIBBON_IDS.indexOf('review-original') + 1)
 /** Those of them that also have a 32 px large icon. */
 export const OPTION_LARGE_IDS = ['delete-table', 'autofit']
+
+/** The glyphs for the Docs right-click menu, paste options and ribbon display options. */
+export const MENU_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('review-original') + 1)
