@@ -5,6 +5,7 @@ export { getCoveIconStyle, setCoveIconStyle } from './style.js'
 import type { CoveIcon, CoveLargeIcon } from './types.js'
 export declare const IconAcceptChange: CoveIcon
 export declare const IconAcceptNext: CoveIcon
+export declare const IconAddToDictionary: CoveIcon
 export declare const IconAdmin: CoveIcon
 export declare const IconAdvancedFind: CoveIcon
 export declare const IconAlertCircle: CoveIcon
@@ -53,6 +54,7 @@ export declare const IconCircle: CoveIcon
 export declare const IconCircleArrowDown: CoveIcon
 export declare const IconClock: CoveIcon
 export declare const IconClose: CoveIcon
+export declare const IconCloseHeaderFooter: CoveIcon
 export declare const IconCloudUpload: CoveIcon
 export declare const IconColumnBreak: CoveIcon
 export declare const IconCommentPlus: CoveIcon
@@ -77,6 +79,7 @@ export declare const IconDot: CoveIcon
 export declare const IconDownload: CoveIcon
 export declare const IconDumbbell: CoveIcon
 export declare const IconEdit: CoveIcon
+export declare const IconEditField: CoveIcon
 export declare const IconEditFooter: CoveIcon
 export declare const IconEditHeader: CoveIcon
 export declare const IconEndCall: CoveIcon
@@ -84,6 +87,7 @@ export declare const IconEraser: CoveIcon
 export declare const IconExternalLink: CoveIcon
 export declare const IconEye: CoveIcon
 export declare const IconEyeOff: CoveIcon
+export declare const IconFieldCodes: CoveIcon
 export declare const IconFile: CoveIcon
 export declare const IconFileAudio: CoveIcon
 export declare const IconFileDownload: CoveIcon
@@ -103,6 +107,7 @@ export declare const IconFlipHorizontal: CoveIcon
 export declare const IconFolder: CoveIcon
 export declare const IconFolderOpen: CoveIcon
 export declare const IconFolderZip: CoveIcon
+export declare const IconFont: CoveIcon
 export declare const IconFormatPainter: CoveIcon
 export declare const IconForward: CoveIcon
 export declare const IconGlobe: CoveIcon
@@ -116,6 +121,7 @@ export declare const IconHeadphones: CoveIcon
 export declare const IconHelp: CoveIcon
 export declare const IconHighlighter: CoveIcon
 export declare const IconHome: CoveIcon
+export declare const IconIgnoreAll: CoveIcon
 export declare const IconImage: CoveIcon
 export declare const IconImageOff: CoveIcon
 export declare const IconImagePlus: CoveIcon
@@ -176,6 +182,9 @@ export declare const IconPalette: CoveIcon
 export declare const IconPanelRight: CoveIcon
 export declare const IconPanelRightClose: CoveIcon
 export declare const IconPaste: CoveIcon
+export declare const IconPasteKeepSource: CoveIcon
+export declare const IconPasteMerge: CoveIcon
+export declare const IconPasteTextOnly: CoveIcon
 export declare const IconPause: CoveIcon
 export declare const IconPhone: CoveIcon
 export declare const IconPhoneCall: CoveIcon
@@ -192,6 +201,7 @@ export declare const IconPosition: CoveIcon
 export declare const IconProofingErrors: CoveIcon
 export declare const IconProofingOk: CoveIcon
 export declare const IconQueueMusic: CoveIcon
+export declare const IconQuickAccessToolbar: CoveIcon
 export declare const IconQuote: CoveIcon
 export declare const IconRatio: CoveIcon
 export declare const IconRedo: CoveIcon
@@ -202,6 +212,7 @@ export declare const IconRejectNext: CoveIcon
 export declare const IconRemoveFooter: CoveIcon
 export declare const IconRemoveFormatting: CoveIcon
 export declare const IconRemoveHeader: CoveIcon
+export declare const IconRemoveLink: CoveIcon
 export declare const IconRemovePageNumbers: CoveIcon
 export declare const IconRepeat: CoveIcon
 export declare const IconRepeat1: CoveIcon
@@ -212,6 +223,9 @@ export declare const IconReviewNone: CoveIcon
 export declare const IconReviewOriginal: CoveIcon
 export declare const IconReviewSimple: CoveIcon
 export declare const IconReviewingPane: CoveIcon
+export declare const IconRibbonAutoHide: CoveIcon
+export declare const IconRibbonShowAll: CoveIcon
+export declare const IconRibbonTabsOnly: CoveIcon
 export declare const IconRotateCcw: CoveIcon
 export declare const IconRotateCw: CoveIcon
 export declare const IconSave: CoveIcon

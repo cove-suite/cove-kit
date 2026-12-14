@@ -71,3 +71,15 @@ assert.match(lp, /var\(--cove-accent,hsl\(var\(--doodle-accent,12 68% 65%\)\)\)/
 assert.match(lp, /#E28168/)
 assert.match(lp, /<title>Paste<\/title>/)
 console.log(`ok: ${COVE_LARGE_ICON_IDS.length} large icons render (parts, accent override, RTL list)`)
+
+// ---- weight ----
+assert.match(html(createElement(icons.IconBell, { weight: 'light' })), /stroke-width="1.5"/)
+assert.match(html(createElement(icons.IconBell, { weight: 'regular' })), /stroke-width="2"/)
+assert.match(html(createElement(icons.IconBell, { weight: 'light', strokeWidth: 1 })), /stroke-width="1"/)
+assert.match(html(createElement(icons.IconDeleteCells, { weight: 'light' })), /fill-opacity="0.45"/)
+assert.doesNotMatch(html(createElement(icons.IconDeleteCells)), /fill-opacity/)
+assert.match(html(createElement(icons.IconLargePaste, { weight: 'light' })), /stroke-width="1.1"/)
+icons.setCoveIconStyle('doodle')
+assert.equal(html(createElement(icons.IconBell, { weight: 'light' })), html(createElement(icons.IconBell)), 'doodle ignores weight')
+icons.setCoveIconStyle('standard')
+console.log('ok: weight light/regular (standard, large; doodle unchanged)')

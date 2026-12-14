@@ -51,7 +51,17 @@ import { IconSend, IconBell } from '@cove-suite/icons'
 ```
 
 Props match how lucide-react is used in client-web: `size` (default 24), `className`, `color` (fill, default `currentColor`), any SVG prop, `ref`.
-`strokeWidth` / `absoluteStrokeWidth` are accepted and ignored. Per-icon modules are also importable: `@cove-suite/icons/icons/send`.
+`strokeWidth` / `absoluteStrokeWidth` / `weight` are accepted and ignored by the doodle style (see Weight below). Per-icon modules are also importable: `@cove-suite/icons/icons/send`.
+
+### Weight
+
+The standard style has two weights: `weight="regular"` (default, stroke 2) and `weight="light"` (stroke 1.5 on the 24 grid, which is 1 px at 16 px, like Word's menu glyphs; solid fills are softened to 45% so they do not outweigh the strokes).
+An explicit `strokeWidth` always wins over `weight`. Large (32 px) icons take the same prop: regular 1.5, light 1.1.
+Doodle icons are filled outlines baked from hand-drawn sheets (only some have centre-lines), so they have a single weight and ignore `weight`.
+
+```tsx
+<IconPaste size={16} weight="light" />
+```
 
 Directional icons (arrows, chevrons, send, reply, list, login...) mirror in RTL via one CSS variable. Add once to the app CSS:
 
