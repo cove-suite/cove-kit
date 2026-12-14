@@ -87,6 +87,7 @@ export declare const IconEraser: CoveIcon
 export declare const IconExternalLink: CoveIcon
 export declare const IconEye: CoveIcon
 export declare const IconEyeOff: CoveIcon
+export declare const IconEyedropper: CoveIcon
 export declare const IconFieldCodes: CoveIcon
 export declare const IconFile: CoveIcon
 export declare const IconFileAudio: CoveIcon
@@ -151,6 +152,7 @@ export declare const IconLock: CoveIcon
 export declare const IconLockOpen: CoveIcon
 export declare const IconLogin: CoveIcon
 export declare const IconLogout: CoveIcon
+export declare const IconLtr: CoveIcon
 export declare const IconMarkupFormatting: CoveIcon
 export declare const IconMarkupInsertions: CoveIcon
 export declare const IconMaximize: CoveIcon
@@ -228,6 +230,7 @@ export declare const IconRibbonShowAll: CoveIcon
 export declare const IconRibbonTabsOnly: CoveIcon
 export declare const IconRotateCcw: CoveIcon
 export declare const IconRotateCw: CoveIcon
+export declare const IconRtl: CoveIcon
 export declare const IconSave: CoveIcon
 export declare const IconScissors: CoveIcon
 export declare const IconScreenShare: CoveIcon

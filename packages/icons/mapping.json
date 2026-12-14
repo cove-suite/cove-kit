@@ -1825,6 +1825,20 @@
       },
       "directional": false
     },
+    "eyedropper": {
+      "react": "IconEyedropper",
+      "svg": "svg/eyedropper.svg",
+      "drawable": "ic_cove_eyedropper",
+      "kotlin": "CoveIcons.Eyedropper",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/eyedropper.svg",
+        "drawable": "ic_cove_std_eyedropper",
+        "kotlin": "CoveStandardIcons.Eyedropper",
+        "styled": "CoveStyledIcons.Eyedropper"
+      },
+      "directional": false
+    },
     "field-codes": {
       "react": "IconFieldCodes",
       "svg": "svg/field-codes.svg",
@@ -2124,7 +2138,7 @@
       "svg": "svg/format-painter.svg",
       "drawable": "ic_cove_format_painter",
       "kotlin": "CoveIcons.FormatPainter",
-      "lucide": "paintbrush",
+      "lucide": "file",
       "standard": {
         "svg": "svg/standard/format-painter.svg",
         "drawable": "ic_cove_std_format_painter",
@@ -2721,6 +2735,20 @@
       },
       "directional": true
     },
+    "ltr": {
+      "react": "IconLtr",
+      "svg": "svg/ltr.svg",
+      "drawable": "ic_cove_ltr",
+      "kotlin": "CoveIcons.Ltr",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/ltr.svg",
+        "drawable": "ic_cove_std_ltr",
+        "kotlin": "CoveStandardIcons.Ltr",
+        "styled": "CoveStyledIcons.Ltr"
+      },
+      "directional": false
+    },
     "markup-formatting": {
       "react": "IconMarkupFormatting",
       "svg": "svg/markup-formatting.svg",
@@ -3258,7 +3286,7 @@
       "svg": "svg/pin.svg",
       "drawable": "ic_cove_pin",
       "kotlin": "CoveIcons.Pin",
-      "lucide": "pin",
+      "lucide": "file",
       "standard": {
         "svg": "svg/standard/pin.svg",
         "drawable": "ic_cove_std_pin",
@@ -3272,7 +3300,7 @@
       "svg": "svg/pin-off.svg",
       "drawable": "ic_cove_pin_off",
       "kotlin": "CoveIcons.PinOff",
-      "lucide": "pin-off",
+      "lucide": "file",
       "standard": {
         "svg": "svg/standard/pin-off.svg",
         "drawable": "ic_cove_std_pin_off",
@@ -3636,7 +3664,7 @@
       "svg": "svg/replace.svg",
       "drawable": "ic_cove_replace",
       "kotlin": "CoveIcons.Replace",
-      "lucide": "replace",
+      "lucide": "file",
       "standard": {
         "svg": "svg/standard/replace.svg",
         "drawable": "ic_cove_std_replace",
@@ -3796,6 +3824,20 @@
         "drawable": "ic_cove_std_rotate_cw",
         "kotlin": "CoveStandardIcons.RotateCw",
         "styled": "CoveStyledIcons.RotateCw"
+      },
+      "directional": false
+    },
+    "rtl": {
+      "react": "IconRtl",
+      "svg": "svg/rtl.svg",
+      "drawable": "ic_cove_rtl",
+      "kotlin": "CoveIcons.Rtl",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/rtl.svg",
+        "drawable": "ic_cove_std_rtl",
+        "kotlin": "CoveStandardIcons.Rtl",
+        "styled": "CoveStyledIcons.Rtl"
       },
       "directional": false
     },

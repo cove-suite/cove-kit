@@ -30,20 +30,7 @@ export const HAND = [
   // ---- Word ribbon icons ----
   // paste: clipboard with its clip and two lines of text
   ['paste', () => U(S('M8.5 5H7a2.5 2.5 0 0 0-2.5 2.5v11A2.5 2.5 0 0 0 7 21h10a2.5 2.5 0 0 0 2.5-2.5v-11A2.5 2.5 0 0 0 17 5h-1.5'), S(rrect(8.5, 3, 7, 4, 1.2)), S('M8.5 12h7M8.5 16h4.5'))],
-  // format painter: a paintbrush (handle, ferrule band, bristle head with two bristle lines), turned 45 degrees
-  [
-    'format-painter',
-    () =>
-      xf(
-        U(
-          S(rrect(10.4, 2.8, 3.2, 5.7, 1.2)),
-          S(rrect(8.4, 8.5, 7.2, 3.2, 0.8)),
-          S('M8.8 11.7L7.6 16Q7.8 19.5 12 21.5Q16.2 19.5 16.4 16L15.2 11.7'),
-          S('M10.3 14.4v3.6M13.7 14.4v3.6'),
-        ),
-        { rot: 45, around: [12, 12] },
-      ),
-  ],
+  // format painter, replace and pin: shared glyphs (ribbon-glyphs.mjs)
   // subscript / superscript: an x with a small 2 low-right / high-right
   ['subscript', () => U(S('M3.8 4.5l8.2 10.5M12 4.5L3.8 15'), S(TWO(15.6, 14.6)))],
   ['superscript', () => U(S('M3.8 9l8.2 10.5M12 9L3.8 19.5'), S(TWO(15.6, 3.2)))],
@@ -52,14 +39,6 @@ export const HAND = [
   ['shrink-font', () => U(S('M3.5 19.5L9 6l5.5 13.5M5.4 15h7.2'), S('M18.6 4.5v8M15.8 9.7l2.8 2.8 2.8-2.8'))],
   // line spacing: lines with an up/down arrow beside them
   ['line-spacing', () => U(S('M5.5 4.5v15M2.9 7.1l2.6-2.6 2.6 2.6M2.9 16.9l2.6 2.6 2.6-2.6'), S('M12 6.5h9M12 12h9M12 17.5h9'))],
-  // replace: two boxes with an arrow each way between them
-  [
-    'replace',
-    () => {
-      const arrow = S('M10 6.8h4.7A2.3 2.3 0 0 1 17 9.1v2.4M14.8 9.3L17 11.5l2.2-2.2')
-      return U(S(rrect(3.5, 3.5, 6.5, 6.5, 1.4)), S(rrect(14, 14, 6.5, 6.5, 1.4)), arrow, xf(arrow, { rot: 180, around: [12, 12] }))
-    },
-  ],
   // select all: a dashed square with lines of text inside
   [
     'select-all',
@@ -129,7 +108,6 @@ export const HAND = [
     (get) => U(xf(get('phone'), { scale: 0.8, dx: -2.4, dy: 2.2 }), S('M14.8 4.6a5.4 5.4 0 0 1 4.6 4.6M14.2 8.3a2 2 0 0 1 1.5 1.5')),
   ],
   ['bell-off', (get) => slash(get('bell'), 4.2, 3.8, 19.8, 20.2)],
-  ['pin-off', (get) => slash(get('pin'), 4.2, 3.8, 19.8, 20.2)],
   ['headphone-off', (get) => slash(get('headphones'), 4.2, 3.8, 19.8, 20.2, 0.9)],
   [
     'lock-open',

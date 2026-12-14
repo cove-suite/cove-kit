@@ -174,32 +174,37 @@ object CoveLargeIcons {
 
     fun Link(ink: Color = CoveLargeIconDefaults.Ink, accent: Color = CoveLargeIconDefaults.Accent): ImageVector =
         coveLargeIcon("Link", ink, accent) {
-            line {
-                moveTo(13.97f, 12.56f)
-                curveTo(14.096f, 11.855f, 14.434f, 11.206f, 14.94f, 10.7f)
-                lineTo(18.47f, 7.16f)
-                curveTo(19.126f, 6.504f, 20.017f, 6.135f, 20.945f, 6.135f)
-                curveTo(21.873f, 6.135f, 22.764f, 6.504f, 23.42f, 7.16f)
-                lineTo(24.84f, 8.58f)
-                curveTo(25.496f, 9.236f, 25.865f, 10.127f, 25.865f, 11.055f)
-                curveTo(25.865f, 11.983f, 25.496f, 12.874f, 24.84f, 13.53f)
-                lineTo(21.3f, 17.06f)
-                curveTo(20.644f, 17.716f, 19.753f, 18.085f, 18.825f, 18.085f)
-                curveTo(17.897f, 18.085f, 17.006f, 17.716f, 16.35f, 17.06f)
-                lineTo(14.94f, 15.65f)
-                curveTo(14.722f, 15.432f, 14.534f, 15.187f, 14.38f, 14.92f)
+            accentTint {
+                moveTo(14.16f, 11.05f)
+                lineTo(18.4f, 6.81f)
+                curveTo(20.275f, 4.935f, 23.315f, 4.935f, 25.19f, 6.81f)
+                curveTo(27.065f, 8.685f, 27.065f, 11.725f, 25.19f, 13.6f)
+                lineTo(20.95f, 17.84f)
+                curveTo(19.075f, 19.715f, 16.035f, 19.715f, 14.16f, 17.84f)
+                curveTo(12.285f, 15.965f, 12.285f, 12.925f, 14.16f, 11.05f)
+                close()
             }
-            accentStroke {
-                moveTo(17.06f, 19.18f)
-                lineTo(11.4f, 24.84f)
-                curveTo(10.62f, 25.615f, 9.36f, 25.615f, 8.58f, 24.84f)
-                lineTo(7.16f, 23.42f)
-                curveTo(6.385f, 22.64f, 6.385f, 21.38f, 7.16f, 20.6f)
-                lineTo(14.94f, 12.82f)
-                curveTo(15.315f, 12.444f, 15.824f, 12.233f, 16.355f, 12.233f)
-                curveTo(16.886f, 12.233f, 17.395f, 12.444f, 17.77f, 12.82f)
-                lineTo(19.18f, 14.23f)
-                curveTo(19.824f, 14.87f, 19.955f, 15.864f, 19.5f, 16.65f)
+            line {
+                moveTo(18.29f, 20.43f)
+                curveTo(18.153f, 20.614f, 18.002f, 20.788f, 17.84f, 20.95f)
+                lineTo(13.6f, 25.19f)
+                curveTo(12.7f, 26.091f, 11.478f, 26.597f, 10.205f, 26.597f)
+                curveTo(8.932f, 26.597f, 7.71f, 26.091f, 6.81f, 25.19f)
+                curveTo(5.909f, 24.29f, 5.403f, 23.068f, 5.403f, 21.795f)
+                curveTo(5.403f, 20.522f, 5.909f, 19.3f, 6.81f, 18.4f)
+                lineTo(11.05f, 14.16f)
+                curveTo(12.408f, 12.804f, 14.444f, 12.387f, 16.226f, 13.101f)
+                curveTo(18.008f, 13.814f, 19.193f, 15.521f, 19.24f, 17.44f)
+                moveTo(13.71f, 11.57f)
+                curveTo(13.847f, 11.386f, 13.998f, 11.212f, 14.16f, 11.05f)
+                lineTo(18.4f, 6.81f)
+                curveTo(19.3f, 5.909f, 20.522f, 5.403f, 21.795f, 5.403f)
+                curveTo(23.068f, 5.403f, 24.29f, 5.909f, 25.19f, 6.81f)
+                curveTo(26.091f, 7.71f, 26.597f, 8.932f, 26.597f, 10.205f)
+                curveTo(26.597f, 11.478f, 26.091f, 12.7f, 25.19f, 13.6f)
+                lineTo(20.95f, 17.84f)
+                curveTo(19.592f, 19.196f, 17.556f, 19.613f, 15.774f, 18.899f)
+                curveTo(13.992f, 18.186f, 12.807f, 16.479f, 12.76f, 14.56f)
             }
         }
 

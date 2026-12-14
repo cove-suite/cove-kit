@@ -1894,6 +1894,27 @@ object CoveStandardIcons {
         }
     }
 
+    val Eyedropper: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("Eyedropper") {
+            stdPath(filled = false) {
+                moveTo(12.92f, 7.68f)
+                lineTo(15.89f, 4.71f)
+                curveTo(16.829f, 3.771f, 18.351f, 3.771f, 19.29f, 4.71f)
+                curveTo(20.229f, 5.649f, 20.229f, 7.171f, 19.29f, 8.11f)
+                lineTo(16.32f, 11.08f)
+                moveTo(11.65f, 6.41f)
+                lineTo(17.59f, 12.35f)
+                moveTo(12.92f, 7.68f)
+                lineTo(6.13f, 14.47f)
+                lineTo(4.01f, 19.99f)
+                lineTo(9.53f, 17.87f)
+                lineTo(16.32f, 11.08f)
+                moveTo(9.1f, 11.5f)
+                lineTo(12.5f, 14.9f)
+            }
+        }
+    }
+
     val FieldCodes: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("FieldCodes") {
             stdPath(filled = false) {
@@ -2432,32 +2453,30 @@ object CoveStandardIcons {
     val FormatPainter: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("FormatPainter") {
             stdPath(filled = false) {
-                moveTo(14.622f, 17.897f)
-                lineTo(3.942f, 14.984f)
-                moveTo(18.376f, 2.622f)
-                curveTo(18.912f, 2.086f, 19.694f, 1.876f, 20.426f, 2.073f)
-                curveTo(21.159f, 2.269f, 21.731f, 2.841f, 21.927f, 3.574f)
-                curveTo(22.124f, 4.306f, 21.914f, 5.088f, 21.378f, 5.624f)
-                lineTo(17.36f, 9.643f)
-                curveTo(17.165f, 9.838f, 17.165f, 10.155f, 17.36f, 10.35f)
-                lineTo(18.304f, 11.294f)
-                curveTo(19.245f, 12.235f, 19.245f, 13.761f, 18.304f, 14.702f)
-                lineTo(17.36f, 15.646f)
-                curveTo(17.165f, 15.841f, 16.848f, 15.841f, 16.653f, 15.646f)
-                lineTo(8.354f, 7.348f)
-                curveTo(8.159f, 7.153f, 8.159f, 6.836f, 8.354f, 6.641f)
-                lineTo(9.298f, 5.697f)
-                curveTo(10.239f, 4.756f, 11.765f, 4.756f, 12.706f, 5.697f)
-                lineTo(13.65f, 6.641f)
-                curveTo(13.845f, 6.836f, 14.162f, 6.836f, 14.357f, 6.641f)
+                moveTo(19.16f, 3.71f)
+                lineTo(20.29f, 4.84f)
+                curveTo(20.465f, 5.013f, 20.564f, 5.249f, 20.564f, 5.495f)
+                curveTo(20.564f, 5.741f, 20.465f, 5.977f, 20.29f, 6.15f)
+                lineTo(15.09f, 11.35f)
+                curveTo(14.731f, 11.709f, 14.149f, 11.709f, 13.79f, 11.35f)
+                lineTo(12.65f, 10.21f)
+                curveTo(12.291f, 9.851f, 12.291f, 9.269f, 12.65f, 8.91f)
+                lineTo(17.85f, 3.71f)
+                curveTo(18.023f, 3.535f, 18.259f, 3.436f, 18.505f, 3.436f)
+                curveTo(18.751f, 3.436f, 18.987f, 3.535f, 19.16f, 3.71f)
                 close()
-                moveTo(9f, 8f)
-                curveTo(7.196f, 10.71f, 5.03f, 11.46f, 2.417f, 11.948f)
-                curveTo(2.241f, 11.98f, 2.094f, 12.103f, 2.032f, 12.271f)
-                curveTo(1.97f, 12.44f, 2.002f, 12.628f, 2.115f, 12.767f)
-                lineTo(9.435f, 21.65f)
-                curveTo(9.74f, 21.974f, 10.224f, 22.058f, 10.62f, 21.854f)
-                curveTo(12.735f, 20.405f, 16f, 16.792f, 16f, 15f)
+                moveTo(10.37f, 7.93f)
+                lineTo(16.07f, 13.63f)
+                curveTo(16.515f, 14.078f, 16.515f, 14.802f, 16.07f, 15.25f)
+                lineTo(10.37f, 20.94f)
+                curveTo(9.922f, 21.385f, 9.198f, 21.385f, 8.75f, 20.94f)
+                lineTo(3.06f, 15.25f)
+                curveTo(2.615f, 14.802f, 2.615f, 14.078f, 3.06f, 13.63f)
+                lineTo(8.75f, 7.93f)
+                curveTo(9.198f, 7.485f, 9.922f, 7.485f, 10.37f, 7.93f)
+                close()
+                moveTo(7.12f, 9.56f)
+                lineTo(14.44f, 16.88f)
             }
         }
     }
@@ -3431,6 +3450,27 @@ object CoveStandardIcons {
         }
     }
 
+    val Ltr: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("Ltr") {
+            stdPath(filled = false) {
+                moveTo(17f, 3f)
+                horizontalLineTo(11f)
+                curveTo(9.067f, 3f, 7.5f, 4.567f, 7.5f, 6.5f)
+                curveTo(7.5f, 8.433f, 9.067f, 10f, 11f, 10f)
+                horizontalLineTo(13f)
+                moveTo(13f, 3f)
+                verticalLineTo(14f)
+                moveTo(17f, 3f)
+                verticalLineTo(14f)
+                moveTo(4f, 18.5f)
+                horizontalLineTo(20f)
+                moveTo(16.8f, 15.5f)
+                lineTo(20f, 18.5f)
+                lineTo(16.8f, 21.5f)
+            }
+        }
+    }
+
     val MarkupFormatting: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("MarkupFormatting") {
             stdPath(filled = false) {
@@ -4224,33 +4264,33 @@ object CoveStandardIcons {
     val PasteKeepSource: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("PasteKeepSource") {
             stdPath(filled = false) {
-                moveTo(5.5f, 4.5f)
-                horizontalLineTo(12.5f)
-                curveTo(13.605f, 4.5f, 14.5f, 5.395f, 14.5f, 6.5f)
-                verticalLineTo(18.5f)
-                curveTo(14.5f, 19.605f, 13.605f, 20.5f, 12.5f, 20.5f)
+                moveTo(9.5f, 20.5f)
                 horizontalLineTo(5.5f)
                 curveTo(4.395f, 20.5f, 3.5f, 19.605f, 3.5f, 18.5f)
                 verticalLineTo(6.5f)
                 curveTo(3.5f, 5.395f, 4.395f, 4.5f, 5.5f, 4.5f)
-                close()
+                horizontalLineTo(14.5f)
+                curveTo(15.605f, 4.5f, 16.5f, 5.395f, 16.5f, 6.5f)
+                verticalLineTo(9.5f)
                 moveTo(7f, 4.5f)
                 verticalLineTo(3f)
                 horizontalLineTo(11f)
                 verticalLineTo(4.5f)
-                moveTo(6.5f, 10f)
+                moveTo(6.5f, 9.5f)
                 horizontalLineTo(11.5f)
-                moveTo(6.5f, 13.5f)
+                moveTo(6.5f, 13.2f)
                 horizontalLineTo(10.5f)
-                moveTo(21.3f, 14.8f)
-                lineTo(18.4f, 17.7f)
+                moveTo(21.6f, 12.4f)
+                lineTo(18.2f, 15.8f)
             }
             stdPath(filled = true) {
-                moveTo(15.2f, 19.3f)
-                curveTo(15.2f, 18.306f, 16.006f, 17.5f, 17f, 17.5f)
-                curveTo(17.994f, 17.5f, 18.8f, 18.306f, 18.8f, 19.3f)
-                curveTo(18.8f, 20.294f, 17.994f, 21.1f, 17f, 21.1f)
-                curveTo(16.006f, 21.1f, 15.2f, 20.294f, 15.2f, 19.3f)
+                moveTo(13.4f, 18.5f)
+                curveTo(13.4f, 17.607f, 13.876f, 16.782f, 14.65f, 16.335f)
+                curveTo(15.424f, 15.888f, 16.376f, 15.888f, 17.15f, 16.335f)
+                curveTo(17.924f, 16.782f, 18.4f, 17.607f, 18.4f, 18.5f)
+                curveTo(18.4f, 19.393f, 17.924f, 20.218f, 17.15f, 20.665f)
+                curveTo(16.376f, 21.112f, 15.424f, 21.112f, 14.65f, 20.665f)
+                curveTo(13.876f, 20.218f, 13.4f, 19.393f, 13.4f, 18.5f)
                 close()
             }
         }
@@ -4259,35 +4299,33 @@ object CoveStandardIcons {
     val PasteMerge: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("PasteMerge") {
             stdPath(filled = false) {
-                moveTo(5.5f, 4.5f)
-                horizontalLineTo(12.5f)
-                curveTo(13.605f, 4.5f, 14.5f, 5.395f, 14.5f, 6.5f)
-                verticalLineTo(18.5f)
-                curveTo(14.5f, 19.605f, 13.605f, 20.5f, 12.5f, 20.5f)
+                moveTo(9.5f, 20.5f)
                 horizontalLineTo(5.5f)
                 curveTo(4.395f, 20.5f, 3.5f, 19.605f, 3.5f, 18.5f)
                 verticalLineTo(6.5f)
                 curveTo(3.5f, 5.395f, 4.395f, 4.5f, 5.5f, 4.5f)
-                close()
+                horizontalLineTo(14.5f)
+                curveTo(15.605f, 4.5f, 16.5f, 5.395f, 16.5f, 6.5f)
+                verticalLineTo(9.5f)
                 moveTo(7f, 4.5f)
                 verticalLineTo(3f)
                 horizontalLineTo(11f)
                 verticalLineTo(4.5f)
-                moveTo(6.5f, 10f)
+                moveTo(6.5f, 9.5f)
                 horizontalLineTo(11.5f)
-                moveTo(6.5f, 13.5f)
+                moveTo(6.5f, 13.2f)
                 horizontalLineTo(10.5f)
-                moveTo(15.5f, 15.2f)
-                horizontalLineTo(17.5f)
-                lineTo(19.5f, 17.5f)
-                moveTo(15.5f, 19.8f)
-                horizontalLineTo(17.5f)
-                lineTo(19.5f, 17.5f)
-                moveTo(19.5f, 17.5f)
-                horizontalLineTo(21.5f)
-                moveTo(20.4f, 16.4f)
-                lineTo(21.5f, 17.5f)
-                lineTo(20.4f, 18.6f)
+                moveTo(12.8f, 13.4f)
+                horizontalLineTo(15.6f)
+                lineTo(18.6f, 16.7f)
+                moveTo(12.8f, 20.1f)
+                horizontalLineTo(15.6f)
+                lineTo(18.6f, 16.8f)
+                moveTo(18.6f, 16.75f)
+                horizontalLineTo(22f)
+                moveTo(20.3f, 15.1f)
+                lineTo(22f, 16.75f)
+                lineTo(20.3f, 18.4f)
             }
         }
     }
@@ -4295,29 +4333,27 @@ object CoveStandardIcons {
     val PasteTextOnly: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("PasteTextOnly") {
             stdPath(filled = false) {
-                moveTo(5.5f, 4.5f)
-                horizontalLineTo(12.5f)
-                curveTo(13.605f, 4.5f, 14.5f, 5.395f, 14.5f, 6.5f)
-                verticalLineTo(18.5f)
-                curveTo(14.5f, 19.605f, 13.605f, 20.5f, 12.5f, 20.5f)
+                moveTo(9.5f, 20.5f)
                 horizontalLineTo(5.5f)
                 curveTo(4.395f, 20.5f, 3.5f, 19.605f, 3.5f, 18.5f)
                 verticalLineTo(6.5f)
                 curveTo(3.5f, 5.395f, 4.395f, 4.5f, 5.5f, 4.5f)
-                close()
+                horizontalLineTo(14.5f)
+                curveTo(15.605f, 4.5f, 16.5f, 5.395f, 16.5f, 6.5f)
+                verticalLineTo(9.5f)
                 moveTo(7f, 4.5f)
                 verticalLineTo(3f)
                 horizontalLineTo(11f)
                 verticalLineTo(4.5f)
-                moveTo(6.5f, 10f)
+                moveTo(6.5f, 9.5f)
                 horizontalLineTo(11.5f)
-                moveTo(6.5f, 13.5f)
+                moveTo(6.5f, 13.2f)
                 horizontalLineTo(10.5f)
-                moveTo(15.7f, 21f)
-                lineTo(18.5f, 14.5f)
-                lineTo(21.3f, 21f)
-                moveTo(16.7f, 18.9f)
-                horizontalLineTo(20.3f)
+                moveTo(12.8f, 21.5f)
+                lineTo(17.25f, 12f)
+                lineTo(21.7f, 21.5f)
+                moveTo(14.6f, 18.2f)
+                horizontalLineTo(19.9f)
             }
         }
     }
@@ -4420,29 +4456,15 @@ object CoveStandardIcons {
     val Pin: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("Pin") {
             stdPath(filled = false) {
-                moveTo(12f, 17f)
-                verticalLineTo(22f)
-                moveTo(9f, 10.76f)
-                curveTo(9f, 11.519f, 8.57f, 12.212f, 7.89f, 12.55f)
-                lineTo(6.11f, 13.45f)
-                curveTo(5.43f, 13.788f, 5f, 14.481f, 5f, 15.24f)
-                verticalLineTo(16f)
-                curveTo(5f, 16.552f, 5.448f, 17f, 6f, 17f)
-                horizontalLineTo(18f)
-                curveTo(18.552f, 17f, 19f, 16.552f, 19f, 16f)
-                verticalLineTo(15.24f)
-                curveTo(19f, 14.481f, 18.57f, 13.788f, 17.89f, 13.45f)
-                lineTo(16.11f, 12.55f)
-                curveTo(15.43f, 12.212f, 15f, 11.519f, 15f, 10.76f)
-                verticalLineTo(7f)
-                curveTo(15f, 6.448f, 15.448f, 6f, 16f, 6f)
-                curveTo(17.105f, 6f, 18f, 5.105f, 18f, 4f)
-                curveTo(18f, 2.895f, 17.105f, 2f, 16f, 2f)
-                horizontalLineTo(8f)
-                curveTo(6.895f, 2f, 6f, 2.895f, 6f, 4f)
-                curveTo(6f, 5.105f, 6.895f, 6f, 8f, 6f)
-                curveTo(8.552f, 6f, 9f, 6.448f, 9f, 7f)
+                moveTo(16.92f, 3.69f)
+                lineTo(20.31f, 7.08f)
+                lineTo(15.22f, 12.18f)
+                lineTo(13.95f, 17.69f)
+                lineTo(6.31f, 10.05f)
+                lineTo(11.82f, 8.78f)
                 close()
+                moveTo(10.13f, 13.87f)
+                lineTo(3.76f, 20.24f)
             }
         }
     }
@@ -4450,24 +4472,16 @@ object CoveStandardIcons {
     val PinOff: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("PinOff") {
             stdPath(filled = false) {
-                moveTo(12f, 17f)
-                verticalLineTo(22f)
-                moveTo(15f, 9.34f)
-                verticalLineTo(7f)
-                curveTo(15f, 6.448f, 15.448f, 6f, 16f, 6f)
-                curveTo(17.105f, 6f, 18f, 5.105f, 18f, 4f)
-                curveTo(18f, 2.895f, 17.105f, 2f, 16f, 2f)
-                horizontalLineTo(7.89f)
-                moveTo(2f, 2f)
-                lineTo(22f, 22f)
-                moveTo(9f, 9f)
-                verticalLineTo(10.76f)
-                curveTo(9f, 11.519f, 8.57f, 12.212f, 7.89f, 12.55f)
-                lineTo(6.11f, 13.45f)
-                curveTo(5.43f, 13.788f, 5f, 14.481f, 5f, 15.24f)
-                verticalLineTo(16f)
-                curveTo(5f, 16.552f, 5.448f, 17f, 6f, 17f)
-                horizontalLineTo(17f)
+                moveTo(12.59f, 8.02f)
+                lineTo(16.92f, 3.69f)
+                lineTo(20.31f, 7.08f)
+                lineTo(15.98f, 11.41f)
+                moveTo(13.95f, 17.69f)
+                lineTo(6.31f, 10.05f)
+                moveTo(10.13f, 13.87f)
+                lineTo(3.76f, 20.24f)
+                moveTo(4.78f, 3.95f)
+                lineTo(20.05f, 19.22f)
             }
         }
     }
@@ -5097,31 +5111,37 @@ object CoveStandardIcons {
     val Replace: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("Replace") {
             stdPath(filled = false) {
-                moveTo(14f, 4f)
-                curveTo(14f, 3.448f, 14.448f, 3f, 15f, 3f)
-                moveTo(15f, 10f)
-                curveTo(14.448f, 10f, 14f, 9.552f, 14f, 9f)
-                moveTo(21f, 4f)
-                curveTo(21f, 3.448f, 20.552f, 3f, 20f, 3f)
-                moveTo(21f, 9f)
-                curveTo(21f, 9.552f, 20.552f, 10f, 20f, 10f)
-                moveTo(3f, 7f)
-                lineTo(6f, 10f)
-                lineTo(9f, 7f)
-                moveTo(6f, 10f)
+                moveTo(4.5f, 3.5f)
+                horizontalLineTo(10.5f)
+                curveTo(11.328f, 3.5f, 12f, 4.172f, 12f, 5f)
+                verticalLineTo(9f)
+                curveTo(12f, 9.828f, 11.328f, 10.5f, 10.5f, 10.5f)
+                horizontalLineTo(4.5f)
+                curveTo(3.672f, 10.5f, 3f, 9.828f, 3f, 9f)
                 verticalLineTo(5f)
-                curveTo(6f, 3.895f, 6.895f, 3f, 8f, 3f)
-                horizontalLineTo(10f)
-                moveTo(4f, 14f)
-                horizontalLineTo(9f)
-                curveTo(9.552f, 14f, 10f, 14.448f, 10f, 15f)
-                verticalLineTo(20f)
-                curveTo(10f, 20.552f, 9.552f, 21f, 9f, 21f)
-                horizontalLineTo(4f)
-                curveTo(3.448f, 21f, 3f, 20.552f, 3f, 20f)
-                verticalLineTo(15f)
-                curveTo(3f, 14.448f, 3.448f, 14f, 4f, 14f)
+                curveTo(3f, 4.172f, 3.672f, 3.5f, 4.5f, 3.5f)
                 close()
+                moveTo(6f, 7f)
+                horizontalLineTo(9f)
+                moveTo(14.5f, 7f)
+                horizontalLineTo(17f)
+                curveTo(18.381f, 7f, 19.5f, 8.119f, 19.5f, 9.5f)
+                verticalLineTo(11f)
+                moveTo(17.5f, 9.3f)
+                lineTo(19.5f, 11.3f)
+                lineTo(21.5f, 9.3f)
+                moveTo(13.5f, 14f)
+                horizontalLineTo(19.5f)
+                curveTo(20.328f, 14f, 21f, 14.672f, 21f, 15.5f)
+                verticalLineTo(19.5f)
+                curveTo(21f, 20.328f, 20.328f, 21f, 19.5f, 21f)
+                horizontalLineTo(13.5f)
+                curveTo(12.672f, 21f, 12f, 20.328f, 12f, 19.5f)
+                verticalLineTo(15.5f)
+                curveTo(12f, 14.672f, 12.672f, 14f, 13.5f, 14f)
+                close()
+                moveTo(15f, 17.5f)
+                horizontalLineTo(18f)
             }
         }
     }
@@ -5387,6 +5407,27 @@ object CoveStandardIcons {
                 moveTo(21f, 3f)
                 verticalLineTo(8f)
                 horizontalLineTo(16f)
+            }
+        }
+    }
+
+    val Rtl: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
+        coveStdIcon("Rtl") {
+            stdPath(filled = false) {
+                moveTo(7f, 3f)
+                horizontalLineTo(13f)
+                curveTo(14.933f, 3f, 16.5f, 4.567f, 16.5f, 6.5f)
+                curveTo(16.5f, 8.433f, 14.933f, 10f, 13f, 10f)
+                horizontalLineTo(11f)
+                moveTo(11f, 3f)
+                verticalLineTo(14f)
+                moveTo(7f, 3f)
+                verticalLineTo(14f)
+                moveTo(20f, 18.5f)
+                horizontalLineTo(4f)
+                moveTo(7.2f, 15.5f)
+                lineTo(4f, 18.5f)
+                lineTo(7.2f, 21.5f)
             }
         }
     }
