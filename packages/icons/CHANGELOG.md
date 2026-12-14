@@ -1,5 +1,12 @@
 # @cove-suite/icons
 
+## 0.7.0
+
+### Minor Changes
+
+- f751def: Add 48 icons for menu options (table insert/delete/merge/split/autofit/distribute, header and footer edit/remove, page number positions, column and section breaks, paragraph spacing, advanced find, go to, review menu options), each in the standard and doodle style, plus large icons for delete table and autofit.
+- b4b3ccc: Add 14 icons for the Cove Docs right-click menu, paste options and ribbon display options: font, paste (keep source formatting, merge formatting, keep text only), remove link, edit field, field codes, ignore all, add to dictionary, close header and footer, auto-hide ribbon, tabs only, show tabs and commands, quick access toolbar. Each comes in the standard and doodle style.
+
 ## 0.6.0
 
 ### Minor Changes

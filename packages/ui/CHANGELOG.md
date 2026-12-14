@@ -1,5 +1,13 @@
 # @cove-suite/ui
 
+## 0.1.6
+
+### Patch Changes
+
+- Updated dependencies [f751def]
+- Updated dependencies [b4b3ccc]
+  - @cove-suite/icons@0.7.0
+
 ## 0.1.5
 
 ### Patch Changes
