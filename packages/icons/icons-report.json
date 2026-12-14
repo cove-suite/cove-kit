@@ -6,9 +6,27 @@
   "directional": false
  },
  {
+  "id": "accept-next",
+  "origin": "hand",
+  "bytes": 496,
+  "directional": false
+ },
+ {
+  "id": "add-to-dictionary",
+  "origin": "hand",
+  "bytes": 806,
+  "directional": false
+ },
+ {
   "id": "admin",
   "origin": "sheet-9:2,0",
   "bytes": 1084,
+  "directional": false
+ },
+ {
+  "id": "advanced-find",
+  "origin": "hand",
+  "bytes": 944,
   "directional": false
  },
  {
@@ -102,6 +120,24 @@
   "directional": false
  },
  {
+  "id": "autofit",
+  "origin": "hand",
+  "bytes": 965,
+  "directional": false
+ },
+ {
+  "id": "autofit-contents",
+  "origin": "hand",
+  "bytes": 1444,
+  "directional": false
+ },
+ {
+  "id": "autofit-window",
+  "origin": "hand",
+  "bytes": 799,
+  "directional": false
+ },
+ {
   "id": "ball",
   "origin": "sheet-8:2,1",
   "bytes": 1050,
@@ -141,6 +177,12 @@
   "id": "bookmark-filled",
   "origin": "hand",
   "bytes": 292,
+  "directional": false
+ },
+ {
+  "id": "borders",
+  "origin": "hand",
+  "bytes": 1590,
   "directional": false
  },
  {
@@ -264,9 +306,21 @@
   "directional": false
  },
  {
+  "id": "close-header-footer",
+  "origin": "hand",
+  "bytes": 1197,
+  "directional": false
+ },
+ {
   "id": "cloud-upload",
   "origin": "sheet-3:3,2",
   "bytes": 1046,
+  "directional": false
+ },
+ {
+  "id": "column-break",
+  "origin": "hand",
+  "bytes": 1645,
   "directional": false
  },
  {
@@ -279,6 +333,12 @@
   "id": "compass",
   "origin": "sheet-3:3,3",
   "bytes": 583,
+  "directional": false
+ },
+ {
+  "id": "convert-text-to-table",
+  "origin": "hand",
+  "bytes": 1349,
   "directional": false
  },
  {
@@ -312,6 +372,30 @@
   "directional": false
  },
  {
+  "id": "delete-cells",
+  "origin": "hand",
+  "bytes": 756,
+  "directional": false
+ },
+ {
+  "id": "delete-columns",
+  "origin": "hand",
+  "bytes": 700,
+  "directional": false
+ },
+ {
+  "id": "delete-rows",
+  "origin": "hand",
+  "bytes": 687,
+  "directional": false
+ },
+ {
+  "id": "delete-table",
+  "origin": "hand",
+  "bytes": 809,
+  "directional": false
+ },
+ {
   "id": "devices",
   "origin": "sheet-5:3,3",
   "bytes": 1394,
@@ -327,6 +411,24 @@
   "id": "display-for-review",
   "origin": "hand",
   "bytes": 1522,
+  "directional": false
+ },
+ {
+  "id": "distribute-columns",
+  "origin": "hand",
+  "bytes": 966,
+  "directional": false
+ },
+ {
+  "id": "distribute-rows",
+  "origin": "hand",
+  "bytes": 1003,
+  "directional": false
+ },
+ {
+  "id": "document-info",
+  "origin": "hand",
+  "bytes": 879,
   "directional": false
  },
  {
@@ -351,6 +453,24 @@
   "id": "edit",
   "origin": "sheet-2:2,1",
   "bytes": 910,
+  "directional": false
+ },
+ {
+  "id": "edit-field",
+  "origin": "hand",
+  "bytes": 1012,
+  "directional": false
+ },
+ {
+  "id": "edit-footer",
+  "origin": "hand",
+  "bytes": 1222,
+  "directional": false
+ },
+ {
+  "id": "edit-header",
+  "origin": "hand",
+  "bytes": 1277,
   "directional": false
  },
  {
@@ -381,6 +501,12 @@
   "id": "eye-off",
   "origin": "sheet-4:0,2",
   "bytes": 1315,
+  "directional": false
+ },
+ {
+  "id": "field-codes",
+  "origin": "hand",
+  "bytes": 1301,
   "directional": false
  },
  {
@@ -444,6 +570,12 @@
   "directional": false
  },
  {
+  "id": "fixed-column-width",
+  "origin": "hand",
+  "bytes": 751,
+  "directional": false
+ },
+ {
   "id": "flag",
   "origin": "sheet-4:1,3",
   "bytes": 620,
@@ -492,6 +624,12 @@
   "directional": false
  },
  {
+  "id": "font",
+  "origin": "hand",
+  "bytes": 867,
+  "directional": false
+ },
+ {
   "id": "format-painter",
   "origin": "hand",
   "bytes": 1107,
@@ -507,6 +645,12 @@
   "id": "globe",
   "origin": "sheet-2:3,1",
   "bytes": 1479,
+  "directional": false
+ },
+ {
+  "id": "go-to",
+  "origin": "hand",
+  "bytes": 513,
   "directional": false
  },
  {
@@ -564,6 +708,12 @@
   "directional": false
  },
  {
+  "id": "ignore-all",
+  "origin": "hand",
+  "bytes": 807,
+  "directional": false
+ },
+ {
   "id": "image",
   "origin": "hand",
   "bytes": 965,
@@ -606,6 +756,18 @@
   "directional": false
  },
  {
+  "id": "insert-column-left",
+  "origin": "hand",
+  "bytes": 978,
+  "directional": false
+ },
+ {
+  "id": "insert-column-right",
+  "origin": "hand",
+  "bytes": 975,
+  "directional": false
+ },
+ {
   "id": "insert-endnote",
   "origin": "hand",
   "bytes": 1360,
@@ -615,6 +777,18 @@
   "id": "insert-footnote",
   "origin": "hand",
   "bytes": 1370,
+  "directional": false
+ },
+ {
+  "id": "insert-row-above",
+  "origin": "hand",
+  "bytes": 966,
+  "directional": false
+ },
+ {
+  "id": "insert-row-below",
+  "origin": "hand",
+  "bytes": 974,
   "directional": false
  },
  {
@@ -714,6 +888,18 @@
   "directional": true
  },
  {
+  "id": "markup-formatting",
+  "origin": "hand",
+  "bytes": 776,
+  "directional": false
+ },
+ {
+  "id": "markup-insertions",
+  "origin": "hand",
+  "bytes": 1071,
+  "directional": false
+ },
+ {
   "id": "maximize",
   "origin": "sheet-5:2,0",
   "bytes": 771,
@@ -729,6 +915,12 @@
   "id": "megaphone",
   "origin": "sheet-5:2,1",
   "bytes": 1049,
+  "directional": false
+ },
+ {
+  "id": "merge-cells",
+  "origin": "hand",
+  "bytes": 985,
   "directional": false
  },
  {
@@ -834,6 +1026,30 @@
   "directional": false
  },
  {
+  "id": "page-number-bottom",
+  "origin": "hand",
+  "bytes": 1094,
+  "directional": false
+ },
+ {
+  "id": "page-number-current",
+  "origin": "hand",
+  "bytes": 1311,
+  "directional": false
+ },
+ {
+  "id": "page-number-format",
+  "origin": "hand",
+  "bytes": 1248,
+  "directional": false
+ },
+ {
+  "id": "page-number-top",
+  "origin": "hand",
+  "bytes": 1101,
+  "directional": false
+ },
+ {
   "id": "palette",
   "origin": "sheet-6:0,2",
   "bytes": 1133,
@@ -855,6 +1071,24 @@
   "id": "paste",
   "origin": "hand",
   "bytes": 1186,
+  "directional": false
+ },
+ {
+  "id": "paste-keep-source",
+  "origin": "hand",
+  "bytes": 1083,
+  "directional": false
+ },
+ {
+  "id": "paste-merge",
+  "origin": "hand",
+  "bytes": 1222,
+  "directional": false
+ },
+ {
+  "id": "paste-text-only",
+  "origin": "hand",
+  "bytes": 1114,
   "directional": false
  },
  {
@@ -954,6 +1188,12 @@
   "directional": false
  },
  {
+  "id": "quick-access-toolbar",
+  "origin": "hand",
+  "bytes": 1305,
+  "directional": false
+ },
+ {
   "id": "quote",
   "origin": "sheet-10:3,0",
   "bytes": 929,
@@ -978,15 +1218,51 @@
   "directional": false
  },
  {
+  "id": "reject-all",
+  "origin": "hand",
+  "bytes": 744,
+  "directional": false
+ },
+ {
   "id": "reject-change",
   "origin": "hand",
   "bytes": 1709,
   "directional": false
  },
  {
+  "id": "reject-next",
+  "origin": "hand",
+  "bytes": 706,
+  "directional": false
+ },
+ {
+  "id": "remove-footer",
+  "origin": "hand",
+  "bytes": 1091,
+  "directional": false
+ },
+ {
   "id": "remove-formatting",
   "origin": "hand",
   "bytes": 675,
+  "directional": false
+ },
+ {
+  "id": "remove-header",
+  "origin": "hand",
+  "bytes": 1076,
+  "directional": false
+ },
+ {
+  "id": "remove-link",
+  "origin": "hand",
+  "bytes": 1227,
+  "directional": false
+ },
+ {
+  "id": "remove-page-numbers",
+  "origin": "hand",
+  "bytes": 1165,
   "directional": false
  },
  {
@@ -1014,9 +1290,51 @@
   "directional": true
  },
  {
+  "id": "review-all-markup",
+  "origin": "hand",
+  "bytes": 1132,
+  "directional": false
+ },
+ {
+  "id": "review-none",
+  "origin": "hand",
+  "bytes": 1005,
+  "directional": false
+ },
+ {
+  "id": "review-original",
+  "origin": "hand",
+  "bytes": 1434,
+  "directional": false
+ },
+ {
+  "id": "review-simple",
+  "origin": "hand",
+  "bytes": 1157,
+  "directional": false
+ },
+ {
   "id": "reviewing-pane",
   "origin": "hand",
   "bytes": 1369,
+  "directional": false
+ },
+ {
+  "id": "ribbon-auto-hide",
+  "origin": "hand",
+  "bytes": 737,
+  "directional": false
+ },
+ {
+  "id": "ribbon-show-all",
+  "origin": "hand",
+  "bytes": 1444,
+  "directional": false
+ },
+ {
+  "id": "ribbon-tabs-only",
+  "origin": "hand",
+  "bytes": 977,
   "directional": false
  },
  {
@@ -1053,6 +1371,30 @@
   "id": "search",
   "origin": "sheet-1:2,1",
   "bytes": 426,
+  "directional": false
+ },
+ {
+  "id": "section-break-continuous",
+  "origin": "hand",
+  "bytes": 1167,
+  "directional": false
+ },
+ {
+  "id": "section-break-even",
+  "origin": "hand",
+  "bytes": 1346,
+  "directional": false
+ },
+ {
+  "id": "section-break-next",
+  "origin": "hand",
+  "bytes": 1471,
+  "directional": false
+ },
+ {
+  "id": "section-break-odd",
+  "origin": "hand",
+  "bytes": 1199,
   "directional": false
  },
  {
@@ -1176,9 +1518,33 @@
   "directional": false
  },
  {
+  "id": "space-after",
+  "origin": "hand",
+  "bytes": 885,
+  "directional": false
+ },
+ {
+  "id": "space-before",
+  "origin": "hand",
+  "bytes": 888,
+  "directional": false
+ },
+ {
   "id": "sparkles",
   "origin": "hand",
   "bytes": 1321,
+  "directional": false
+ },
+ {
+  "id": "split-cells",
+  "origin": "hand",
+  "bytes": 954,
+  "directional": false
+ },
+ {
+  "id": "split-table",
+  "origin": "hand",
+  "bytes": 1356,
   "directional": false
  },
  {
@@ -1257,6 +1623,12 @@
   "id": "table-of-contents",
   "origin": "hand",
   "bytes": 2016,
+  "directional": false
+ },
+ {
+  "id": "table-properties",
+  "origin": "hand",
+  "bytes": 865,
   "directional": false
  },
  {

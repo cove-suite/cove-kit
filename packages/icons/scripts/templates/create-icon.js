@@ -7,7 +7,7 @@ const MIRROR = { transform: 'scaleX(var(--cove-dir, 1))' }
 /**
  * Builds a Cove icon component with both styles of one icon: `doodle` (the hand-drawn filled outline `d`) and
  * `standard` (Lucide's stroke nodes). The active style comes from `setCoveIconStyle` (default `standard`).
- * Props match lucide-react: `size`, `className`, `color`, `strokeWidth` and `absoluteStrokeWidth` (standard style;
+ * Props match lucide-react: `size`, `className`, `color`, `strokeWidth`, `absoluteStrokeWidth` and `weight` (standard style;
  * ignored by doodle), extra SVG props. Decorative by default (aria-hidden); pass `aria-label`, `aria-labelledby` or
  * `title` to expose it. Direction-sensitive icons mirror when an ancestor sets `--cove-dir: -1`
  * (e.g. `[dir='rtl'] { --cove-dir: -1 }`).
@@ -15,7 +15,7 @@ const MIRROR = { transform: 'scaleX(var(--cove-dir, 1))' }
  */
 export function createCoveIcon(displayName, d, nodes, directional = false, parts = null) {
   const Icon = forwardRef(function CoveIcon(
-    { size = 24, color, title, style, strokeWidth, absoluteStrokeWidth, iconStyle, children, ...rest },
+    { size = 24, color, title, style, strokeWidth, absoluteStrokeWidth, weight, iconStyle, children, ...rest },
     ref,
   ) {
     const active = useSyncExternalStore(subscribeCoveIconStyle, getCoveIconStyle, getCoveIconStyle)
@@ -39,7 +39,10 @@ export function createCoveIcon(displayName, d, nodes, directional = false, parts
         children,
       )
     }
-    const sw = strokeWidth ?? 2
+    // `weight` picks the default stroke (regular 2, light 1.5 = 1 px at 16 px); an explicit strokeWidth wins.
+    // Light also softens solid fills so they do not outweigh the thinner strokes.
+    const light = weight === 'light'
+    const sw = strokeWidth ?? (light ? 1.5 : 2)
     return createElement(
       'svg',
       {
@@ -52,7 +55,9 @@ export function createCoveIcon(displayName, d, nodes, directional = false, parts
         ...rest,
       },
       titleEl,
-      nodes.map(([tag, attrs], i) => createElement(tag, { key: i, ...attrs })),
+      nodes.map(([tag, attrs], i) =>
+        createElement(tag, { key: i, ...(light && attrs.fill === 'currentColor' ? { fillOpacity: 0.45 } : null), ...attrs }),
+      ),
       children,
     )
   })

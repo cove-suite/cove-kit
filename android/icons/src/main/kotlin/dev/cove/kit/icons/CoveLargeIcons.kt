@@ -2561,6 +2561,106 @@ object CoveLargeIcons {
                 horizontalLineTo(23.51f)
             }
         }
+
+    fun DeleteTable(ink: Color = CoveLargeIconDefaults.Ink, accent: Color = CoveLargeIconDefaults.Accent): ImageVector =
+        coveLargeIcon("DeleteTable", ink, accent) {
+            fill {
+                moveTo(5f, 3f)
+                horizontalLineTo(16f)
+                curveTo(17.105f, 3f, 18f, 3.895f, 18f, 5f)
+                verticalLineTo(16f)
+                curveTo(18f, 17.105f, 17.105f, 18f, 16f, 18f)
+                horizontalLineTo(5f)
+                curveTo(3.895f, 18f, 3f, 17.105f, 3f, 16f)
+                verticalLineTo(5f)
+                curveTo(3f, 3.895f, 3.895f, 3f, 5f, 3f)
+                close()
+            }
+            accentTint {
+                moveTo(17.5f, 23.5f)
+                curveTo(17.5f, 20.186f, 20.186f, 17.5f, 23.5f, 17.5f)
+                curveTo(26.814f, 17.5f, 29.5f, 20.186f, 29.5f, 23.5f)
+                curveTo(29.5f, 26.814f, 26.814f, 29.5f, 23.5f, 29.5f)
+                curveTo(20.186f, 29.5f, 17.5f, 26.814f, 17.5f, 23.5f)
+                close()
+            }
+            line {
+                moveTo(5f, 3f)
+                horizontalLineTo(16f)
+                curveTo(17.105f, 3f, 18f, 3.895f, 18f, 5f)
+                verticalLineTo(16f)
+                curveTo(18f, 17.105f, 17.105f, 18f, 16f, 18f)
+                horizontalLineTo(5f)
+                curveTo(3.895f, 18f, 3f, 17.105f, 3f, 16f)
+                verticalLineTo(5f)
+                curveTo(3f, 3.895f, 3.895f, 3f, 5f, 3f)
+                close()
+                moveTo(3f, 8f)
+                horizontalLineTo(18f)
+                moveTo(3f, 13f)
+                horizontalLineTo(18f)
+                moveTo(8f, 3f)
+                verticalLineTo(18f)
+                moveTo(13f, 3f)
+                verticalLineTo(18f)
+            }
+            accentStroke {
+                moveTo(17.5f, 23.5f)
+                curveTo(17.5f, 20.186f, 20.186f, 17.5f, 23.5f, 17.5f)
+                curveTo(26.814f, 17.5f, 29.5f, 20.186f, 29.5f, 23.5f)
+                curveTo(29.5f, 26.814f, 26.814f, 29.5f, 23.5f, 29.5f)
+                curveTo(20.186f, 29.5f, 17.5f, 26.814f, 17.5f, 23.5f)
+                close()
+                moveTo(21f, 21f)
+                lineTo(26f, 26f)
+                moveTo(26f, 21f)
+                lineTo(21f, 26f)
+            }
+        }
+
+    fun Autofit(ink: Color = CoveLargeIconDefaults.Ink, accent: Color = CoveLargeIconDefaults.Accent): ImageVector =
+        coveLargeIcon("Autofit", ink, accent) {
+            fill {
+                moveTo(5.5f, 4f)
+                horizontalLineTo(26.5f)
+                curveTo(27.881f, 4f, 29f, 5.119f, 29f, 6.5f)
+                verticalLineTo(18.5f)
+                curveTo(29f, 19.881f, 27.881f, 21f, 26.5f, 21f)
+                horizontalLineTo(5.5f)
+                curveTo(4.119f, 21f, 3f, 19.881f, 3f, 18.5f)
+                verticalLineTo(6.5f)
+                curveTo(3f, 5.119f, 4.119f, 4f, 5.5f, 4f)
+                close()
+            }
+            line {
+                moveTo(5.5f, 4f)
+                horizontalLineTo(26.5f)
+                curveTo(27.881f, 4f, 29f, 5.119f, 29f, 6.5f)
+                verticalLineTo(18.5f)
+                curveTo(29f, 19.881f, 27.881f, 21f, 26.5f, 21f)
+                horizontalLineTo(5.5f)
+                curveTo(4.119f, 21f, 3f, 19.881f, 3f, 18.5f)
+                verticalLineTo(6.5f)
+                curveTo(3f, 5.119f, 4.119f, 4f, 5.5f, 4f)
+                close()
+                moveTo(3f, 10f)
+                horizontalLineTo(29f)
+                moveTo(12f, 4f)
+                verticalLineTo(21f)
+                moveTo(20.5f, 4f)
+                verticalLineTo(21f)
+            }
+            accentStroke {
+                moveTo(3.5f, 26f)
+                horizontalLineTo(28.5f)
+                moveTo(6.5f, 23.3f)
+                lineTo(3.5f, 26f)
+                lineTo(6.5f, 28.7f)
+                moveTo(25.5f, 23.3f)
+                lineTo(28.5f, 26f)
+                lineTo(25.5f, 28.7f)
+            }
+        }
 }
 
 private val largeCache = ConcurrentHashMap<String, ImageVector>()
