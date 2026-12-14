@@ -20,7 +20,6 @@ export const SHEET_ICONS = [
   ['attach', 1, 2, 2],
   ['send', 1, 2, 3, { dir: true }],
   ['smile', 1, 3, 0],
-  ['pin', 1, 3, 1],
   ['lock', 1, 3, 2],
   // sheet 2
   ['home', 2, 0, 0],

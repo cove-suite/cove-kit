@@ -1,6 +1,12 @@
+import SvgPath from 'svgpath'
+
 // 24 px ribbon glyphs for Review, Footnotes, Arrange and References, drawn once as centre-lines and used by both styles:
 // the standard style keeps them as 2 px strokes, the doodle style outlines them at 1.75 px (hand.mjs) with the usual wobble.
 // `d` are stroke paths, `fill` are solid shapes. Grid: 2 px padding, round caps; a dot is a zero-length `h.01` stroke.
+
+// turn by `deg` about the centre, optionally scaled up by `k` and moved by (dx, dy)
+const rot = (d, deg, k = 1, dx = 0, dy = 0) => SvgPath(d).abs().translate(-12, -12).scale(k).rotate(deg, 0, 0).translate(12 + dx, 12 + dy).round(2).toString()
+const mirrorX = (d) => SvgPath(d).abs().matrix([-1, 0, 0, 1, 24, 0]).round(2).toString()
 
 const rr = (x, y, w, h, r) =>
   `M${x + r} ${y}H${x + w - r}A${r} ${r} 0 0 1 ${x + w} ${y + r}V${y + h - r}A${r} ${r} 0 0 1 ${x + w - r} ${y + h}H${x + r}A${r} ${r} 0 0 1 ${x} ${y + h - r}V${y + r}A${r} ${r} 0 0 1 ${x + r} ${y}Z`
@@ -36,6 +42,17 @@ const HASH = (x, y) => `M${x + 1.8} ${y}l-.8 4.5M${x + 4.4} ${y}l-.8 4.5M${x} ${
 const DASH = (y) => `M3.5 ${y}h2.2M8.4 ${y}h2.2M13.3 ${y}h2.2M18 ${y}h2.5`
 // a page body of text lines
 const TEXT = (x1, x2, ...ys) => ys.map((y) => `M${x1} ${y}H${x2}`).join('')
+
+// the clipboard of the paste badges: open at the lower right so the badge (12.5..22 x 12..21.5) has room
+const PASTE_CLIP = 'M9.5 20.5H5.5a2 2 0 0 1-2-2v-12a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2V9.5'
+const PASTE_ROWS = ['M7 4.5V3h4v1.5', 'M6.5 9.5h5M6.5 13.2h4']
+
+// a pushpin drawn upright (round head, tapered body, flange, needle), then turned 45 degrees: head up and right, needle down and left
+const PIN_UP = ['M10 3.5H14V9.5L16.5 13.5H7.5L10 9.5Z', 'M12 13.5V21']
+// a paintbrush drawn upright (handle, ferrule, bristles), turned 45 degrees
+const BRUSH_UP = ['M12 2.5V8.5', rr(8.8, 8.5, 6.4, 3, 0.8), 'M9.5 11.5L8.7 15.5Q9 19 12 21.5Q15 19 15.3 15.5L14.5 11.5']
+// a pilcrow with a direction arrow underneath (left to right; rtl is its mirror image)
+const LTR = ['M17 3H11a3.5 3.5 0 0 0 0 7h2M13 3V14M17 3V14', 'M4 18.5h16M16.8 15.5l3.2 3-3.2 3']
 
 export const GLYPHS = {
   // ---- Review ----
@@ -135,9 +152,10 @@ export const GLYPHS = {
   'review-original': { d: [PAGE_OPEN, FOLD_OPEN, ROWS_OPEN, 'M21.7 17.5A4.2 4.2 0 1 0 17.5 21.7', 'M13.3 17.5V14.2H16.6'] },
   // ---- right-click menu, paste options, ribbon display options ----
   font: { d: ['M3.5 19.5L8.5 5l5 14.5M5.4 14.5h6.2', circ(17.5, 16.5, 2.8), 'M20.3 13.7v5.8'] },
-  'paste-keep-source': { d: [rr(3.5, 4.5, 11, 16, 2), 'M7 4.5V3h4v1.5', 'M6.5 10h5M6.5 13.5h4', 'M21.3 14.8L18.4 17.7'], fill: [circ(17, 19.3, 1.8)] },
-  'paste-merge': { d: [rr(3.5, 4.5, 11, 16, 2), 'M7 4.5V3h4v1.5', 'M6.5 10h5M6.5 13.5h4', 'M15.5 15.2h2l2 2.3M15.5 19.8h2l2-2.3M19.5 17.5h2', 'M20.4 16.4l1.1 1.1-1.1 1.1'] },
-  'paste-text-only': { d: [rr(3.5, 4.5, 11, 16, 2), 'M7 4.5V3h4v1.5', 'M6.5 10h5M6.5 13.5h4', 'M15.7 21l2.8-6.5 2.8 6.5M16.7 18.9h3.6'] },
+  'paste-keep-source': { d: [PASTE_CLIP, ...PASTE_ROWS, 'M21.6 12.4L18.2 15.8'], fill: [circ(15.9, 18.5, 2.5)] },
+  'paste-merge': { d: [PASTE_CLIP, ...PASTE_ROWS, 'M12.8 13.4h2.8l3 3.3M12.8 20.1h2.8l3-3.3M18.6 16.75H22M20.3 15.1l1.7 1.65-1.7 1.65'] },
+  // the three paste badges share one badge box (x 12.5..22, y 12..21.5) and one clipboard that is open at the lower right
+  'paste-text-only': { d: [PASTE_CLIP, ...PASTE_ROWS, 'M12.8 21.5L17.25 12L21.7 21.5M14.6 18.2h5.3'] },
   'remove-link': { d: ['M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1', 'M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1', 'M3.5 3.5l17 17'] },
   'edit-field': { d: [rr(3.5, 4.5, 13, 10, 2), 'M7 8.5h6M7 11.5h3', 'M12 20l.8-3L18.5 11.3a1.4 1.4 0 0 1 2 2L14.8 19.2Z'] },
   'field-codes': { d: ['M9 4.5c-2 0-3 1-3 3v2c0 1.5-.8 2.5-2.5 2.5 1.7 0 2.5 1 2.5 2.5v2c0 2 1 3 3 3', 'M15 4.5c2 0 3 1 3 3v2c0 1.5.8 2.5 2.5 2.5-1.7 0-2.5 1-2.5 2.5v2c0 2-1 3-3 3'] },
@@ -150,6 +168,20 @@ export const GLYPHS = {
   'quick-access-toolbar': { d: [rr(3, 5, 18, 7, 2), 'M6.5 8.5h.01M10 8.5h.01M13.5 8.5h.01', 'M16.5 7.8l1.5 1.7 1.5-1.7', 'M3 16h18M3 19.5h11'] },
 }
 
+const PIN = { k: 1.2, dx: -0.6, dy: 0.6 }
+const BRUSH = { k: 1.2, dx: 0, dy: 0 }
+const DROP = { k: 1.2, dx: -0.35, dy: 0.35 }
+GLYPHS['pin'] = { d: PIN_UP.map((d) => rot(d, 45, PIN.k, PIN.dx, PIN.dy)) }
+GLYPHS['pin-off'] = { d: [...GLYPHS['pin'].d, 'M4.5 4.5l15 15'] }
+GLYPHS['format-painter'] = { d: BRUSH_UP.map((d) => rot(d, 45, BRUSH.k, BRUSH.dx, BRUSH.dy)) }
+GLYPHS['replace'] = {
+  d: [rr(3, 3.5, 9, 7, 1.5), 'M6 7h3', 'M14.5 7H17a2.5 2.5 0 0 1 2.5 2.5V11M17.5 9.3l2 2 2-2', rr(12, 14, 9, 7, 1.5), 'M15 17.5h3'],
+}
+GLYPHS['ltr'] = { d: LTR }
+GLYPHS['rtl'] = { d: LTR.map(mirrorX) }
+// an eyedropper drawn upright (bulb, collar, glass tube with a level mark, tapering tip), turned 45 degrees
+GLYPHS['eyedropper'] = { d: ['M10 8.5V5a2 2 0 0 1 4 0v3.5', 'M8.5 8.5h7', 'M10 8.5v8L12 21l2-4.5v-8', 'M10 13h4'].map((d) => rot(d, 45, DROP.k, DROP.dx, DROP.dy)) }
+
 export const RIBBON_IDS = Object.keys(GLYPHS)
 
 /** The glyphs added for the menu options of the Docs ribbon (table commands, header and footer, page numbers, breaks, spacing, review menus). */
@@ -158,4 +190,7 @@ export const OPTION_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('insert-table-of-f
 export const OPTION_LARGE_IDS = ['delete-table', 'autofit']
 
 /** The glyphs for the Docs right-click menu, paste options and ribbon display options. */
-export const MENU_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('review-original') + 1)
+export const MENU_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('review-original') + 1, RIBBON_IDS.indexOf('pin'))
+
+/** Round 3: the pushpin, the redrawn format painter and replace, paragraph direction and the eyedropper. */
+export const ROUND3_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('pin'))

@@ -45,13 +45,47 @@ const move = (d, tx, ty) => SvgPath(d).translate(tx, ty).toString()
 const handle = (cx, cy, r, len) => turn(`M${r} -2.25H${r + len - 2.25}A2.25 2.25 0 0 1 ${r + len - 2.25} 2.25H${r}Z`, 45, cx, cy)
 const handleBand = (cx, cy, r) => turn(`M${r + 3} -2.25V2.25`, 45, cx, cy)
 
-// ---- link: two rounded-rectangle links at 45 degrees. B's right end sits inside A and A's left end inside B;
-// B passes over A at the top crossing and under it at the bottom one (a gap is cut in A's / B's outline) ----
-const linkA =
-  arc(3.5, -1, 3.5, 235, 270) + 'H8.5' + arc(8.5, -1, 3.5, 270, 360, false) + 'V1' + arc(8.5, 1, 3.5, 0, 90, false) + 'H3.5' + arc(3.5, 1, 3.5, 90, 180, false) + 'V-1' + arc(3.5, -1, 3.5, 180, 195, false)
-const linkB =
-  'M-1 3H-9' + arc(-9, 1, 2, 90, 180, false) + 'V-1' + arc(-9, -1, 2, 180, 270, false) + 'H2' + arc(2, -1, 2, 270, 360, false) + 'V1' + arc(2, 1, 2, 0, 75, false)
-const linkFrame = (d) => turn(move(d, -0.5, 0), -45, 16, 16)
+// ---- link: two chain links (stadium rings) hooked into each other, turned 45 degrees, with a small globe behind (Word's Insert > Link).
+// Drawn flat first: ring 1 ends with a round end inside ring 2 and ring 2 ends inside ring 1, so the two round ends cross at the top and the
+// bottom. Ring 1 passes over ring 2 at the top and under it at the bottom: a gap is cut in the ring that goes under. The globe's outline stops where the links start.
+const LK = { r: 3.1, h: 3.6, d: 3.2, gap: 1.35 } // ring half height, half straight length, distance between the two round-end centres, half gap
+const lkDeg = (rad) => (rad * 180) / Math.PI
+const lkYc = Math.sqrt(LK.r * LK.r - (LK.d / 2) ** 2)
+const lkR1 = -LK.d / 2 // centre of ring 1's right round end
+const lkL2 = LK.d / 2 // centre of ring 2's left round end
+const lkR1c = lkR1 - LK.h // ring 1 centre x
+const lkR2c = lkL2 + LK.h // ring 2 centre x
+const lkDelta = lkDeg(LK.gap / LK.r)
+const lkBottom1 = lkDeg(Math.atan2(lkYc, -lkR1 + 0)) // crossing seen from ring 1's right end (bottom crossing, 0..90)
+const lkTop2 = 360 + lkDeg(Math.atan2(-lkYc, -lkL2)) // crossing seen from ring 2's left end (top crossing, 180..270)
+const lkStadium = (cx) => {
+  const { r, h } = LK
+  return `M${cx - h} ${-r}H${cx + h}A${r} ${r} 0 0 1 ${cx + h} ${r}H${cx - h}A${r} ${r} 0 0 1 ${cx - h} ${-r}Z`
+}
+// ring 1: gap at the bottom crossing (ring 2 is in front there)
+const lkRing1 = (() => {
+  const { r, h } = LK
+  const cx = lkR1c
+  const g0 = lkBottom1 + lkDelta
+  const g1 = lkBottom1 - lkDelta + 360
+  return arc(cx + h, 0, r, g0, 90) + `H${cx - h}` + arc(cx - h, 0, r, 90, 180, false) + arc(cx - h, 0, r, 180, 270, false) + `H${cx + h}` + arc(cx + h, 0, r, 270, g1, false)
+})()
+// ring 2: gap at the top crossing (ring 1 is in front there)
+const lkRing2 = (() => {
+  const { r, h } = LK
+  const cx = lkR2c
+  const g0 = lkTop2 + lkDelta
+  return arc(cx - h, 0, r, g0, 270) + `H${cx + h}` + arc(cx + h, 0, r, 270, 360, false) + arc(cx + h, 0, r, 0, 90, false) + `H${cx - h}` + arc(cx - h, 0, r, 90, lkTop2 - lkDelta, false)
+})()
+const lkTurn = (d) => turn(d, -45, 18.6, 18.6)
+// globe (centre 11.2, 11.2): its outline, meridian and equator stop short of the links at the lower right
+const GL = { c: 11.2, r: 8.6 }
+const lkE = (t) => [GL.c + 3.8 * Math.sin((t * Math.PI) / 180), GL.c - GL.r * Math.cos((t * Math.PI) / 180)].map((n) => +n.toFixed(2)).join(' ')
+const lkGlobe =
+  arc(GL.c, GL.c, GL.r, 100, 350) +
+  `M${GL.c - GL.r} ${GL.c}H${GL.c + GL.r - 2.4}` +
+  `M${GL.c} ${GL.c - GL.r}A3.8 ${GL.r} 0 0 0 ${GL.c} ${GL.c + GL.r}` +
+  `M${GL.c} ${GL.c - GL.r}A3.8 ${GL.r} 0 0 1 ${lkE(95)}`
 
 const DOC_LINES = lines([10.5, 21.5, 15], [10.5, 21.5, 18.5], [10.5, 16.5, 22])
 
@@ -88,8 +122,9 @@ export const LARGE_ICONS = [
     stroke: [[4, 9, 14, 19, 24].map((x) => `M${x + 1} 16h2`).join('') + 'M26 16h2'],
   }),
   def('link', false, {
-    line: [linkFrame(linkA)],
-    stroke: [linkFrame(linkB)],
+    fill: [circ(GL.c, GL.c, GL.r)],
+    tint: [lkTurn(lkStadium(lkR1c)), lkTurn(lkStadium(lkR2c))],
+    line: [lkGlobe, lkTurn(lkRing1), lkTurn(lkRing2)],
   }),
   def('word-count', false, {
     fill: [page(3, 3, 18, 23, 2, 5)],
