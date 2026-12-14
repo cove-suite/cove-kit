@@ -45,10 +45,10 @@ const move = (d, tx, ty) => SvgPath(d).translate(tx, ty).toString()
 const handle = (cx, cy, r, len) => turn(`M${r} -2.25H${r + len - 2.25}A2.25 2.25 0 0 1 ${r + len - 2.25} 2.25H${r}Z`, 45, cx, cy)
 const handleBand = (cx, cy, r) => turn(`M${r + 3} -2.25V2.25`, 45, cx, cy)
 
-// ---- link: two chain links (stadium rings) hooked into each other, turned 45 degrees, with a small globe behind (Word's Insert > Link).
+// ---- link: two chain links (stadium rings) hooked into each other, turned 45 degrees, filling the box (Word's Insert > Link).
 // Drawn flat first: ring 1 ends with a round end inside ring 2 and ring 2 ends inside ring 1, so the two round ends cross at the top and the
-// bottom. Ring 1 passes over ring 2 at the top and under it at the bottom: a gap is cut in the ring that goes under. The globe's outline stops where the links start.
-const LK = { r: 3.1, h: 3.6, d: 3.2, gap: 1.35 } // ring half height, half straight length, distance between the two round-end centres, half gap
+// bottom. Ring 1 passes over ring 2 at the top and under it at the bottom: a gap is cut in the ring that goes under.
+const LK = { r: 4.8, h: 3, d: 4.4, gap: 1.6 } // ring half height, half straight length, distance between the two round-end centres, half gap
 const lkDeg = (rad) => (rad * 180) / Math.PI
 const lkYc = Math.sqrt(LK.r * LK.r - (LK.d / 2) ** 2)
 const lkR1 = -LK.d / 2 // centre of ring 1's right round end
@@ -77,15 +77,7 @@ const lkRing2 = (() => {
   const g0 = lkTop2 + lkDelta
   return arc(cx - h, 0, r, g0, 270) + `H${cx + h}` + arc(cx + h, 0, r, 270, 360, false) + arc(cx + h, 0, r, 0, 90, false) + `H${cx - h}` + arc(cx - h, 0, r, 90, lkTop2 - lkDelta, false)
 })()
-const lkTurn = (d) => turn(d, -45, 18.6, 18.6)
-// globe (centre 11.2, 11.2): its outline, meridian and equator stop short of the links at the lower right
-const GL = { c: 11.2, r: 8.6 }
-const lkE = (t) => [GL.c + 3.8 * Math.sin((t * Math.PI) / 180), GL.c - GL.r * Math.cos((t * Math.PI) / 180)].map((n) => +n.toFixed(2)).join(' ')
-const lkGlobe =
-  arc(GL.c, GL.c, GL.r, 100, 350) +
-  `M${GL.c - GL.r} ${GL.c}H${GL.c + GL.r - 2.4}` +
-  `M${GL.c} ${GL.c - GL.r}A3.8 ${GL.r} 0 0 0 ${GL.c} ${GL.c + GL.r}` +
-  `M${GL.c} ${GL.c - GL.r}A3.8 ${GL.r} 0 0 1 ${lkE(95)}`
+const lkTurn = (d) => turn(d, -45, 16, 16)
 
 const DOC_LINES = lines([10.5, 21.5, 15], [10.5, 21.5, 18.5], [10.5, 16.5, 22])
 
@@ -122,9 +114,8 @@ export const LARGE_ICONS = [
     stroke: [[4, 9, 14, 19, 24].map((x) => `M${x + 1} 16h2`).join('') + 'M26 16h2'],
   }),
   def('link', false, {
-    fill: [circ(GL.c, GL.c, GL.r)],
-    tint: [lkTurn(lkStadium(lkR1c)), lkTurn(lkStadium(lkR2c))],
-    line: [lkGlobe, lkTurn(lkRing1), lkTurn(lkRing2)],
+    tint: [lkTurn(lkStadium(lkR2c))],
+    line: [lkTurn(lkRing1), lkTurn(lkRing2)],
   }),
   def('word-count', false, {
     fill: [page(3, 3, 18, 23, 2, 5)],

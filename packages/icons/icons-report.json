@@ -638,7 +638,7 @@
  {
   "id": "format-painter",
   "origin": "hand",
-  "bytes": 761,
+  "bytes": 613,
   "directional": false
  },
  {
@@ -1136,7 +1136,7 @@
  {
   "id": "pin-off",
   "origin": "hand",
-  "bytes": 693,
+  "bytes": 779,
   "directional": false
  },
  {

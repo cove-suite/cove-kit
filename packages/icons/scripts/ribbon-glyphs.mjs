@@ -50,7 +50,7 @@ const PASTE_ROWS = ['M7 4.5V3h4v1.5', 'M6.5 9.5h5M6.5 13.2h4']
 // a pushpin drawn upright (round head, tapered body, flange, needle), then turned 45 degrees: head up and right, needle down and left
 const PIN_UP = ['M10 3.5H14V9.5L16.5 13.5H7.5L10 9.5Z', 'M12 13.5V21']
 // a paintbrush drawn upright (handle, ferrule, bristles), turned 45 degrees
-const BRUSH_UP = ['M12 2.5V8.5', rr(8.8, 8.5, 6.4, 3, 0.8), 'M9.5 11.5L8.7 15.5Q9 19 12 21.5Q15 19 15.3 15.5L14.5 11.5']
+const BRUSH_UP = [rr(10.5, 2.5, 3, 8, 0.8), rr(7.5, 10.5, 9, 9, 1), 'M7.5 13.5h9']
 // a pilcrow with a direction arrow underneath (left to right; rtl is its mirror image)
 const LTR = ['M17 3H11a3.5 3.5 0 0 0 0 7h2M13 3V14M17 3V14', 'M4 18.5h16M16.8 15.5l3.2 3-3.2 3']
 
@@ -169,10 +169,11 @@ export const GLYPHS = {
 }
 
 const PIN = { k: 1.2, dx: -0.6, dy: 0.6 }
-const BRUSH = { k: 1.2, dx: 0, dy: 0 }
+const BRUSH = { k: 1.15, dx: 0, dy: 0 }
 const DROP = { k: 1.2, dx: -0.35, dy: 0.35 }
 GLYPHS['pin'] = { d: PIN_UP.map((d) => rot(d, 45, PIN.k, PIN.dx, PIN.dy)) }
-GLYPHS['pin-off'] = { d: [...GLYPHS['pin'].d, 'M4.5 4.5l15 15'] }
+// the same pin with its tapered body cut open where one slash (top left to bottom right) crosses it
+GLYPHS['pin-off'] = { d: [...['M10 8.6V3.5H14V8.6', 'M16.5 13.5H7.5M12 13.5V21'].map((d) => rot(d, 45, PIN.k, PIN.dx, PIN.dy)), rot('M3 10.8H21', 45, PIN.k, PIN.dx, PIN.dy)] }
 GLYPHS['format-painter'] = { d: BRUSH_UP.map((d) => rot(d, 45, BRUSH.k, BRUSH.dx, BRUSH.dy)) }
 GLYPHS['replace'] = {
   d: [rr(3, 3.5, 9, 7, 1.5), 'M6 7h3', 'M14.5 7H17a2.5 2.5 0 0 1 2.5 2.5V11M17.5 9.3l2 2 2-2', rr(12, 14, 9, 7, 1.5), 'M15 17.5h3'],

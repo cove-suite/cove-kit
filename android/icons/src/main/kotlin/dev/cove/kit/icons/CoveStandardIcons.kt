@@ -2453,25 +2453,30 @@ object CoveStandardIcons {
     val FormatPainter: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("FormatPainter") {
             stdPath(filled = false) {
-                moveTo(20.06f, 3.94f)
-                lineTo(14.97f, 9.03f)
-                moveTo(12.93f, 6.99f)
-                lineTo(17.01f, 11.07f)
-                curveTo(17.38f, 11.444f, 17.38f, 12.046f, 17.01f, 12.42f)
-                lineTo(15.82f, 13.61f)
-                curveTo(15.64f, 13.791f, 15.395f, 13.892f, 15.14f, 13.892f)
-                curveTo(14.885f, 13.892f, 14.64f, 13.791f, 14.46f, 13.61f)
-                lineTo(10.39f, 9.54f)
-                curveTo(10.209f, 9.36f, 10.108f, 9.115f, 10.108f, 8.86f)
-                curveTo(10.108f, 8.605f, 10.209f, 8.36f, 10.39f, 8.18f)
-                lineTo(11.58f, 6.99f)
-                curveTo(11.954f, 6.62f, 12.556f, 6.62f, 12.93f, 6.99f)
+                moveTo(19.16f, 3.71f)
+                lineTo(20.29f, 4.84f)
+                curveTo(20.465f, 5.013f, 20.564f, 5.249f, 20.564f, 5.495f)
+                curveTo(20.564f, 5.741f, 20.465f, 5.977f, 20.29f, 6.15f)
+                lineTo(15.09f, 11.35f)
+                curveTo(14.731f, 11.709f, 14.149f, 11.709f, 13.79f, 11.35f)
+                lineTo(12.65f, 10.21f)
+                curveTo(12.291f, 9.851f, 12.291f, 9.269f, 12.65f, 8.91f)
+                lineTo(17.85f, 3.71f)
+                curveTo(18.023f, 3.535f, 18.259f, 3.436f, 18.505f, 3.436f)
+                curveTo(18.751f, 3.436f, 18.987f, 3.535f, 19.16f, 3.71f)
                 close()
-                moveTo(10.3f, 9.45f)
-                lineTo(6.23f, 12.17f)
-                quadTo(3.51f, 15.39f, 3.94f, 20.06f)
-                quadTo(8.61f, 20.49f, 11.83f, 17.77f)
-                lineTo(14.55f, 13.7f)
+                moveTo(10.37f, 7.93f)
+                lineTo(16.07f, 13.63f)
+                curveTo(16.515f, 14.078f, 16.515f, 14.802f, 16.07f, 15.25f)
+                lineTo(10.37f, 20.94f)
+                curveTo(9.922f, 21.385f, 9.198f, 21.385f, 8.75f, 20.94f)
+                lineTo(3.06f, 15.25f)
+                curveTo(2.615f, 14.802f, 2.615f, 14.078f, 3.06f, 13.63f)
+                lineTo(8.75f, 7.93f)
+                curveTo(9.198f, 7.485f, 9.922f, 7.485f, 10.37f, 7.93f)
+                close()
+                moveTo(7.12f, 9.56f)
+                lineTo(14.44f, 16.88f)
             }
         }
     }
@@ -4467,17 +4472,16 @@ object CoveStandardIcons {
     val PinOff: ImageVector by lazy(LazyThreadSafetyMode.PUBLICATION) {
         coveStdIcon("PinOff") {
             stdPath(filled = false) {
-                moveTo(16.92f, 3.69f)
+                moveTo(12.59f, 8.02f)
+                lineTo(16.92f, 3.69f)
                 lineTo(20.31f, 7.08f)
-                lineTo(15.22f, 12.18f)
-                lineTo(13.95f, 17.69f)
+                lineTo(15.98f, 11.41f)
+                moveTo(13.95f, 17.69f)
                 lineTo(6.31f, 10.05f)
-                lineTo(11.82f, 8.78f)
-                close()
                 moveTo(10.13f, 13.87f)
                 lineTo(3.76f, 20.24f)
-                moveTo(4.5f, 4.5f)
-                lineTo(19.5f, 19.5f)
+                moveTo(4.78f, 3.95f)
+                lineTo(20.05f, 19.22f)
             }
         }
     }
