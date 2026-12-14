@@ -1,5 +1,5 @@
 // Renders qa/ribbon-icons-3-{light,dark}.png: the glyphs for menu options (table commands, header and footer, page numbers, breaks, spacing, review menus).
-// Standard and doodle at 16/20/24 px, large shown at 48 px (one size: the large icon has no other states).
+// Standard and doodle at 16/20/24 px, then one 48 px column: the real large icon where the large set has one, else the doodle scaled to 48.
 //   node scripts/qa-ribbon-icons-3.mjs   (needs playwright-core + Edge; paths below are this machine's)
 import fs from 'node:fs'
 import path from 'node:path'
@@ -14,14 +14,14 @@ const EDGE = process.env.EDGE ?? 'C:/Program Files (x86)/Microsoft/Edge/Applicat
 
 const small = [16, 20, 24]
 const big = [32, 48, 96]
-const doodleSizes = [16, 20, 24, 48]
+const doodleSizes = [16, 20, 24]
 const REFS = ['table', 'trash', 'line-spacing', 'search']
 const read = (rel, size) => fs.readFileSync(path.join(PKG, rel), 'utf8').replace(/^<svg[^>]*>/, (t) => t.replace(/ (width|height)="\d+"/g, '').replace('<svg ', `<svg width="${size}" height="${size}" `))
 const row = (id, ref) =>
-  `<tr${ref ? ' class="ref"' : ''}><td class="n">${id}${ref ? ' (existing)' : ''}</td>${small.map((z) => `<td>${read(`svg/standard/${id}.svg`, z)}</td>`).join('')}${doodleSizes.map((z) => `<td>${read(`svg/${id}.svg`, z)}</td>`).join('')}${
-    ref || !OPTION_LARGE_IDS.includes(id) ? '<td></td>' : `<td>${read(`svg/large/${id}.svg`, 48)}</td>`
-  }</tr>`
-const panel = (theme) => `<section class="${theme}"><h2>Menu option icons - ${theme}</h2><table><tr><th></th><th colspan="3">standard 16 / 20 / 24 px</th><th colspan="4">doodle 16 / 20 / 24 / 48 px</th><th>large 48 px</th></tr>${REFS.map((id) => row(id, true)).join('')}${OPTION_IDS.map((id) => row(id, false)).join('')}</table></section>`
+  `<tr${ref ? ' class="ref"' : ''}><td class="n">${id}${ref ? ' (existing)' : ''}</td>${small.map((z) => `<td>${read(`svg/standard/${id}.svg`, z)}</td>`).join('')}${doodleSizes.map((z) => `<td>${read(`svg/${id}.svg`, z)}</td>`).join('')}<td>${
+    !ref && OPTION_LARGE_IDS.includes(id) ? read(`svg/large/${id}.svg`, 48) : read(`svg/${id}.svg`, 48)
+  }</td></tr>`
+const panel = (theme) => `<section class="${theme}"><h2>Menu option icons - ${theme}</h2><table><tr><th></th><th colspan="3">standard 16 / 20 / 24 px</th><th colspan="3">doodle 16 / 20 / 24 px</th><th>large 48 px (drawn large set where it has one: delete-table, autofit; otherwise the doodle at 48)</th></tr>${REFS.map((id) => row(id, true)).join('')}${OPTION_IDS.map((id) => row(id, false)).join('')}</table></section>`
 const html = (theme) => `<!doctype html><meta charset="utf-8"><style>
 body{margin:0;font:12px system-ui,sans-serif}
 section{padding:16px 20px;display:inline-block}.light{background:#FBF8F2;color:#16263B;--doodle-accent:12 68% 65%}.dark{background:#0D131B;color:#E9EDF1;--doodle-accent:13 67% 70%}

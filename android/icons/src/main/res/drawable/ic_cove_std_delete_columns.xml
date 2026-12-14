@@ -11,12 +11,12 @@
         android:strokeWidth="2"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M4.5 3H13.5A1.5 1.5 0 0 1 15 4.5V13.5A1.5 1.5 0 0 1 13.5 15H4.5A1.5 1.5 0 0 1 3 13.5V4.5A1.5 1.5 0 0 1 4.5 3ZM3 7h12M3 11h12M7 3v12M11 3v12M16 16l5.5 5.5M21.5 16L16 21.5" />
+        android:pathData="M4.5 3H13.5A1.5 1.5 0 0 1 15 4.5V13.5A1.5 1.5 0 0 1 13.5 15H4.5A1.5 1.5 0 0 1 3 13.5V4.5A1.5 1.5 0 0 1 4.5 3ZM3 9h12M9 3v12M16 16l5.5 5.5M21.5 16L16 21.5" />
     <path
         android:fillColor="@android:color/white"
         android:strokeColor="@android:color/white"
         android:strokeWidth="2"
         android:strokeLineCap="round"
         android:strokeLineJoin="round"
-        android:pathData="M7 3H11A0 0 0 0 1 11 3V15A0 0 0 0 1 11 15H7A0 0 0 0 1 7 15V3A0 0 0 0 1 7 3Z" />
+        android:pathData="M3 3H9A0 0 0 0 1 9 3V15A0 0 0 0 1 9 15H3A0 0 0 0 1 3 15V3A0 0 0 0 1 3 3Z" />
 </vector>

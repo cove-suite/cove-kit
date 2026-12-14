@@ -362,25 +362,25 @@
  {
   "id": "delete-cells",
   "origin": "hand",
-  "bytes": 994,
+  "bytes": 756,
   "directional": false
  },
  {
   "id": "delete-columns",
   "origin": "hand",
-  "bytes": 927,
+  "bytes": 700,
   "directional": false
  },
  {
   "id": "delete-rows",
   "origin": "hand",
-  "bytes": 936,
+  "bytes": 687,
   "directional": false
  },
  {
   "id": "delete-table",
   "origin": "hand",
-  "bytes": 1025,
+  "bytes": 809,
   "directional": false
  },
  {

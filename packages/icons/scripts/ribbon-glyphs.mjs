@@ -25,9 +25,9 @@ const BACK_L = 'M5 3.5H11A1.5 1.5 0 0 1 12.5 5V8.5H8.5V12.5H5A1.5 1.5 0 0 1 3.5 
 // ---- table, page and review command glyphs (menu options) ----
 // a table frame x..x+w, y..y+h with its cell lines
 const tbl = (x, y, w, h, r = 2) => rr(x, y, w, h, r)
-// small 3x3 table (11 px) used by the delete icons, with a 4 px badge at the bottom right
+// small 2x2 table (12 px, big cells so it stays open at 16 px) used by the delete icons, with a 4 px badge at the bottom right
 const T3 = rr(3, 3, 12, 12, 1.5)
-const T3_LINES = 'M3 7h12M3 11h12M7 3v12M11 3v12'
+const T3_LINES = 'M3 9h12M9 3v12'
 // a plain x the same weight as the plus on the insert icons (no circle)
 const XBADGE = ['M16 16l5.5 5.5M21.5 16L16 21.5']
 // a '#' number mark about 5.6 x 4.5 px
@@ -86,9 +86,9 @@ export const GLYPHS = {
   'insert-row-below': { d: [tbl(3.5, 3.5, 17, 10), 'M3.5 8.5h17M12 3.5v10', 'M12 16v5M9.5 18.5h5'] },
   'insert-column-left': { d: [tbl(10.5, 3.5, 10, 17), 'M10.5 12h10M15.5 3.5v17', 'M3 12h5M5.5 9.5v5'] },
   'insert-column-right': { d: [tbl(3.5, 3.5, 10, 17), 'M3.5 12h10M8.5 3.5v17', 'M16 12h5M18.5 9.5v5'] },
-  'delete-cells': { d: [T3, T3_LINES, ...XBADGE], fill: [rr(7, 7, 4, 4, 0)] },
-  'delete-columns': { d: [T3, T3_LINES, ...XBADGE], fill: [rr(7, 3, 4, 12, 0)] },
-  'delete-rows': { d: [T3, T3_LINES, ...XBADGE], fill: [rr(3, 7, 12, 4, 0)] },
+  'delete-cells': { d: [T3, T3_LINES, ...XBADGE], fill: [rr(3, 3, 6, 6, 0)] },
+  'delete-columns': { d: [T3, T3_LINES, ...XBADGE], fill: [rr(3, 3, 6, 12, 0)] },
+  'delete-rows': { d: [T3, T3_LINES, ...XBADGE], fill: [rr(3, 3, 12, 6, 0)] },
   'delete-table': { d: [T3, T3_LINES, ...XBADGE] },
   'merge-cells': { d: [tbl(3.5, 4.5, 17, 15), 'M3.5 12h17M12 12v7.5', 'M8 8.2h8M9.8 6.5L8 8.2l1.8 1.7M14.2 6.5L16 8.2l-1.8 1.7'] },
   'split-cells': { d: [tbl(3.5, 4.5, 17, 15), 'M3.5 12h17M12 4.5V12', 'M8 15.8h8M9.8 14.1L8 15.8l1.8 1.7M14.2 14.1L16 15.8l-1.8 1.7'] },
