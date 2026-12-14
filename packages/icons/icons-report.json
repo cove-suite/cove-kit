@@ -1076,19 +1076,19 @@
  {
   "id": "paste-keep-source",
   "origin": "hand",
-  "bytes": 1335,
+  "bytes": 1083,
   "directional": false
  },
  {
   "id": "paste-merge",
   "origin": "hand",
-  "bytes": 1447,
+  "bytes": 1222,
   "directional": false
  },
  {
   "id": "paste-text-only",
   "origin": "hand",
-  "bytes": 1417,
+  "bytes": 1114,
   "directional": false
  },
  {
