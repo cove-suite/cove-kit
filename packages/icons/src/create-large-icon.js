@@ -10,12 +10,12 @@ const ACCENT_CSS = 'var(--cove-accent,hsl(var(--doodle-accent,12 68% 65%)))'
  * Builds a large (32 px, Office-style) ribbon icon: a 1.5 px outline in currentColor, a soft currentColor fill at
  * 0.12 opacity and at most one accent detail. Layers: f (fill), at (accent tint), l (line), as (accent stroke),
  * ao (accent solid). Each is its own element: data-part="fill" | "line" | "accent".
- * Props: `size` (default 32), `color` (the ink, default currentColor), `accent` (any CSS colour; default the
+ * Props: `size` (default 32), `weight` ('regular' | 'light': 1.5 or 1.1 px outline), `color` (the ink, default currentColor), `accent` (any CSS colour; default the
  * Tidewater accent via --cove-accent / --doodle-accent), `title`, any SVG prop. Decorative unless labelled.
  * Mirrors in RTL (`--cove-dir: -1`) only where `directional` is set (the comment bubbles).
  */
 export function createCoveLargeIcon(displayName, layers, directional = false) {
-  const Icon = forwardRef(function CoveLargeIcon({ size = 32, color, accent, title, style, children, ...rest }, ref) {
+  const Icon = forwardRef(function CoveLargeIcon({ size = 32, color, accent, title, style, weight, children, ...rest }, ref) {
     const labelled = title != null || rest['aria-label'] != null || rest['aria-labelledby'] != null
     const css = { ...(directional ? { transform: MIRROR } : null), ...(color ? { color } : null), ...(accent ? { '--cove-accent': accent } : null), ...style }
     const acc = (extra, part) => createElement('path', { 'data-part': 'accent', ...extra, style: part })
@@ -29,7 +29,7 @@ export function createCoveLargeIcon(displayName, layers, directional = false) {
         viewBox: '0 0 32 32',
         fill: 'none',
         stroke: 'currentColor',
-        strokeWidth: 1.5,
+        strokeWidth: weight === 'light' ? 1.1 : 1.5,
         strokeLinecap: 'round',
         strokeLinejoin: 'round',
         focusable: 'false',

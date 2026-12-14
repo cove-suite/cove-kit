@@ -10,6 +10,8 @@ export interface CoveIconProps extends Omit<SVGProps<SVGSVGElement>, 'ref'> {
   title?: string
   /** Stroke width of the standard style (default 2); ignored by doodle. */
   strokeWidth?: number | string
+  /** Standard style: 'regular' (stroke 2, default) or 'light' (stroke 1.5, 1 px at 16 px). An explicit strokeWidth wins. Doodle icons are drawn at one weight and ignore it. */
+  weight?: 'regular' | 'light'
   /** Force one style for this icon (e.g. a settings preview) instead of the app-wide one. */
   iconStyle?: 'standard' | 'doodle'
   /** Standard style: keep the stroke the same on-screen width whatever the size. */
@@ -27,6 +29,8 @@ export interface CoveLargeIconProps extends Omit<SVGProps<SVGSVGElement>, 'ref'>
   accent?: string
   /** Accessible name rendered as <title>; also makes the icon non-decorative. */
   title?: string
+  /** Outline weight: 'regular' (1.5, default) or 'light' (1.1, in proportion to the light standard weight). */
+  weight?: 'regular' | 'light'
 }
 
 export type CoveLargeIcon = ForwardRefExoticComponent<CoveLargeIconProps & RefAttributes<SVGSVGElement>>
