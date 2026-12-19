@@ -183,6 +183,19 @@ GLYPHS['rtl'] = { d: LTR.map(mirrorX) }
 // an eyedropper drawn upright (bulb, collar, glass tube with a level mark, tapering tip), turned 45 degrees
 GLYPHS['eyedropper'] = { d: ['M10 8.5V5a2 2 0 0 1 4 0v3.5', 'M8.5 8.5h7', 'M10 8.5v8L12 21l2-4.5v-8', 'M10 13h4'].map((d) => rot(d, 45, DROP.k, DROP.dx, DROP.dy)) }
 
+// ---- chat feature icons: location, contacts, code and maths, SOS (round 4) ----
+GLYPHS['map-pin'] = { d: ['M12 21c-3.6-3.4-6.5-6.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 14.4 15.6 17.6 12 21Z', circ(12, 10.5, 2.3)] }
+// my location: a crosshair ring with four ticks and a dot
+GLYPHS['locate'] = { d: [circ(12, 12, 6), 'M12 2.5v3.5M12 18v3.5M2.5 12H6M18 12h3.5', 'M12 12h.01'] }
+// navigation: the arrow pointing up and to the right, with a notch in its tail
+GLYPHS['navigation'] = { d: ['M4 11.5L20 4l-7 16-2-7.5Z'] }
+// contact: an address card with a person on it
+GLYPHS['contact'] = { d: [rr(3.5, 3.5, 17, 17, 2.5), 'M8 2.5v2M16 2.5v2', circ(12, 10, 2.7), 'M7.5 20.5v-1.5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v1.5'] }
+GLYPHS['code'] = { d: ['M8.5 7l-5 5 5 5M15.5 7l5 5-5 5'] }
+GLYPHS['sigma'] = { d: ['M18 7.5V5.5a1 1 0 0 0-1-1H7a.5.5 0 0 0-.4.8l4.5 5.8a2 2 0 0 1 0 2.4l-4.5 5.8a.5.5 0 0 0 .4.8h10a1 1 0 0 0 1-1v-2'] }
+// SOS: a life buoy (ring with four straps)
+GLYPHS['life-buoy'] = { d: [circ(12, 12, 9), circ(12, 12, 3.8), 'M5.64 5.64l3.67 3.67M14.69 9.31l3.67-3.67M14.69 14.69l3.67 3.67M9.31 14.69l-3.67 3.67'] }
+
 export const RIBBON_IDS = Object.keys(GLYPHS)
 
 /** The glyphs added for the menu options of the Docs ribbon (table commands, header and footer, page numbers, breaks, spacing, review menus). */
@@ -194,4 +207,7 @@ export const OPTION_LARGE_IDS = ['delete-table', 'autofit']
 export const MENU_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('review-original') + 1, RIBBON_IDS.indexOf('pin'))
 
 /** Round 3: the pushpin, the redrawn format painter and replace, paragraph direction and the eyedropper. */
-export const ROUND3_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('pin'))
+export const ROUND3_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('pin'), RIBBON_IDS.indexOf('map-pin'))
+
+/** Round 4: the chat feature icons (location, contact card, code, maths, SOS). `minus` already exists. */
+export const CHAT_IDS = RIBBON_IDS.slice(RIBBON_IDS.indexOf('map-pin'))

@@ -1391,6 +1391,20 @@
       },
       "directional": false
     },
+    "code": {
+      "react": "IconCode",
+      "svg": "svg/code.svg",
+      "drawable": "ic_cove_code",
+      "kotlin": "CoveIcons.Code",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/code.svg",
+        "drawable": "ic_cove_std_code",
+        "kotlin": "CoveStandardIcons.Code",
+        "styled": "CoveStyledIcons.Code"
+      },
+      "directional": false
+    },
     "column-break": {
       "react": "IconColumnBreak",
       "svg": "svg/column-break.svg",
@@ -1430,6 +1444,20 @@
         "drawable": "ic_cove_std_compass",
         "kotlin": "CoveStandardIcons.Compass",
         "styled": "CoveStyledIcons.Compass"
+      },
+      "directional": false
+    },
+    "contact": {
+      "react": "IconContact",
+      "svg": "svg/contact.svg",
+      "drawable": "ic_cove_contact",
+      "kotlin": "CoveIcons.Contact",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/contact.svg",
+        "drawable": "ic_cove_std_contact",
+        "kotlin": "CoveStandardIcons.Contact",
+        "styled": "CoveStyledIcons.Contact"
       },
       "directional": false
     },
@@ -2595,6 +2623,20 @@
       },
       "directional": false
     },
+    "life-buoy": {
+      "react": "IconLifeBuoy",
+      "svg": "svg/life-buoy.svg",
+      "drawable": "ic_cove_life_buoy",
+      "kotlin": "CoveIcons.LifeBuoy",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/life-buoy.svg",
+        "drawable": "ic_cove_std_life_buoy",
+        "kotlin": "CoveStandardIcons.LifeBuoy",
+        "styled": "CoveStyledIcons.LifeBuoy"
+      },
+      "directional": false
+    },
     "lightbulb": {
       "react": "IconLightbulb",
       "svg": "svg/lightbulb.svg",
@@ -2679,6 +2721,20 @@
       },
       "directional": false
     },
+    "locate": {
+      "react": "IconLocate",
+      "svg": "svg/locate.svg",
+      "drawable": "ic_cove_locate",
+      "kotlin": "CoveIcons.Locate",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/locate.svg",
+        "drawable": "ic_cove_std_locate",
+        "kotlin": "CoveStandardIcons.Locate",
+        "styled": "CoveStyledIcons.Locate"
+      },
+      "directional": false
+    },
     "lock": {
       "react": "IconLock",
       "svg": "svg/lock.svg",
@@ -2746,6 +2802,20 @@
         "drawable": "ic_cove_std_ltr",
         "kotlin": "CoveStandardIcons.Ltr",
         "styled": "CoveStyledIcons.Ltr"
+      },
+      "directional": false
+    },
+    "map-pin": {
+      "react": "IconMapPin",
+      "svg": "svg/map-pin.svg",
+      "drawable": "ic_cove_map_pin",
+      "kotlin": "CoveIcons.MapPin",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/map-pin.svg",
+        "drawable": "ic_cove_std_map_pin",
+        "kotlin": "CoveStandardIcons.MapPin",
+        "styled": "CoveStyledIcons.MapPin"
       },
       "directional": false
     },
@@ -3026,6 +3096,20 @@
         "drawable": "ic_cove_std_music_file",
         "kotlin": "CoveStandardIcons.MusicFile",
         "styled": "CoveStyledIcons.MusicFile"
+      },
+      "directional": false
+    },
+    "navigation": {
+      "react": "IconNavigation",
+      "svg": "svg/navigation.svg",
+      "drawable": "ic_cove_navigation",
+      "kotlin": "CoveIcons.Navigation",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/navigation.svg",
+        "drawable": "ic_cove_std_navigation",
+        "kotlin": "CoveStandardIcons.Navigation",
+        "styled": "CoveStyledIcons.Navigation"
       },
       "directional": false
     },
@@ -4118,6 +4202,20 @@
         "drawable": "ic_cove_std_shrink_font",
         "kotlin": "CoveStandardIcons.ShrinkFont",
         "styled": "CoveStyledIcons.ShrinkFont"
+      },
+      "directional": false
+    },
+    "sigma": {
+      "react": "IconSigma",
+      "svg": "svg/sigma.svg",
+      "drawable": "ic_cove_sigma",
+      "kotlin": "CoveIcons.Sigma",
+      "lucide": "file",
+      "standard": {
+        "svg": "svg/standard/sigma.svg",
+        "drawable": "ic_cove_std_sigma",
+        "kotlin": "CoveStandardIcons.Sigma",
+        "styled": "CoveStyledIcons.Sigma"
       },
       "directional": false
     },
