@@ -1,5 +1,11 @@
 # @cove-suite/icons
 
+## 0.9.0
+
+### Minor Changes
+
+- 5116624: Add chat feature icons: map-pin, locate, navigation, contact, code, sigma and life-buoy (standard, doodle, Android and Compose).
+
 ## 0.8.0
 
 ### Minor Changes
