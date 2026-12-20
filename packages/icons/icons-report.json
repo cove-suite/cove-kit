@@ -318,6 +318,12 @@
   "directional": false
  },
  {
+  "id": "code",
+  "origin": "hand",
+  "bytes": 503,
+  "directional": false
+ },
+ {
   "id": "column-break",
   "origin": "hand",
   "bytes": 1645,
@@ -333,6 +339,12 @@
   "id": "compass",
   "origin": "sheet-3:3,3",
   "bytes": 583,
+  "directional": false
+ },
+ {
+  "id": "contact",
+  "origin": "hand",
+  "bytes": 1585,
   "directional": false
  },
  {
@@ -834,6 +846,12 @@
   "directional": false
  },
  {
+  "id": "life-buoy",
+  "origin": "hand",
+  "bytes": 1410,
+  "directional": false
+ },
+ {
   "id": "lightbulb",
   "origin": "sheet-8:2,3",
   "bytes": 1006,
@@ -870,6 +888,12 @@
   "directional": false
  },
  {
+  "id": "locate",
+  "origin": "hand",
+  "bytes": 1013,
+  "directional": false
+ },
+ {
   "id": "lock",
   "origin": "sheet-1:3,2",
   "bytes": 850,
@@ -897,6 +921,12 @@
   "id": "ltr",
   "origin": "hand",
   "bytes": 792,
+  "directional": false
+ },
+ {
+  "id": "map-pin",
+  "origin": "hand",
+  "bytes": 1079,
   "directional": false
  },
  {
@@ -1017,6 +1047,12 @@
   "id": "music-file",
   "origin": "sheet-9:2,2",
   "bytes": 988,
+  "directional": false
+ },
+ {
+  "id": "navigation",
+  "origin": "hand",
+  "bytes": 350,
   "directional": false
  },
  {
@@ -1485,6 +1521,12 @@
   "id": "shrink-font",
   "origin": "hand",
   "bytes": 631,
+  "directional": false
+ },
+ {
+  "id": "sigma",
+  "origin": "hand",
+  "bytes": 607,
   "directional": false
  },
  {
